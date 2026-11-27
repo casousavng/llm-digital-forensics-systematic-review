@@ -9,28 +9,26 @@ Computational acceleration introduces direct legal and technical friction. Digit
 
 Beyond reliability, LLM integration expands the adversarial attack surface of forensic laboratories. Suspect files, event logs, and command-line records ingested by automated triage pipelines can embed indirect prompt injection payloads. An adversary anticipating post-incident examination can plant natural language directives inside passive system artifacts, attempting to steer the generative triage engine into suppressing malicious process identifiers or reclassifying hostile commands as benign administration~\cite{chernyshev2026_large, kim2026_evidenceborne}. Forensic engineering must reconcile semantic automation with deterministic verification and strict defensive isolation.
 
-Despite rapid academic output, the literature remains scattered across digital forensics journals, software security venues, and legal jurisprudence periodicals. Existing secondary studies offer valuable early perspectives~\cite{scanlon2023_chatgpt, wickramasekara2025_exploring, chernyshev2026_large, jelodar2026_large, scanlon2026_investigation}, yet none simultaneously combine a reproducible PRISMA 2020 protocol, Crossref--OpenAlex bibliometric triangulation, decoupled orthogonal taxonomy across both forensic directions, hardware determinism modeling, European high-risk AI / LED statutory analysis, and a public replication package. Table~\ref{tab:survey_comparison} positions this systematic review against existing secondary surveys in the domain.
+Despite rapid academic output, the literature remains scattered across digital forensics journals, software security venues, and legal jurisprudence periodicals. Existing secondary studies offer valuable perspectives~\cite{scanlon2023_chatgpt, wickramasekara2025_exploring, chernyshev2026_large, jelodar2026_large, scanlon2026_investigation}, yet they differ substantially in protocol structure, scope, and legal coverage. Table~\ref{tab:survey_comparison} compares prior secondary works against this review across six objective scope dimensions.
 
 \begin{table*}[!t]
-\caption{Positioning of This Systematic Review Against Prior Secondary Surveys and Roadmaps in LLM Digital Forensics}
+\caption{Comparison of Prior Secondary Surveys and Roadmaps Against This Review Across Objective Scope Dimensions}
 \label{tab:survey_comparison}
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
-\begin{tabular}{p{3.4cm}cccccccc}
+\begin{tabular}{p{3.4cm}p{2.1cm}p{1.9cm}p{2.0cm}p{2.2cm}p{2.4cm}p{1.7cm}}
 \toprule
-\textbf{Secondary Study (Year)} & \textbf{PRISMA} & \textbf{Biblio. +} & \textbf{Dual Axis} & \textbf{QA1--QA4} & \textbf{Determinism} & \textbf{EU AI Act /} & \textbf{Anti-} & \textbf{Public} \\
- & \textbf{2020} & \textbf{OpenAlex} & \textbf{(For/Of)} & \textbf{Audit} & \textbf{Manifest} & \textbf{LED / CPP} & \textbf{Forensics} & \textbf{Repo} \\
+\textbf{Secondary Study (Year)} & \textbf{Review Method} & \textbf{Search Source} & \textbf{Forensic Axis} & \textbf{Quality Appraisal} & \textbf{Legal / Standards Focus} & \textbf{Open Package} \\
 \midrule
-Scanlon et al.~\cite{scanlon2023_chatgpt} (2023) & -- & -- & -- & -- & -- & -- & Part. & -- \\
-Wickramasekara et al.~\cite{wickramasekara2025_exploring} (2025) & -- & -- & -- & -- & -- & Part. & Part. & -- \\
-Chernyshev et al.~\cite{chernyshev2026_large} (2026) & -- & -- & Part. & -- & -- & Part. & \checkmark & -- \\
-Jelodar et al.~\cite{jelodar2026_large} (2026) & -- & -- & -- & -- & -- & -- & Part. & -- \\
-Scanlon~\cite{scanlon2026_investigation} (2026) & -- & -- & \checkmark & -- & -- & Part. & -- & -- \\
+Scanlon et al.~\cite{scanlon2023_chatgpt} (2023) & Narrative roadmap & Expert selection & LLMs for DFIR & None & General admissibility & No \\
+Wickramasekara et al.~\cite{wickramasekara2025_exploring} (2025) & Narrative survey & Multi-database & LLMs for DFIR & None & High-level privacy/ethics & No \\
+Chernyshev et al.~\cite{chernyshev2026_large} (2026) & Scoping survey & Multi-database & Mostly Axis A & None & High-level legal & No \\
+Jelodar et al.~\cite{jelodar2026_large} (2026) & Domain survey & Multi-database & Malware/Code & None & Not central & No \\
+Scanlon~\cite{scanlon2026_investigation} (2026) & Readiness roadmap & Expert selection & Dual (For + Of) & None & AI Act / readiness & No \\
 \midrule
-\textbf{This Review (2026)} & \textbf{\checkmark} & \textbf{\checkmark} & \textbf{\checkmark} & \textbf{\checkmark} & \textbf{\checkmark} & \textbf{\checkmark} & \textbf{\checkmark} & \textbf{\checkmark} \\
+\textbf{This Review (2026)} & PRISMA 2020 ($N=44$) & Crossref + OpenAlex & Dual (39 A / 5 B) & Pilot OA QA ($n=6$) & ISO 27037/42, FRE 702, LED, AI Act & Yes (GitHub) \\
 \bottomrule
-\multicolumn{9}{p{16.5cm}}{\tiny Legend: \checkmark\ = full systematic/formal treatment; Part. = partial or high-level discussion; -- = not addressed. Dual Axis separates LLMs applied \textit{for} DFIR from forensics \textit{of} LLM/agentic systems.}
 \end{tabular}
 \end{table*}
 
@@ -42,4 +40,4 @@ To close this gap, this study conducts a systematic review and bibliometric anal
     \item \textbf{RQ4 (Anti-Forensic Threats and Defensive Hardening):} Which adversarial mechanisms, including evidence-borne prompt injection, behavioral malware evasion, context flooding, and chronological distortion, compromise LLM-assisted pipelines, and what architectural defenses counter them?
 \end{itemize}
 
-Section~\ref{sec:methodology} documents the PRISMA 2020 search protocol, exact query suite, eligibility boundaries, and quality appraisal framework. Section~\ref{sec:bibliometrics} presents quantitative bibliometric findings and orthogonal taxonomic metrics answering RQ1. Section~\ref{sec:use_cases} synthesizes operational implementations and LLM-artifact investigations addressing RQ2. Section~\ref{sec:custody_crypto} evaluates cryptographic integrity, deterministic replay, and multi-jurisdictional admissibility under RQ3. Section~\ref{sec:anti_forensics} examines anti-forensic threat vectors and hardening strategies under RQ4. Section~\ref{sec:discussion} analyzes structural literature gaps, future research directions, and threats to validity, and Section~\ref{sec:conclusion} concludes the paper.
+Section~\ref{sec:methodology} documents the PRISMA 2020 search protocol, submitted query inputs, eligibility boundaries, and pilot quality appraisal framework. Section~\ref{sec:bibliometrics} presents quantitative bibliometric findings and orthogonal taxonomic metrics answering RQ1. Section~\ref{sec:use_cases} synthesizes operational implementations and LLM-artifact investigations addressing RQ2. Section~\ref{sec:custody_crypto} evaluates cryptographic integrity, deterministic replay, and multi-jurisdictional admissibility under RQ3. Section~\ref{sec:anti_forensics} examines anti-forensic threat vectors and hardening strategies under RQ4. Section~\ref{sec:discussion} analyzes structural literature gaps, future research directions, and threats to validity, and Section~\ref{sec:conclusion} concludes the paper.

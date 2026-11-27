@@ -1,15 +1,19 @@
 {
-  "identificacao_total": 691,
-  "duplicados_removidos": 6,
+  "identificacao_unica_pos_coleta": 691,
+  "titulos_invalidos_curtos_removidos": 6,
   "triagem_registos": 685,
   "triagem_excluidos": 568,
+  "triagem_motivos": {
+    "EC1_nao_digital": 17,
+    "EC2_sem_genai": 123,
+    "EC3_sem_forense_digital": 230,
+    "EC4_tipo_ou_janela": 198
+  },
   "elegibilidade_avaliados": 117,
   "elegibilidade_excluidos": 73,
   "elegibilidade_motivos": {
-    "EC1_nao_digital": 0,
-    "EC2_sem_genai": 0,
-    "EC3_mencao_periferica": 57,
-    "EC4_capitulo_livro_serie": 16
+    "EC3_rq_ou_periferico": 65,
+    "EC4_capitulo_livro_serie": 8
   },
   "incluidos_total": 44
 }

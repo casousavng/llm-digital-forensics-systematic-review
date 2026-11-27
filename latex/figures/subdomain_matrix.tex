@@ -40,12 +40,14 @@
   \node[white, font=\tiny] at (5.45,0.05) {Empirical: 86.4\% ($n=38$)};
   \node[anchor=west, font=\tiny\bfseries, text=gray!70!black] at (8.00,0.05) {13.6\%};
 
-  % Row 3: Empirical DFIR Tools (n=34): Cloud/Unspec 23 (67.6%) + Cross-Model Open 3 (8.8%) + Dedicated Local 8 (23.5%)
+  % Row 3: Empirical DFIR Tools (n=34): Explicit Cloud 10 (29.4%) + Unspec 13 (38.2%) + Cross-Model Open 3 (8.8%) + Dedicated Local 8 (23.5%)
   \node[anchor=east, font=\tiny] at (3.45,-0.48) {Empirical Tools ($n=34$)};
-  \fill[red!65!black] (3.55,-0.64) rectangle ({3.55+4.4*0.676},-0.32);
+  \fill[red!65!black] (3.55,-0.64) rectangle ({3.55+4.4*0.294},-0.32);
+  \fill[red!30!gray!65] ({3.55+4.4*0.294},-0.64) rectangle ({3.55+4.4*0.676},-0.32);
   \fill[yellow!75!black] ({3.55+4.4*0.676},-0.64) rectangle ({3.55+4.4*0.765},-0.32);
   \fill[green!55!black] ({3.55+4.4*0.765},-0.64) rectangle ({3.55+4.4},-0.32);
-  \node[white, font=\tiny] at (5.04,-0.48) {Cloud/Unspec.: 67.6\%};
+  \node[white, font=\tiny] at (4.20,-0.48) {Cloud 29.4\%};
+  \node[white, font=\tiny] at (5.68,-0.48) {Unspec. 38.2\%};
   \node[anchor=west, font=\tiny\bfseries, text=green!50!black] at (8.00,-0.48) {23.5\%};
 
   % Row 4: Orchestration (N=44): Non-Agentic 36 (81.8%) vs Agentic 8 (18.2%)
@@ -56,7 +58,7 @@
   \node[anchor=west, font=\tiny\bfseries, text=orange!80!black] at (8.00,-1.01) {18.2\%};
 
   % Compact two-line legend for right-hand & middle segments
-  \node[anchor=west, font=\tiny, text=black!80, align=left] at (0,-1.65) {\textit{Right/mid segments:} Forensics of LLMs ($n=5$); Surveys ($n=6$); Cross-Model Open\\Benchmarks (yellow, 8.8\%, $n=3$) + Dedicated Local ($n=8$); Agentic ($n=8$: 6 tools, 2 targets).};
+  \node[anchor=west, font=\tiny, text=black!80, align=left] at (0,-1.65) {\textit{Segments:} Forensics of LLMs ($n=5$); Surveys ($n=6$); Explicit Cloud ($n=10$), Unspecified ($n=13$),\\Cross-Model Open (yellow, 8.8\%, $n=3$), Dedicated Local ($n=8$); Agentic ($n=8$: 6 tools, 2 targets).};
 \end{tikzpicture}%
 }
 \caption{Thematic subdomain ranking and decoupled orthogonal structural indicators across the validated corpus ($N=44$), verified via Crossref and OpenAlex (40/44 abstracts/full texts). Deployment locality is evaluated strictly over empirical LLM-for-DFIR tool studies ($n=34$).}
