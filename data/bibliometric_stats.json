@@ -1,0 +1,331 @@
+{
+  "N": 100,
+  "oa_doi_match": 99,
+  "years": {
+    "2023": 3,
+    "2024": 6,
+    "2025": 39,
+    "2026": 52
+  },
+  "pub_types": {
+    "journal-article": 48,
+    "proceedings-article": 52
+  },
+  "year_by_type": {
+    "2023_journal-article": 2,
+    "2023_proceedings-article": 1,
+    "2024_journal-article": 2,
+    "2024_proceedings-article": 4,
+    "2025_journal-article": 14,
+    "2025_proceedings-article": 25,
+    "2026_journal-article": 30,
+    "2026_proceedings-article": 22
+  },
+  "directions": {
+    "LLMs_for_DFIR": 86,
+    "Forensics_of_LLM_Systems": 14
+  },
+  "study_types": {
+    "Empirical_System_Benchmark": 90,
+    "Survey_Roadmap": 10
+  },
+  "subdomains": {
+    "Evidence Triage, Reporting & Datasets": 31,
+    "Incident Response, Logs & Agentic SOC": 30,
+    "Forensics of LLM & Agentic Systems": 14,
+    "Malware Analysis & Reverse Engineering": 9,
+    "Admissibility, Explainability & Covert Artifacts": 8,
+    "Volatile Memory Forensics (LLM-Assisted)": 8
+  },
+  "empirical_dfir_tools_n": 78,
+  "deployment_locality": {
+    "Dedicated_Local_Offline_Lightweight": 16,
+    "Explicit_Cloud_API": 17,
+    "Unspecified_Locality": 38,
+    "Cross_Model_Incl_OpenWeights": 7
+  },
+  "agentic_scope": {
+    "Non_Agentic": 80,
+    "Multi_Agent_DFIR_Tool": 15,
+    "Agentic_Forensic_Target": 5
+  },
+  "source_db_provenance": {
+    "Crossref": 18,
+    "Crossref+Scopus+WoS": 8,
+    "Crossref+WoS": 18,
+    "Scopus+WoS": 4,
+    "Scopus": 2,
+    "WoS": 50
+  },
+  "top_venues": [
+    [
+      "Forensic Science International: Digital Investigation",
+      13
+    ],
+    [
+      "Forensic Science International Digital Investigation",
+      9
+    ],
+    [
+      "IEEE Access",
+      3
+    ],
+    [
+      "Journal of Forensic Sciences",
+      3
+    ],
+    [
+      "Journal of Cybersecurity, Digital Forensics and Jurisprudence",
+      2
+    ],
+    [
+      "2026 14th International Symposium on Digital Forensics and Security (ISDFS)",
+      2
+    ],
+    [
+      "2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)",
+      2
+    ],
+    [
+      "IEEE Annual International Computer Software and Applications Conference (COMPSAC)",
+      2
+    ],
+    [
+      "ACM Symposium on Applied Computing",
+      2
+    ],
+    [
+      "International Journal of Information Security",
+      2
+    ],
+    [
+      "Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+      2
+    ],
+    [
+      "IEEE Conference on Communications and Network Security",
+      2
+    ],
+    [
+      "2025 13th International Symposium on Digital Forensics and Security (ISDFS)",
+      1
+    ],
+    [
+      "2026 Silicon Valley Cybersecurity Conference (SVCC)",
+      1
+    ],
+    [
+      "Digital Threats: Research and Practice",
+      1
+    ]
+  ],
+  "aff_indexed": 98,
+  "unique_countries": 42,
+  "top_countries": [
+    [
+      "US",
+      28
+    ],
+    [
+      "KR",
+      10
+    ],
+    [
+      "DE",
+      10
+    ],
+    [
+      "GB",
+      9
+    ],
+    [
+      "AU",
+      6
+    ],
+    [
+      "CH",
+      6
+    ],
+    [
+      "IE",
+      6
+    ],
+    [
+      "IN",
+      5
+    ],
+    [
+      "CA",
+      5
+    ],
+    [
+      "NL",
+      3
+    ],
+    [
+      "TW",
+      3
+    ],
+    [
+      "AE",
+      3
+    ],
+    [
+      "TR",
+      2
+    ],
+    [
+      "ID",
+      2
+    ],
+    [
+      "CN",
+      2
+    ]
+  ],
+  "multi_inst": 49,
+  "cross_border": 22,
+  "top_institutions": [
+    [
+      "University College Dublin",
+      6
+    ],
+    [
+      "Louisiana State University",
+      5
+    ],
+    [
+      "University of Baltimore",
+      5
+    ],
+    [
+      "Sungkyunkwan University",
+      5
+    ],
+    [
+      "University of Augsburg",
+      4
+    ],
+    [
+      "University of Lausanne",
+      4
+    ],
+    [
+      "Imperial College London",
+      4
+    ],
+    [
+      "Korea University",
+      3
+    ],
+    [
+      "Georgia Institute of Technology",
+      3
+    ],
+    [
+      "Netherlands Forensic Institute",
+      3
+    ],
+    [
+      "University of Applied Sciences Leiden",
+      3
+    ],
+    [
+      "Towson University",
+      3
+    ],
+    [
+      "University of Maryland, College Park",
+      3
+    ],
+    [
+      "The University of Melbourne",
+      3
+    ],
+    [
+      "Deakin University",
+      2
+    ]
+  ],
+  "oa_citations": {
+    "sum": 1416,
+    "mean": 14.16,
+    "median": 3.5,
+    "max": 190,
+    "uncited": 27
+  },
+  "top_cited_oa": [
+    [
+      "scanlon2023_chatgpt",
+      190,
+      "2023",
+      "Forensic Science International: Digital Investigation"
+    ],
+    [
+      "michelet2024_chatgpt",
+      92,
+      "2024",
+      "Forensic Science International: Digital Investigation"
+    ],
+    [
+      "wickramasekara2025_exploring",
+      88,
+      "2025",
+      "Forensic Science International: Digital Investigation"
+    ],
+    [
+      "pan2024_raglog",
+      82,
+      "2024",
+      "IEEE World Forum on Public Safety Technology (WF-PST)"
+    ],
+    [
+      "loumachi2025_advancing",
+      82,
+      "2025",
+      "Computers"
+    ],
+    [
+      "jelodar2026_large",
+      81,
+      "2026",
+      "Journal of Information Security and Applications"
+    ],
+    [
+      "jia2026_promptlocate",
+      65,
+      "2026",
+      "IEEE Symposium on Security and Privacy (S&P)"
+    ],
+    [
+      "sharma2025_forensicllm",
+      59,
+      "2025",
+      "Forensic Science International: Digital Investigation"
+    ],
+    [
+      "farber2025_scpaiscp",
+      53,
+      "2025",
+      "Journal of Forensic Sciences"
+    ],
+    [
+      "oh2024_volgpt",
+      51,
+      "2024",
+      "Forensic Science International: Digital Investigation"
+    ],
+    [
+      "tellache2025_advancing",
+      39,
+      "2025",
+      "Globecom"
+    ],
+    [
+      "scanlon2023_digital",
+      34,
+      "2023",
+      "Forensic Science International: Digital Investigation"
+    ]
+  ]
+}

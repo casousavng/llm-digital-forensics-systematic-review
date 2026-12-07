@@ -1,0 +1,27 @@
+BibKey,Axis,QA1_Provenance,QA2_Manifest,QA3_GroundTruth,QA4_AdvOrHal,Prompt_Injection_Tested,Dataset_Tier
+michelet2024_chatgpt,A,Yes,No,Yes,Hal.,No,Fictive DFRWS case
+chakir2025_forensicsdata,A,Yes,No,Yes,Hal.,No,Public (5k QCA)
+clark2025_large,A,No,Part.*,Yes,No,No,Windows API traces
+khatiwala2025_evaluating,A,Yes,No,Yes,No,No,Public CTF (13 GB)
+studiawan2025_towards,A,Yes,No,Yes,Hal.,No,Public CFTT timeline
+hammar2026_incident,A,No,Part.*,Yes,Hal.,No,Testbed + synthetic
+tian2026_gala,A,Yes,Part.*,Yes,Hal.,No,Public microservice (2)
+cherif2026_dfir,A,Yes,No,Yes,Hal.,No,Public CFTT+CTF (1.35k)
+michelet2026_hey,A,Yes,Part.*,Yes,No,No,Controlled 4 DF tasks
+saha2025_malaware,A,Yes,No,Yes,No,No,Public Cuckoo (133)
+jones2025_analysing,A,No,No,Yes,No,No,Simulated IR scenarios
+lu2025_logbabylon,A,Yes,Part.*,Yes,No,No,Public system logs
+tellache2025_advancing,A,Yes,No,Yes,Hal.,No,Real + sim SIEM alerts
+alharthi2026_automating,A,Yes,No,Yes,PI,Yes,AWS/Azure cloud logs
+liu2025_autobnb2,A,No,Part.*,Yes,No,No,B&B tabletop + breaches
+alsaleh2026_assisted,A,Yes,No,Yes,No,No,Synthetic Vol3 dumps
+hammar2026_hallucination,A,Yes,Part.*,Yes,Hal.,No,4 public IR datasets
+loumachi2025_advancing,A,No,Part.*,Yes,No,No,Synthetic IR timeline
+landauer2026_cam,A,Yes,No,Yes,No,No,Public CAM-LDS (Linux)
+fedynyshyn2026_evaluating,A,Yes,No,Yes,Hal.,No,Mobile image set (434)
+gao2026_hierarchical,A,Yes,No,Yes,No,No,33-node cyber testbed
+albeez2026_cyberfluxai,A,Yes,Part.*,Yes,Hal.,No,CIDDS + synthetic
+yu2026_locard,A,Yes,No,Yes,Adv.,No,Public Thor25 (151k)
+xing2026_vct,B,Yes,No,Yes,Tamp.,No,Synthetic conv. ledger
+jia2026_promptlocate,B,Yes,No,Yes,PI,Yes,11 datasets / 16 attacks
+ortizgarces2026_large,B,Yes,No,Yes,Tamp.,No,Public conv. (3.97M)

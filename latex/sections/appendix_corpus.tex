@@ -1,65 +1,136 @@
 \appendix
-\section*{Appendix: Complete Orthogonal Coding Matrix ($N=44$) and PRISMA 2020 Compliance}
+\section*{Complete Orthogonal Coding Matrix ($N=100$) and PRISMA 2020 Compliance}
 \label{app:corpus_matrix}
-Table~\ref{tab:master_corpus} catalogs all $N=44$ validated core studies ordered chronologically, reporting publication year, venue type (J: journal; P: proceedings), forensic direction (A: LLMs for DFIR; B: Forensics of LLMs), study type (Emp.: empirical/system/benchmark; Surv.: survey/roadmap), thematic subdomain, deployment locality (distinguishing explicit \textit{Cloud API} from \textit{Unspecified}), agentic scope, and Crossref/OpenAlex citation counts.
+Tables~\ref{tab:master_corpus_p1} and~\ref{tab:master_corpus_p2} catalog all $N=100$ validated core studies ordered chronologically, reporting publication year, venue type (J: journal; P: archival proceedings), database provenance (CR: Crossref; S: Scopus; W: Web of Science), forensic direction (A: LLMs for DFIR; B: Forensics of LLMs), study type (Emp.: empirical system, benchmark, dataset, or artifact study; Surv.: survey or roadmap), thematic subdomain, deployment locality, agentic scope, and OpenAlex citation count.
 
-\textbf{PRISMA 2020 Reporting Summary:} Title/Abstract (Items 1--2: Title, Abstract); Rationale and Objectives (Items 3--4: Section~\ref{sec:introduction}); Eligibility Criteria, Information Sources, Search Strategy, and Selection Process (Items 5--8: Section~\ref{sec:methodology}, Table~\ref{tab:query_strings}, Fig.~\ref{fig:prisma_flowchart}); Data Items and Pilot Risk-of-Bias Appraisal (Items 10--11: Section~\ref{sec:methodology}, Table~\ref{tab:qa_audit}); Synthesis Results and Sensitivity Analysis (Items 16--20: Sections~\ref{sec:bibliometrics}--\ref{sec:anti_forensics}, Table~\ref{tab:master_corpus}); Limitations and Discussion (Item 23: Section~\ref{sec:discussion}); Protocol Registration and Deviations (Item 24: Section~\ref{sec:methodology}); Competing Interests and Data Availability (Items 25--27: Endmatter).
+\textbf{PRISMA 2020 Reporting Summary:} Title/Abstract (Items 1--2: Title, Abstract); Rationale and Objectives (Items 3--4: Section~\ref{sec:introduction}); Eligibility Criteria, Information Sources, Search Strategy, Selection, and Data Collection Process (Items 5--9: Section~\ref{sec:methodology}, Table~\ref{tab:query_strings}, Fig.~\ref{fig:prisma_flowchart}); Data Items and Full-Text Risk-of-Bias Appraisal (Items 10--11: Section~\ref{sec:methodology}, Table~\ref{tab:qa_audit}); Synthesis Methods (Item 13: Sections~\ref{sec:methodology}--\ref{sec:bibliometrics}); Quantitative Meta-Analysis Items (Items 12, 14--15, 21--22: not applicable, as qualitative and bibliometric synthesis was conducted without pooled effect sizes); Synthesis Results and Sensitivity Analysis (Items 16--20: Sections~\ref{sec:bibliometrics}--\ref{sec:anti_forensics}, Tables~\ref{tab:master_corpus_p1}--\ref{tab:master_corpus_p2}); Limitations and Discussion (Item 23: Section~\ref{sec:discussion}); Protocol Registration and Deviations (Item 24: Section~\ref{sec:methodology}); Competing Interests and Data Availability (Items 25--27: Endmatter).
 
 \begin{table*}[!t]
-\caption{Complete Orthogonal Classification of the Validated Core Corpus ($N=44$, Ordered Chronologically)}
-\label{tab:master_corpus}
+\caption{Complete Orthogonal Classification of the Validated Core Corpus ($N=100$, Part I: Studies 1--50, 2023--2025)}
+\label{tab:master_corpus_p1}
 \centering
-\fontsize{6.3pt}{7.2pt}\selectfont
-\setlength{\tabcolsep}{3.2pt}
-\begin{tabular}{rlcccccccr}
+\fontsize{6.0pt}{6.9pt}\selectfont
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{rlccccccccr}
 \toprule
-\textbf{\#} & \textbf{Study Citation (Short Label)} & \textbf{Yr} & \textbf{Pub} & \textbf{Axis} & \textbf{Type} & \textbf{Subdomain} & \textbf{Deployment} & \textbf{Agentic} & \textbf{CR/OA} \\
+\textbf{\#} & \textbf{Study Citation (Short Label)} & \textbf{Yr} & \textbf{Pub} & \textbf{DB} & \textbf{Axis} & \textbf{Type} & \textbf{Subdomain} & \textbf{Deployment} & \textbf{Agentic} & \textbf{OA} \\
 \midrule
-1 & Chernyshev et al. (LLM Log Forensics)~\cite{chernyshev2023_towards} & 2023 & P & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & -- & 14/29 \\
-2 & Scanlon et al. (ChatGPT DFIR)~\cite{scanlon2023_chatgpt} & 2023 & J & A & Surv. & Triage/Report & N/A (Surv./Subj.) & -- & 74/190 \\
-3 & Scanlon et al. (Age of ChatGPT)~\cite{scanlon2023_digital} & 2023 & J & A & Surv. & Triage/Report & N/A (Surv./Subj.) & -- & 15/34 \\
-4 & Michelet \& Breitinger (Report Writing)~\cite{michelet2024_chatgpt} & 2024 & J & A & Emp. & Triage/Report & Local/Offline & -- & 41/92 \\
-5 & Oh et al. (volGPT Ransomware RAM)~\cite{oh2024_volgpt} & 2024 & J & A & Emp. & Memory (RAM) & Unspecified & -- & 21/51 \\
-6 & Walker et al. (AutoGen Artifacts)~\cite{walker2024_forensic} & 2024 & P & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & Target & 6/14 \\
-7 & Xu et al. (Transforming DF)~\cite{xu2024_transforming} & 2024 & P & A & Emp. & Triage/Report & Unspecified & -- & 15/22 \\
-8 & Alharthi \& Yasaei (Cloud Forensics)~\cite{alharthi2025_llmpowered} & 2025 & P & A & Emp. & IR/Logs/SOC & Unspecified & -- & 2/8 \\
-9 & Chakir \& Lahsen-Cherif (ForensicsData)~\cite{chakir2025_forensicsdata} & 2025 & P & A & Emp. & Triage/Report & Cross (incl. Open) & -- & 3/4 \\
-10 & Clark \& Chen (RoBERTa Windows API)~\cite{clark2025_large} & 2025 & J & A & Emp. & Malware/RE & Local/Offline & -- & 0/0 \\
-11 & Farber (Crime Scene Image Triage)$^\dagger$~\cite{farber2025_scpaiscp} & 2025 & J & A & Emp. & Triage/Report & Cloud API & -- & 36/53 \\
-12 & George et al. (CTI Knowledge Graphs)~\cite{george2025_llm} & 2025 & P & A & Emp. & IR/Logs/SOC & Cloud API & -- & 0/0 \\
-13 & Khatiwala et al. (DFKG Reliability)~\cite{khatiwala2025_evaluating} & 2025 & P & A & Emp. & Triage/Report & Cloud API & -- & 4/16 \\
-14 & Kim et al. (Law Enforcement Mobile)~\cite{kim2025_digital} & 2025 & J & A & Emp. & Triage/Report & Cloud API & -- & 14/32 \\
-15 & Liu (AutoBnB Multi-Agent IR)~\cite{liu2025_autobnb} & 2025 & P & A & Emp. & IR/Logs/SOC & Unspecified & Tool & 13/23 \\
-16 & Matsuda et al. (Sigma MCP IR)~\cite{matsuda2025_enhancing} & 2025 & P & A & Emp. & IR/Logs/SOC & Unspecified & -- & 1/1 \\
-17 & Michelet et al. (Fine-Tuning DF)~\cite{michelet2025_finetuning} & 2025 & J & A & Emp. & Triage/Report & Local/Offline & -- & 8/11 \\
-18 & Sharma et al. (ForensicLLM 8B)~\cite{sharma2025_forensicllm} & 2025 & J & A & Emp. & Triage/Report & Local/Offline & -- & 26/59 \\
-19 & Studiawan et al. (Timeline Benchmark)~\cite{studiawan2025_towards} & 2025 & J & A & Emp. & IR/Logs/SOC & Cross (incl. Open) & -- & 6/19 \\
-20 & Wickramasekara et al. (DF Survey)~\cite{wickramasekara2025_exploring} & 2025 & J & A & Surv. & Triage/Report & N/A (Surv./Subj.) & -- & 28/88 \\
-21 & Xu \& Deng (DF Evidence Analysis)$^*$~\cite{xu2025_enhancing} & 2025 & P & A & Emp. & Triage/Report & Unspecified & -- & 2/4 \\
-22 & Zheng et al. (AV-Agent Malware)~\cite{zheng2025_avagent} & 2025 & J & A & Emp. & Malware/RE & Unspecified & Tool & 3/7 \\
-23 & Zhou et al. (Forensic Intel. Graphs)~\cite{zhou2025_forensic} & 2025 & P & A & Emp. & Triage/Report & Unspecified & -- & 2/3 \\
-24 & Chernyshev et al. (DF Capabilities)~\cite{chernyshev2026_large} & 2026 & J & A & Surv. & Triage/Report & N/A (Surv./Subj.) & -- & 4/28 \\
-25 & Gharaibeh \& Baggili (Rusting Vol3)~\cite{gharaibeh2026_rusting} & 2026 & J & A & Emp. & Memory (RAM) & Unspecified & -- & 0/0 \\
-26 & Hammar et al. (IR DSS Companion)$^*$~\cite{hammar2026_a} & 2026 & P & A & Emp. & IR/Logs/SOC & Local/Offline & -- & 0/0 \\
-27 & Hammar et al. (Lightweight IR NDSS)~\cite{hammar2026_incident} & 2026 & P & A & Emp. & IR/Logs/SOC & Local/Offline & -- & 14/23 \\
-28 & Jelodar et al. (Software/Malware Rev.)~\cite{jelodar2026_large} & 2026 & J & A & Surv. & Malware/RE & N/A (Surv./Subj.) & -- & 31/81 \\
-29 & Johnson et al. (Gaming Chat Triage)~\cite{johnson2026_aiassisted} & 2026 & P & A & Emp. & Triage/Report & Cloud API & -- & 0/0 \\
-30 & Kao et al. (Local Wallet RAM 8B)~\cite{kao2026_a} & 2026 & J & A & Emp. & Memory (RAM) & Local/Offline & -- & 0/0 \\
-31 & Kim et al. (Evidence Prompt Injection)~\cite{kim2026_evidenceborne} & 2026 & J & A & Emp. & Triage/Report & Cloud API & -- & 0/0 \\
-32 & Ko et al. (Pig Butchering Triage)~\cite{ko2026_humansupervised} & 2026 & J & A & Emp. & Triage/Report & Cloud API & -- & 0/0 \\
-33 & Meskova et al. (Transformer Malware)~\cite{meskova2026_aidriven} & 2026 & P & A & Emp. & Malware/RE & Unspecified & -- & 1/1 \\
-34 & Ozyurt et al. (Android APK Agents)~\cite{ozyurt2026_llmorchestrated} & 2026 & P & A & Emp. & Malware/RE & Cloud API & Tool & 0/0 \\
-35 & Satter et al. (MCP Memory Forensics)~\cite{satter2026_with} & 2026 & J & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & Target & 0/1 \\
-36 & Sava et al. (TRIAGE-CPG PE Binaries)~\cite{sava2026_triagecpg} & 2026 & P & A & Emp. & Malware/RE & Cross (incl. Open) & -- & 0/0 \\
-37 & Scanlon (AI Evidence \& Readiness)~\cite{scanlon2026_investigation} & 2026 & J & B & Surv. & Forensics of LLM & N/A (Surv./Subj.) & -- & 0/1 \\
-38 & Sudheer et al. (LSB Steganography)$^*$~\cite{sudheer2026_least} & 2026 & P & A & Emp. & Legal/XAI/Stego & Unspecified & -- & 0/0 \\
-39 & Tian et al. (GALA Microservices)$^\dagger$~\cite{tian2026_gala} & 2026 & P & A & Emp. & IR/Logs/SOC & Unspecified & Tool & 0/4 \\
-40 & Tiwari \& Nene (X-ForensicNet)~\cite{tiwari2026_xforensicnet} & 2026 & P & A & Emp. & Legal/XAI/Stego & Local/Offline & Tool & 0/0 \\
-41 & Trivedi (Premise Bias \& FRE 702)~\cite{trivedi2026_when} & 2026 & J & A & Emp. & Legal/XAI/Stego & Cloud API & -- & 0/0 \\
-42 & Xu et al. (Mobile Local LLM RAM)~\cite{xu2026_recovering} & 2026 & P & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & -- & 0/1 \\
-43 & Yoo \& Jeong (Keyword Augmentation)~\cite{yoo2026_scpllmscp} & 2026 & J & A & Emp. & Triage/Report & Cloud API & -- & 0/0 \\
-44 & {\"O}zg{\"o}zler et al. (ED-ASOC)~\cite{zgzler2026_eventdriven} & 2026 & P & A & Emp. & IR/Logs/SOC & Unspecified & Tool & 1/3 \\
+1 & Chernyshev et al. (Towards Large Language Model...)~\cite{chernyshev2023_towards} & 2023 & P & CR+S+W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & -- & 29 \\
+2 & Scanlon et al. (ChatGPT for digital forensic...)~\cite{scanlon2023_chatgpt} & 2023 & J & CR+S+W & A & Surv. & Triage/Report & N/A (Surv./Subj.) & -- & 190 \\
+3 & Scanlon et al. (Digital forensic investigation in...)~\cite{scanlon2023_digital} & 2023 & J & CR+W & A & Surv. & Triage/Report & N/A (Surv./Subj.) & -- & 34 \\
+4 & Lin (Thelma: Threat Hunting Enhanced...)~\cite{lin2024_thelma} & 2024 & P & W & A & Emp. & IR/Logs/SOC & Unspecified & Tool & 6 \\
+5 & Michelet \& Breitinger (ChatGPT, Llama, can you write my...)~\cite{michelet2024_chatgpt} & 2024 & J & CR+S+W & A & Emp. & Triage/Report & Cross (Open) & -- & 92 \\
+6 & Oh et al. (volGPT: Evaluation on triaging...)~\cite{oh2024_volgpt} & 2024 & J & CR+W & A & Emp. & Memory (RAM) & Unspecified & -- & 51 \\
+7 & Pan et al. (RAGLog: Log Anomaly Detection...)~\cite{pan2024_raglog} & 2024 & P & W & A & Emp. & IR/Logs/SOC & Unspecified & -- & 82 \\
+8 & Walker et al. (Forensic Analysis of Artifacts...)~\cite{walker2024_forensic} & 2024 & P & CR+W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & Target & 14 \\
+9 & Xu et al. (Transforming Digital Forensics...)~\cite{xu2024_transforming} & 2024 & P & CR+S+W & A & Emp. & Triage/Report & Unspecified & -- & 22 \\
+10 & Alharthi \& Yasaei (LLM-Powered Automated Cloud...)~\cite{alharthi2025_llmpowered} & 2025 & P & CR+W & A & Emp. & IR/Logs/SOC & Unspecified & -- & 8 \\
+11 & Azhari et al. (CubeMig: MTD Live Migration in...)~\cite{azhari2025_cubemig} & 2025 & P & W & A & Emp. & IR/Logs/SOC & Unspecified & -- & 0 \\
+12 & Baral et al. (Autonomous Cyber Incident...)~\cite{baral2025_autonomous} & 2025 & P & W & A & Emp. & IR/Logs/SOC & Unspecified & Tool & 14 \\
+13 & Chakir \& Lahsen-Cherif (ForensicsData: A Digital...)~\cite{chakir2025_forensicsdata} & 2025 & P & CR+S+W & A & Emp. & Triage/Report & Cross (Open) & -- & 4 \\
+14 & Clark \& Chen (Large Language Model-Based...)~\cite{clark2025_large} & 2025 & J & CR & A & Emp. & Malware/RE & Local/Offline & -- & 0 \\
+15 & De Santis et al. (CFA-bench: Cybersecurity Forensic...)~\cite{desantis2025_cfa} & 2025 & P & W & A & Emp. & IR/Logs/SOC & Unspecified & Tool & 12 \\
+16 & Farber (AI as a decision support tool in...)$^\dagger$~\cite{farber2025_scpaiscp} & 2025 & J & CR+W & A & Emp. & Triage/Report & Cloud API & -- & 53 \\
+17 & Fellicious et al. (MemBERT: Foundation model for...)~\cite{fellicious2025_membert} & 2025 & P & W & A & Emp. & Memory (RAM) & Local/Offline & -- & 0 \\
+18 & Gendi \& Andritsos (LLM-Driven Event Log Generation...)~\cite{gendi2025_llm} & 2025 & P & W & A & Emp. & IR/Logs/SOC & Cloud API & -- & 2 \\
+19 & George et al. (LLM and Knowledge Graphs for...)~\cite{george2025_llm} & 2025 & P & CR & A & Emp. & IR/Logs/SOC & Cloud API & -- & 0 \\
+20 & Jones et al. (Analysing the role of LLMs in...)~\cite{jones2025_analysing} & 2025 & J & W & A & Emp. & IR/Logs/SOC & Cloud API & -- & 17 \\
+21 & Khatiwala et al. (Evaluating the Reliability of...)~\cite{khatiwala2025_evaluating} & 2025 & P & CR+W & A & Emp. & Triage/Report & Cloud API & -- & 16 \\
+22 & Kim et al. (Automated Timeline-Based Forensic...)~\cite{kim2025_automated} & 2025 & P & W & A & Emp. & IR/Logs/SOC & Local/Offline & -- & 2 \\
+23 & Kim et al. (Digital forensics in law...)~\cite{kim2025_digital} & 2025 & J & CR+W & A & Emp. & Triage/Report & Cloud API & -- & 32 \\
+24 & Kim et al. (Your forensic AI-assistant,...)~\cite{kim2025_your} & 2025 & J & W & A & Emp. & Triage/Report & Unspecified & -- & 10 \\
+25 & Lang \& Schreck (Leveraging LLMs for Memory...)~\cite{lang2025_leveraging} & 2025 & J & S+W & A & Emp. & Memory (RAM) & Cloud API & -- & 9 \\
+26 & Liu (AutoBnB: Multi-Agent Incident...)~\cite{liu2025_autobnb} & 2025 & P & CR & A & Emp. & IR/Logs/SOC & Unspecified & Tool & 23 \\
+27 & Liu \& Anwar (AutoBnB-RAG: Enhancing...)~\cite{liu2025_autobnb2} & 2025 & P & W & A & Emp. & IR/Logs/SOC & Cloud API & Tool & 13 \\
+28 & Loumachi et al. (Advancing Cyber Incident Timeline...)~\cite{loumachi2025_advancing} & 2025 & J & W & A & Emp. & IR/Logs/SOC & Local/Offline & -- & 82 \\
+29 & Lu et al. (LogBabylon: A Unified Framework...)~\cite{lu2025_logbabylon} & 2025 & P & W & A & Emp. & IR/Logs/SOC & Cross (Open) & -- & 6 \\
+30 & Matsuda et al. (Enhancing Incident Response...)~\cite{matsuda2025_enhancing} & 2025 & P & CR & A & Emp. & IR/Logs/SOC & Unspecified & -- & 1 \\
+31 & Michelet et al. (Fine-Tuning Large Language Models...)~\cite{michelet2025_finetuning} & 2025 & J & CR+W & A & Emp. & Triage/Report & Local/Offline & -- & 11 \\
+32 & Parsonage \& Dempsey (Automated Generative AI-Driven...)~\cite{parsonage2025_automated} & 2025 & P & S & A & Emp. & Legal/XAI/Stego & Unspecified & -- & 10 \\
+33 & Ramadan et al. (Reconstructing Judicial Digital...)~\cite{ramadan2025_reconstructing} & 2025 & P & W & A & Emp. & Triage/Report & Unspecified & -- & 2 \\
+34 & Saha et al. (MaLAware: Automating the...)~\cite{saha2025_malaware} & 2025 & P & W & A & Emp. & Malware/RE & Local/Offline & -- & 17 \\
+35 & Salem \& Al-Tamimi (OpenLLMs for Malware Threat...)~\cite{salem2025_openllms} & 2025 & P & W & A & Emp. & Malware/RE & Local/Offline & -- & 1 \\
+36 & Saluja \& Bhavsar (KDCFI AI-based knowledge...)~\cite{saluja2025_kdcfi} & 2025 & J & W & A & Emp. & IR/Logs/SOC & Unspecified & -- & 3 \\
+37 & Shang et al. (Thumb: A forensic automation...)~\cite{shang2025_thumb} & 2025 & J & W & A & Emp. & Triage/Report & Unspecified & -- & 4 \\
+38 & Sharma et al. (ForensicLLM: A local large...)~\cite{sharma2025_forensicllm} & 2025 & J & CR+S+W & A & Emp. & Triage/Report & Local/Offline & -- & 59 \\
+39 & Studiawan et al. (Towards a standardized...)~\cite{studiawan2025_towards} & 2025 & J & CR+W & A & Emp. & IR/Logs/SOC & Cross (Open) & -- & 19 \\
+40 & Sudheer et al. (Demo: A Real-time Multi-Agent...)$^*$~\cite{sudheer2025_demo} & 2025 & P & W & A & Emp. & IR/Logs/SOC & Unspecified & Tool & 4 \\
+41 & Tellache et al. (Advancing Autonomous Incident...)~\cite{tellache2025_advancing} & 2025 & P & W & A & Emp. & IR/Logs/SOC & Cross (Open) & -- & 39 \\
+42 & Wickramasekara et al. (AutoDFBench: A Framework for AI...)~\cite{wickramasekara2025_autodfbench} & 2025 & P & W & A & Emp. & Triage/Report & Unspecified & -- & 10 \\
+43 & Wickramasekara et al. (Exploring the potential of large...)~\cite{wickramasekara2025_exploring} & 2025 & J & CR+W & A & Surv. & Triage/Report & N/A (Surv./Subj.) & -- & 88 \\
+44 & Xu \& Deng (Enhancing Digital Forensics...)$^*$~\cite{xu2025_enhancing} & 2025 & P & CR+S+W & A & Emp. & Triage/Report & Unspecified & -- & 4 \\
+45 & Xu et al. (Leveraging Large Language Models...)~\cite{xu2025_leveraging} & 2025 & P & W & A & Emp. & Triage/Report & Unspecified & -- & 2 \\
+46 & Zaharia et al. (GView: A Survey of Binary...)~\cite{zaharia2025_gview} & 2025 & P & W & A & Surv. & Malware/RE & N/A (Surv./Subj.) & -- & 0 \\
+47 & Zheng et al. (AV-Agent: A Bottom-Up...)~\cite{zheng2025_avagent} & 2025 & J & CR & A & Emp. & Malware/RE & Unspecified & Tool & 7 \\
+48 & Zhou et al. (Forensic Intelligence Graphs: An...)~\cite{zhou2025_forensic} & 2025 & P & CR+W & A & Emp. & Triage/Report & Unspecified & -- & 3 \\
+49 & Albeez et al. (CyberFluxAI: A GenAI-Powered...)~\cite{albeez2026_cyberfluxai} & 2026 & J & W & A & Emp. & IR/Logs/SOC & Cloud API & -- & 2 \\
+50 & Alharthi \& Kawaminami-Garcia (Automating Cloud Security and...)~\cite{alharthi2026_automating} & 2026 & P & W & A & Emp. & IR/Logs/SOC & Unspecified & -- & 1 \\
 \bottomrule
-\multicolumn{10}{p{17.0cm}}{\tiny Note: CR/OA denotes Crossref vs.\ OpenAlex citation counts (Nov 2026). $^*$Archival short/companion paper ($<4$ pp., $n=3$). $^\dagger$Domain-adjacent empirical boundary study ($n=2$). Sensitivity exclusion of all five marked entries ($N_{\text{sens}}=39$) alters key corpus proportions by $<3.7$ percentage points.}
+\multicolumn{11}{p{17.2cm}}{\tiny Note: DB indicates retrieval provenance (CR: Crossref; S: Scopus; W: Web of Science). Pub: J = journal article, P = archival proceedings. Axis: A = LLMs for DFIR, B = Forensics of LLM Systems. OA: OpenAlex citation count (Dec 2026). $^*$Archival short/demo paper ($n=4$). $^\dagger$Domain-adjacent empirical boundary study ($n=2$).}
+\end{tabular}
+\end{table*}
+
+\begin{table*}[!t]
+\caption{Complete Orthogonal Classification of the Validated Core Corpus ($N=100$, Part II: Studies 51--100, 2026)}
+\label{tab:master_corpus_p2}
+\centering
+\fontsize{6.0pt}{6.9pt}\selectfont
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{rlccccccccr}
+\toprule
+\textbf{\#} & \textbf{Study Citation (Short Label)} & \textbf{Yr} & \textbf{Pub} & \textbf{DB} & \textbf{Axis} & \textbf{Type} & \textbf{Subdomain} & \textbf{Deployment} & \textbf{Agentic} & \textbf{OA} \\
+\midrule
+51 & Al-Saleh et al. (AI-assisted semantic...)~\cite{alsaleh2026_assisted} & 2026 & J & W & A & Emp. & Memory (RAM) & Cloud API & -- & 2 \\
+52 & Al-Saleh et al. (Temporal reconstruction of...)~\cite{alsaleh2026_temporal} & 2026 & J & W & A & Emp. & Memory (RAM) & Unspecified & -- & 0 \\
+53 & Cherif et al. (DFIR-Metric: A Benchmark Dataset...)~\cite{cherif2026_dfir} & 2026 & P & S+W & A & Emp. & Triage/Report & Cross (Open) & -- & 18 \\
+54 & Chernyshev et al. (Large language models in digital...)~\cite{chernyshev2026_large} & 2026 & J & CR+S+W & A & Surv. & Triage/Report & N/A (Surv./Subj.) & -- & 28 \\
+55 & Dehing et al. (Structured Report Generation...)~\cite{dehing2026_structured} & 2026 & P & W & A & Emp. & Triage/Report & Cross (Open) & -- & 4 \\
+56 & Fedynyshyn et al. (Evaluating Multimodal LLMs for...)~\cite{fedynyshyn2026_evaluating} & 2026 & J & W & A & Emp. & Triage/Report & Cross (Open) & Tool & 7 \\
+57 & Gao et al. (Hierarchical Agentic Incident...)~\cite{gao2026_hierarchical} & 2026 & P & W & A & Emp. & IR/Logs/SOC & Local/Offline & Tool & 0 \\
+58 & Gharaibeh \& Baggili (Rusting Volatility: Accelerating...)~\cite{gharaibeh2026_rusting} & 2026 & J & CR+W & A & Emp. & Memory (RAM) & Cloud API & -- & 0 \\
+59 & Hammar et al. (A Decision-Support System for...)$^*$~\cite{hammar2026_a} & 2026 & P & CR+W & A & Emp. & IR/Logs/SOC & Local/Offline & -- & 0 \\
+60 & Hammar et al. (Hallucination-Resistant Security...)~\cite{hammar2026_hallucination} & 2026 & P & W & A & Emp. & IR/Logs/SOC & Local/Offline & -- & 5 \\
+61 & Hammar et al. (Incident Response Planning Using...)~\cite{hammar2026_incident} & 2026 & P & CR & A & Emp. & IR/Logs/SOC & Local/Offline & -- & 23 \\
+62 & Herrador \& Rehberger (SpAIware: Uncovering a novel...)~\cite{herrador2026_spaiware} & 2026 & J & W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & Target & 27 \\
+63 & Hilgert et al. (Chances and Challenges of the...)~\cite{hilgert2026_chances} & 2026 & P & W & A & Surv. & Legal/XAI/Stego & N/A (Surv./Subj.) & -- & 6 \\
+64 & Hur et al. (STAFT: Privacy-preserving...)~\cite{hur2026_staft} & 2026 & J & W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & Target & 1 \\
+65 & Jelodar et al. (Large language model (LLM) for...)~\cite{jelodar2026_large} & 2026 & J & CR & A & Surv. & Malware/RE & N/A (Surv./Subj.) & -- & 81 \\
+66 & Jia et al. (PromptLocate: Localizing Prompt...)~\cite{jia2026_promptlocate} & 2026 & P & W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & -- & 65 \\
+67 & Johnson et al. (AI-Assisted Forensic Triage of...)~\cite{johnson2026_aiassisted} & 2026 & P & CR & A & Emp. & Triage/Report & Cloud API & -- & 0 \\
+68 & Kao et al. (A Local Hierarchical LLM...)~\cite{kao2026_a} & 2026 & J & CR+W & A & Emp. & Memory (RAM) & Local/Offline & -- & 0 \\
+69 & Kassa et al. (Intention Recognition for Digital...)~\cite{kassa2026_intention} & 2026 & J & W & A & Emp. & Legal/XAI/Stego & Cloud API & Tool & 0 \\
+70 & Kim et al. (CPR: Corrupted PDF recovery...)~\cite{kim2026_cpr} & 2026 & J & W & A & Emp. & Triage/Report & Unspecified & -- & 1 \\
+71 & Kim et al. (Evidence-borne prompt injection...)~\cite{kim2026_evidenceborne} & 2026 & J & CR+W & A & Emp. & Triage/Report & Cloud API & -- & 0 \\
+72 & Ko et al. (Human-supervised LLM triage of...)~\cite{ko2026_humansupervised} & 2026 & J & CR+W & A & Emp. & Triage/Report & Cloud API & -- & 0 \\
+73 & Landauer et al. (CAM-LDS: cyber attack...)~\cite{landauer2026_cam} & 2026 & J & W & A & Emp. & IR/Logs/SOC & Cloud API & -- & 4 \\
+74 & Ledjaki et al. (Prompt Scene Investigation:...)~\cite{ledjaki2026_prompt} & 2026 & P & S+W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & -- & 1 \\
+75 & Lin et al. (LLM-Driven Alert Correlation and...)~\cite{lin2026_llm} & 2026 & J & W & A & Emp. & IR/Logs/SOC & Local/Offline & -- & 0 \\
+76 & Ma et al. (A forensic artifact survey of...)~\cite{ma2026_forensic} & 2026 & J & W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & Target & 2 \\
+77 & Meconi \& Henseler (Integrating generative AI into...)~\cite{meconi2026_integrating} & 2026 & J & W & A & Emp. & Triage/Report & Cloud API & -- & 2 \\
+78 & Meskova et al. (AI-Driven Malware Defense:...)~\cite{meskova2026_aidriven} & 2026 & P & CR & A & Emp. & Malware/RE & Unspecified & -- & 1 \\
+79 & Michelet et al. (Hey GPT-OSS, looks like you got...)~\cite{michelet2026_hey} & 2026 & J & S+W & A & Emp. & Legal/XAI/Stego & Local/Offline & -- & 6 \\
+80 & Ortiz-Garcés et al. (Large-scale conversational data...)~\cite{ortizgarces2026_large} & 2026 & J & W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & -- & 0 \\
+81 & Ozyurt et al. (LLM-Orchestrated Multi-Agent...)~\cite{ozyurt2026_llmorchestrated} & 2026 & P & CR & A & Emp. & Malware/RE & Cloud API & Tool & 0 \\
+82 & Panta et al. (Seeing the evidence: A forensic...)~\cite{panta2026_seeing} & 2026 & J & W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & -- & 0 \\
+83 & Pawlaszczyk et al. (AI-based automated SQL query...)~\cite{pawlaszczyk2026_based} & 2026 & J & W & A & Emp. & Triage/Report & Local/Offline & -- & 5 \\
+84 & Ramp{\'a}{\v{s}}ek et al. (AI traces and e-evidence in...)~\cite{rampasek2026_traces} & 2026 & J & W & B & Surv. & Forensics of LLM & N/A (Surv./Subj.) & -- & 0 \\
+85 & Satter et al. (With or without logs: Memory...)~\cite{satter2026_with} & 2026 & J & CR+W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & Target & 1 \\
+86 & Saunders et al. (Applications and Limitations of...)~\cite{saunders2026_applications} & 2026 & P & S & A & Surv. & Triage/Report & N/A (Surv./Subj.) & -- & 0 \\
+87 & Sava et al. (TRIAGE-CPG: A Cross-Model Study...)~\cite{sava2026_triagecpg} & 2026 & P & CR & A & Emp. & Malware/RE & Cross (Open) & -- & 0 \\
+88 & Scanlon (Investigation of large language...)~\cite{scanlon2026_investigation} & 2026 & J & CR & B & Surv. & Forensics of LLM & N/A (Surv./Subj.) & -- & 1 \\
+89 & Sudheer et al. (Least Significant Bit...)$^*$~\cite{sudheer2026_least} & 2026 & P & CR & A & Emp. & Legal/XAI/Stego & Unspecified & -- & 0 \\
+90 & Suryavanshi \& Pachghare (Intelligent Audit Log Query...)~\cite{suryavanshi2026_intelligent} & 2026 & P & W & A & Emp. & IR/Logs/SOC & Unspecified & -- & 0 \\
+91 & Tian et al. (GALA: Graph-Augmented LLM Agents...)$^\dagger$~\cite{tian2026_gala} & 2026 & P & CR & A & Emp. & IR/Logs/SOC & Cross (Open) & Tool & 4 \\
+92 & Tiwari \& Nene (X-ForensicNet: An Explainable...)~\cite{tiwari2026_xforensicnet} & 2026 & P & CR & A & Emp. & Legal/XAI/Stego & Local/Offline & Tool & 0 \\
+93 & Torstensson et al. (Risk-Driven Deployment and...)~\cite{torstensson2026_risk} & 2026 & J & W & A & Emp. & Legal/XAI/Stego & Unspecified & -- & 1 \\
+94 & Trivedi (When the Tool Agrees with You:...)~\cite{trivedi2026_when} & 2026 & J & CR & A & Emp. & Legal/XAI/Stego & Cloud API & -- & 0 \\
+95 & Wu et al. (RAM-Weaver: An LLM-driven...)~\cite{wu2026_ram} & 2026 & J & W & A & Emp. & Memory (RAM) & Unspecified & -- & 0 \\
+96 & Xing et al. (VCT: A Verifiable Transcript...)~\cite{xing2026_vct} & 2026 & J & W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & -- & 1 \\
+97 & Xu et al. (Recovering and Rehosting Mobile...)~\cite{xu2026_recovering} & 2026 & P & CR+W & B & Emp. & Forensics of LLM & N/A (Surv./Subj.) & -- & 1 \\
+98 & Yoo \& Jeong (LLM -based keyword augmentation...)~\cite{yoo2026_scpllmscp} & 2026 & J & CR & A & Emp. & Triage/Report & Cloud API & -- & 0 \\
+99 & Yu \& Knottenbelt (LOCARD: An Agentic Framework for...)~\cite{yu2026_locard} & 2026 & P & W & A & Emp. & Triage/Report & Cloud API & Tool & 5 \\
+100 & Özgözler et al. (Event-Driven Agentic SOC...)~\cite{zgzler2026_eventdriven} & 2026 & P & CR & A & Emp. & IR/Logs/SOC & Unspecified & Tool & 3 \\
+\bottomrule
+\multicolumn{11}{p{17.2cm}}{\tiny Note: Deployment localities reflect 100/100 abstracts plus full-text verification across 26 open-access empirical PDFs. Sensitivity exclusion of all six $^*$/$^\dagger$ entries ($N_{\text{sens}}=94$) alters all primary corpus proportions by $\le 1.0$ percentage point. OpenAlex DOI coverage is 99/100 (Wu et al.~\cite{wu2026_ram} verified via Web of Science).}
 \end{tabular}
 \end{table*}

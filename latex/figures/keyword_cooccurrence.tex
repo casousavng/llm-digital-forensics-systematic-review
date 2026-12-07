@@ -6,40 +6,41 @@
     edge/.style={draw, gray!55}
 ]
   % Central hub
-  \node[node, fill=blue!18, draw=blue!70!black] (llm) at (0,0) {LLM / GenAI\\($n=44$)};
+  \node[node, fill=blue!18, draw=blue!70!black] (llm) at (0,0) {LLM / GenAI\\($n=100$)};
 
   % Outer ring arranged to eliminate node crossings
-  \node[node, fill=blue!10, draw=blue!60!black] (df) at (-2.6,1.55) {Digital Forensics\\($n=26$)};
-  \node[node, fill=purple!10, draw=purple!60!black] (leg) at (0.0,2.35) {Legal /\\Admissibility ($n=7$)};
-  \node[node, fill=blue!10, draw=blue!60!black] (tr) at (2.6,1.55) {Evidence Triage\\($n=18$)};
-  \node[node, fill=red!10, draw=red!60!black] (adv) at (3.35,0.0) {Adversarial /\\Prompt Inj. ($n=7$)};
-  \node[node, fill=orange!15, draw=orange!70!black] (ir) at (2.5,-1.55) {Incident Response\\($n=12$)};
-  \node[node, fill=orange!10, draw=orange!60!black] (agt) at (0.15,-2.35) {Multi-Agent\\($n=8$)};
-  \node[node, fill=teal!12, draw=teal!60!black] (mal) at (-1.95,-2.25) {Malware \& RE\\($n=7$)};
-  \node[node, fill=gray!14, draw=gray!60!black] (mem) at (-3.35,-0.95) {Memory\\($n=5$)};
-  \node[node, fill=green!14, draw=green!55!black] (loc) at (-3.25,0.35) {Local / Fine-Tuned\\($n=9$)};
+  \node[node, fill=blue!10, draw=blue!60!black] (df) at (-2.6,1.55) {Digital Forensics\\($n=65$)};
+  \node[node, fill=purple!10, draw=purple!60!black] (leg) at (0.0,2.35) {Legal / XAI /\\Custody ($n=24$)};
+  \node[node, fill=blue!10, draw=blue!60!black] (tr) at (2.6,1.55) {Triage / Reports /\\Datasets ($n=65$)};
+  \node[node, fill=red!10, draw=red!60!black] (adv) at (3.45,0.0) {Adversarial /\\Prompt Inj. ($n=23$)};
+  \node[node, fill=orange!15, draw=orange!70!black] (ir) at (2.5,-1.55) {Incident Response\\\& Logs ($n=41$)};
+  \node[node, fill=orange!10, draw=orange!60!black] (agt) at (0.15,-2.35) {Agentic / MCP\\($n=27$)};
+  \node[node, fill=teal!12, draw=teal!60!black] (mal) at (-1.95,-2.25) {Malware \& RE\\($n=16$)};
+  \node[node, fill=gray!14, draw=gray!60!black] (mem) at (-3.35,-0.95) {Memory\\($n=15$)};
+  \node[node, fill=green!14, draw=green!55!black] (loc) at (-3.25,0.35) {Local / Fine-Tuned\\($n=33$)};
 
-  % Hub edges (n >= 5)
-  \draw[edge, line width=2.2pt, blue!50] (llm) -- node[above right, font=\tiny, text=black!75]{26} (df);
-  \draw[edge, line width=1.8pt, blue!50] (llm) -- node[above left, font=\tiny, text=black!75]{18} (tr);
-  \draw[edge, line width=1.3pt, orange!60] (llm) -- node[above right, font=\tiny, text=black!75]{12} (ir);
-  \draw[edge, line width=1.1pt, green!55!black] (llm) -- node[above, font=\tiny, text=black!75]{9} (loc);
-  \draw[edge, line width=1.0pt, orange!60] (llm) -- node[right, font=\tiny, text=black!75]{8} (agt);
-  \draw[edge, line width=0.9pt, teal!60] (llm) -- node[left, font=\tiny, text=black!75]{7} (mal);
-  \draw[edge, line width=0.9pt, red!55] (llm) -- node[above, font=\tiny, text=black!75]{7} (adv);
-  \draw[edge, line width=0.9pt, purple!55] (llm) -- node[right, font=\tiny, text=black!75]{7} (leg);
-  \draw[edge, line width=0.7pt, gray!70] (llm) -- node[below, font=\tiny, text=black!75]{5} (mem);
+  % Hub edges
+  \draw[edge, line width=2.2pt, blue!50] (llm) -- node[above right, font=\tiny, text=black!75]{65} (df);
+  \draw[edge, line width=2.2pt, blue!50] (llm) -- node[above left, font=\tiny, text=black!75]{65} (tr);
+  \draw[edge, line width=1.6pt, orange!60] (llm) -- node[above right, font=\tiny, text=black!75]{41} (ir);
+  \draw[edge, line width=1.3pt, green!55!black] (llm) -- node[above, font=\tiny, text=black!75]{33} (loc);
+  \draw[edge, line width=1.1pt, orange!60] (llm) -- node[right, font=\tiny, text=black!75]{27} (agt);
+  \draw[edge, line width=1.0pt, purple!55] (llm) -- node[right, font=\tiny, text=black!75]{24} (leg);
+  \draw[edge, line width=1.0pt, red!55] (llm) -- node[above, font=\tiny, text=black!75]{23} (adv);
+  \draw[edge, line width=0.8pt, teal!60] (llm) -- node[left, font=\tiny, text=black!75]{16} (mal);
+  \draw[edge, line width=0.8pt, gray!70] (llm) -- node[below, font=\tiny, text=black!75]{15} (mem);
 
-  % Perimeter & thematic co-occurrence edges (n >= 4)
-  \draw[edge, line width=1.5pt, blue!60!black] (df) to[bend right=12] node[above, font=\tiny, text=black!75]{14} (tr);
-  \draw[edge, line width=0.8pt, green!50!black] (df) -- node[left, font=\tiny, text=black!75]{6} (loc);
-  \draw[edge, line width=0.8pt, purple!55] (df) -- node[above left, font=\tiny, text=black!75]{6} (leg);
-  \draw[edge, line width=0.7pt, green!50!black, dashed] (loc) to[bend left=18] node[above, pos=0.65, font=\tiny, text=black!70]{5} (tr);
-  \draw[edge, line width=0.6pt, purple!55] (tr) -- node[above right, font=\tiny, text=black!75]{4} (leg);
-  \draw[edge, line width=0.6pt, orange!60] (ir) -- node[below right, font=\tiny, text=black!75]{4} (agt);
-  \draw[edge, line width=0.6pt, red!55] (ir) -- node[right, font=\tiny, text=black!75]{4} (adv);
+  % Perimeter & thematic co-occurrence edges (n >= 12)
+  \draw[edge, line width=1.8pt, blue!60!black] (df) to[bend right=14] node[fill=white, inner sep=1pt, pos=0.35, font=\tiny, text=black!80]{46} (tr);
+  \draw[edge, line width=1.2pt, green!50!black] (df) -- node[fill=white, inner sep=1pt, font=\tiny, text=black!80]{23} (loc);
+  \draw[edge, line width=1.2pt, purple!55] (df) -- node[fill=white, inner sep=1pt, font=\tiny, text=black!80]{22} (leg);
+  \draw[edge, line width=1.0pt, green!50!black, dashed] (loc) to[bend left=22] node[fill=white, inner sep=1pt, pos=0.72, font=\tiny, text=black!75]{22} (tr);
+  \draw[edge, line width=1.0pt, purple!55] (tr) -- node[fill=white, inner sep=1pt, font=\tiny, text=black!80]{17} (leg);
+  \draw[edge, line width=1.1pt, orange!60] (ir) -- node[fill=white, inner sep=1pt, font=\tiny, text=black!80]{12} (agt);
+  \draw[edge, line width=1.1pt, red!55] (ir) -- node[fill=white, inner sep=1pt, font=\tiny, text=black!80]{14} (adv);
+  \draw[edge, line width=1.2pt, orange!55, dashed] (tr) to[bend right=24] node[fill=white, inner sep=1pt, pos=0.5, font=\tiny, text=black!80]{28} (ir);
 \end{tikzpicture}%
 }
-\caption{Controlled-term co-occurrence network across titles and OpenAlex reconstructed abstracts of the validated corpus ($N=44$). Edge weights denote exact document co-occurrence counts ($\ge 4$).}
+\caption{Controlled-term co-occurrence network across titles and abstracts of the multi-database corpus ($N=100$). Edge weights denote exact document co-occurrence counts (major cross-theme edges $\ge 12$).}
 \label{fig:keyword_cooccurrence}
 \end{figure}

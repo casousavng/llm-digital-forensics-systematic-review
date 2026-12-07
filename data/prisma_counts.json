@@ -1,19 +1,34 @@
 {
-  "identificacao_unica_pos_coleta": 691,
-  "titulos_invalidos_curtos_removidos": 6,
-  "triagem_registos": 685,
-  "triagem_excluidos": 568,
-  "triagem_motivos": {
-    "EC1_nao_digital": 17,
-    "EC2_sem_genai": 123,
-    "EC3_sem_forense_digital": 230,
-    "EC4_tipo_ou_janela": 198
+  "identification_crossref_unique": 691,
+  "identification_scopus_raw": 100,
+  "identification_wos_raw": 463,
+  "identification_total_combined": 1254,
+  "dedup_scopus_vs_crossref": 19,
+  "dedup_wos_vs_crossref": 42,
+  "dedup_wos_vs_scopus": 7,
+  "dedup_internal": 1,
+  "dedup_total_cross_db": 69,
+  "removed_invalid_short_titles": 6,
+  "screened_total": 1179,
+  "screened_crossref": 685,
+  "screened_novel_scopus_wos": 494,
+  "stage1_excl_total": 871,
+  "stage1_excl_breakdown": {
+    "EC1_physical_medical": 23,
+    "EC2_no_genai_llm": 266,
+    "EC3_no_dfir": 249,
+    "EC4_ineligible_type_window": 333
   },
-  "elegibilidade_avaliados": 117,
-  "elegibilidade_excluidos": 73,
-  "elegibilidade_motivos": {
-    "EC3_rq_ou_periferico": 65,
-    "EC4_capitulo_livro_serie": 8
+  "eligibility_assessed_total": 308,
+  "eligibility_assessed_crossref": 117,
+  "eligibility_assessed_novel_scopus_wos": 191,
+  "eligibility_excl_total": 208,
+  "eligibility_excl_breakdown": {
+    "EC2_non_llm_classical": 8,
+    "EC3_peripheral_non_core": 178,
+    "EC4_book_poster_no_doi": 22
   },
-  "incluidos_total": 44
+  "included_total": 100,
+  "included_from_crossref": 44,
+  "included_new_scopus_wos": 56
 }
