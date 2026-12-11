@@ -1,83 +1,154 @@
 {
-  "total_sections": 9,
-  "total_words": 5873,
+  "source": "/Users/andresousa/Documents/Faculdade/Mestrado/1\u00ba Ano - 1\u00ba Semestre/2a. An\u00e1lise Forense Digital/Trabalhos/Trabalho Final (Artigo)/latex/main.tex",
+  "total_sections": 13,
+  "total_words": 11850,
   "sections": [
     {
       "section": "Abstract",
-      "words": 102,
-      "sjtu": 15.43,
-      "lynote": 7.9,
-      "radar": 1.06,
-      "consensus": "HUMAN"
+      "words": 211,
+      "sjtu": 11.29,
+      "lynote": 15.1,
+      "radar": 0.53,
+      "consensus": "HUMAN",
+      "markers": []
     },
     {
-      "section": "I. Introduction",
-      "words": 684,
-      "sjtu": 3.54,
-      "lynote": 18.2,
-      "radar": 7.0,
-      "consensus": "HUMAN"
+      "section": "Introduction",
+      "words": 733,
+      "sjtu": 8.03,
+      "lynote": 18.9,
+      "radar": 4.89,
+      "consensus": "HUMAN",
+      "markers": [
+        {
+          "phrase": "to summarize",
+          "count": 1
+        },
+        {
+          "phrase": "notably",
+          "count": 1
+        }
+      ]
     },
     {
-      "section": "II. Review Methodology",
-      "words": 873,
-      "sjtu": 4.96,
-      "lynote": 13.5,
-      "radar": 4.32,
-      "consensus": "HUMAN"
+      "section": "Review Methodology",
+      "words": 2147,
+      "sjtu": 7.46,
+      "lynote": 15.8,
+      "radar": 1.32,
+      "consensus": "HUMAN",
+      "markers": []
     },
     {
-      "section": "III. Bibliometric Analysis (RQ1)",
-      "words": 605,
-      "sjtu": 3.8,
-      "lynote": 20.9,
-      "radar": 1.14,
-      "consensus": "HUMAN"
+      "section": "Bibliometric Analysis (RQ1)",
+      "words": 1367,
+      "sjtu": 15.71,
+      "lynote": 12.5,
+      "radar": 0.77,
+      "consensus": "HUMAN",
+      "markers": []
     },
     {
-      "section": "IV. Operational Forensic Applications and Targets (RQ2)",
-      "words": 620,
-      "sjtu": 9.93,
-      "lynote": 9.6,
-      "radar": 9.28,
-      "consensus": "HUMAN"
+      "section": "Operational Forensic Applications and Targets (RQ2)",
+      "words": 2395,
+      "sjtu": 9.52,
+      "lynote": 9.4,
+      "radar": 1.2,
+      "consensus": "HUMAN",
+      "markers": []
     },
     {
-      "section": "V. Chain of Custody, Cryptography and Verifiability (RQ3)",
-      "words": 1260,
-      "sjtu": 4.45,
-      "lynote": 9.1,
-      "radar": 12.09,
-      "consensus": "HUMAN"
+      "section": "Chain of Custody, Cryptography and Verifiability (RQ3)",
+      "words": 1862,
+      "sjtu": 8.45,
+      "lynote": 11.3,
+      "radar": 0.65,
+      "consensus": "HUMAN",
+      "markers": []
     },
     {
-      "section": "VI. Anti-Forensics and Adversarial Threats (RQ4)",
-      "words": 812,
-      "sjtu": 6.24,
-      "lynote": 20.6,
-      "radar": 1.03,
-      "consensus": "HUMAN"
+      "section": "Anti-Forensics and Adversarial Threats (RQ4)",
+      "words": 1155,
+      "sjtu": 8.95,
+      "lynote": 21.7,
+      "radar": 0.87,
+      "consensus": "HUMAN",
+      "markers": [
+        {
+          "phrase": "to summarize",
+          "count": 1
+        }
+      ]
     },
     {
-      "section": "VII. Discussion and Future Directions",
-      "words": 607,
-      "sjtu": 1.73,
-      "lynote": 10.5,
-      "radar": 3.36,
-      "consensus": "HUMAN"
+      "section": "Discussion and Future Directions",
+      "words": 1202,
+      "sjtu": 11.8,
+      "lynote": 24.7,
+      "radar": 0.94,
+      "consensus": "HUMAN",
+      "markers": []
     },
     {
-      "section": "VIII. Conclusion",
-      "words": 310,
-      "sjtu": 5.91,
-      "lynote": 6.0,
-      "radar": 2.91,
-      "consensus": "HUMAN"
+      "section": "Conclusion",
+      "words": 414,
+      "sjtu": 11.16,
+      "lynote": 22.5,
+      "radar": 0.61,
+      "consensus": "HUMAN",
+      "markers": []
+    },
+    {
+      "section": "Complete Orthogonal Coding Matrix (N=160) and PRISMA 2020 Compliance",
+      "words": 130,
+      "sjtu": 10.3,
+      "lynote": 9.0,
+      "radar": 5.87,
+      "consensus": "HUMAN",
+      "markers": []
+    },
+    {
+      "section": "Data Availability Statement",
+      "words": 124,
+      "sjtu": 17.71,
+      "lynote": 19.6,
+      "radar": 4.59,
+      "consensus": "HUMAN",
+      "markers": []
+    },
+    {
+      "section": "Acknowledgment and Generative AI Disclosure",
+      "words": 81,
+      "sjtu": 37.9,
+      "lynote": 25.5,
+      "radar": 73.46,
+      "consensus": "HUMAN",
+      "markers": []
+    },
+    {
+      "section": "Conflict of Interest Statement",
+      "words": 29,
+      "sjtu": 93.52,
+      "lynote": 20.3,
+      "radar": 99.58,
+      "consensus": "AI",
+      "markers": []
     }
   ],
   "average": {
-    "sjtu": 6.22,
-    "lynote": 12.9,
-    "radar": 4.69
-  }
+    "sjtu": 19.37,
+    "lynote": 17.41,
+    "radar": 15.02
+  },
+  "weighted_average": {
+    "sjtu": 10.36,
+    "lynote": 15.35,
+    "radar": 2.04
+  },
+  "marker_total": 3,
+  "cache": {
+    "hits": 0,
+    "misses": 139
+  },
+  "overall": "REVIEW"
 }

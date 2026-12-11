@@ -2,8 +2,8 @@
 \centering
 \resizebox{0.94\textwidth}{!}{%
 \begin{tikzpicture}[
-    box/.style={draw, rectangle, rounded corners=2pt, text width=4.6cm, align=left, font=\scriptsize, inner sep=3.5pt, fill=gray!5},
-    excl/.style={draw, rectangle, rounded corners=2pt, text width=3.7cm, align=left, font=\scriptsize, inner sep=3pt, fill=gray!12},
+    box/.style={draw=blue!40!black, rectangle, rounded corners=2pt, text width=4.6cm, align=left, font=\scriptsize, inner sep=3.5pt, fill=blue!6},
+    excl/.style={draw=red!45!black, rectangle, rounded corners=2pt, text width=3.7cm, align=left, font=\scriptsize, inner sep=3pt, fill=red!8},
     head/.style={font=\scriptsize\bfseries, align=center, text width=8cm},
     arr/.style={-latex', thick}
 ]
@@ -56,7 +56,7 @@ Companion report: 1};
 \node[box, below=0.45cm of oelig] (oinc) {\textbf{Studies included via other methods ($n=35$)}};
 
 % ---------------- Total ----------------
-\node[draw, rectangle, rounded corners=2pt, fill=gray!18, font=\scriptsize, align=center, inner sep=4pt] (total) at ($(dbinc.south)!0.5!(oinc.south |- dbinc.south) + (0,-1.0)$) {\textbf{Total studies included in review ($N=160$)}\\
+\node[draw=blue!60!black, rectangle, rounded corners=2pt, fill=blue!16, font=\scriptsize, align=center, inner sep=4pt] (total) at ($(dbinc.south)!0.5!(oinc.south |- dbinc.south) + (0,-1.0)$) {\textbf{Total studies included in review ($N=160$)}\\
 95 journal articles $\mid$ 65 conference/workshop papers $\mid$ Axis~A: 137 $\mid$ Axis~B: 23};
 
 \draw[arr] (id) -- (pre);

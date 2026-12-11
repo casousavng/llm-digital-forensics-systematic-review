@@ -5,12 +5,12 @@
   % Panel A: six operational subdomains (N=160); scale x = n * 0.06
   \node[anchor=west, font=\scriptsize\bfseries] at (0,5.25) {(a) Thematic Subdomain Distribution ($N=160$)};
   \foreach \y/\lbl/\n/\pct/\col in {
-    4.65/{Triage, Reporting \& Datasets}/59/{36.9\%}/black!75,
-    4.10/{Incident Response \& Logs}/50/{31.3\%}/black!65,
-    3.55/{Forensics of LLM Systems}/23/{14.4\%}/black!55,
-    3.00/{Malware \& Reverse Eng.}/10/{6.3\%}/black!45,
-    2.45/{Admissibility, XAI \& Stego}/10/{6.3\%}/black!40,
-    1.90/{Volatile Memory Forensics}/8/{5.0\%}/black!35%
+    4.65/{Triage, Reporting \& Datasets}/59/{36.9\%}/blue!65!black,
+    4.10/{Incident Response \& Logs}/50/{31.3\%}/blue!55!black,
+    3.55/{Forensics of LLM Systems}/23/{14.4\%}/teal!70!black,
+    3.00/{Malware \& Reverse Eng.}/10/{6.3\%}/blue!45!black,
+    2.45/{Admissibility, XAI \& Stego}/10/{6.3\%}/blue!35!black,
+    1.90/{Volatile Memory Forensics}/8/{5.0\%}/blue!30!black%
   } {
     \node[anchor=east, font=\tiny] at (3.45,\y) {\lbl};
     \fill[\col] (3.55,\y-0.16) rectangle ({3.55+\n*0.06},\y+0.16);
@@ -24,36 +24,35 @@
 
   % Forensic direction: A 137 (85.6%), B 23 (14.4%)
   \node[anchor=east, font=\tiny] at (3.45,0.58) {Forensic Direction ($N=160$)};
-  \fill[black!70] (3.55,0.42) rectangle ({3.55+4.4*0.856},0.74);
-  \fill[gray!35] ({3.55+4.4*0.856},0.42) rectangle ({3.55+4.4},0.74);
+  \fill[blue!60!black] (3.55,0.42) rectangle ({3.55+4.4*0.856},0.74);
+  \fill[teal!70!black] ({3.55+4.4*0.856},0.42) rectangle ({3.55+4.4},0.74);
   \node[white, font=\tiny] at (5.45,0.58) {LLMs for DFIR: 85.6\% ($n=137$)};
-  \node[anchor=west, font=\tiny\bfseries] at (8.00,0.58) {14.4\%};
+  \node[anchor=west, font=\tiny\bfseries, text=teal!70!black] at (8.00,0.58) {14.4\%};
 
   % Study type: empirical 148 (92.5%), surveys 12 (7.5%)
   \node[anchor=east, font=\tiny] at (3.45,0.05) {Study Type ($N=160$)};
-  \fill[black!60] (3.55,-0.11) rectangle ({3.55+4.4*0.925},0.21);
-  \fill[gray!35] ({3.55+4.4*0.925},-0.11) rectangle ({3.55+4.4},0.21);
+  \fill[blue!50!black] (3.55,-0.11) rectangle ({3.55+4.4*0.925},0.21);
+  \fill[gray!65] ({3.55+4.4*0.925},-0.11) rectangle ({3.55+4.4},0.21);
   \node[white, font=\tiny] at (5.50,0.05) {Empirical: 92.5\% ($n=148$)};
-  \node[anchor=west, font=\tiny\bfseries] at (8.00,0.05) {7.5\%};
+  \node[anchor=west, font=\tiny\bfseries, text=gray!70!black] at (8.00,0.05) {7.5\%};
 
   % Deployment locality, empirical Axis A tools (n=127): cloud 27, not reported 54, cross 13, local 33
   \node[anchor=east, font=\tiny] at (3.45,-0.48) {Empirical Tools ($n=127$)};
-  \fill[black!80] (3.55,-0.64) rectangle ({3.55+4.4*0.213},-0.32);
-  \fill[gray!25] ({3.55+4.4*0.213},-0.64) rectangle ({3.55+4.4*0.638},-0.32);
-  \fill[gray!55] ({3.55+4.4*0.638},-0.64) rectangle ({3.55+4.4*0.740},-0.32);
-  \fill[black!50] ({3.55+4.4*0.740},-0.64) rectangle ({3.55+4.4},-0.32);
-  \node[white, font=\tiny] at (4.02,-0.48) {Cloud 21.3\%};
-  \node[black, font=\tiny] at (5.40,-0.48) {Not reported 42.5\%};
-  \node[anchor=west, font=\tiny\bfseries] at (8.00,-0.48) {26.0\%};
+  \fill[red!65!black] (3.55,-0.64) rectangle ({3.55+4.4*0.213},-0.32);
+  \fill[red!30!gray!65] ({3.55+4.4*0.213},-0.64) rectangle ({3.55+4.4*0.638},-0.32);
+  \fill[yellow!75!black] ({3.55+4.4*0.638},-0.64) rectangle ({3.55+4.4*0.740},-0.32);
+  \fill[green!55!black] ({3.55+4.4*0.740},-0.64) rectangle ({3.55+4.4},-0.32);
+  \node[white, font=\tiny] at (5.40,-0.48) {Not reported 42.5\%};
+  \node[anchor=west, font=\tiny\bfseries, text=green!50!black] at (8.00,-0.48) {26.0\%};
 
   % Agentic scope: non-agentic 125 (78.1%), agentic 35 (21.9%)
   \node[anchor=east, font=\tiny] at (3.45,-1.01) {Agentic Scope ($N=160$)};
-  \fill[gray!35] (3.55,-1.17) rectangle ({3.55+4.4*0.781},-0.85);
-  \fill[black!70] ({3.55+4.4*0.781},-1.17) rectangle ({3.55+4.4},-0.85);
+  \fill[gray!45] (3.55,-1.17) rectangle ({3.55+4.4*0.781},-0.85);
+  \fill[orange!80!black] ({3.55+4.4*0.781},-1.17) rectangle ({3.55+4.4},-0.85);
   \node[black, font=\tiny] at (5.25,-1.01) {Non-agentic: 78.1\% ($n=125$)};
-  \node[anchor=west, font=\tiny\bfseries] at (8.00,-1.01) {21.9\%};
+  \node[anchor=west, font=\tiny\bfseries, text=orange!80!black] at (8.00,-1.01) {21.9\%};
 
-  \node[anchor=west, font=\tiny, text=black!80, align=left] at (0,-1.65) {\textit{Segments:} Forensics of LLMs ($n=23$); surveys ($n=12$); explicit cloud ($n=27$), not reported ($n=54$),\\cross-model open ($n=13$, 10.2\%), dedicated local (right, $n=33$); agentic ($n=35$: 28 tools, 7 targets).};
+  \node[anchor=west, font=\tiny, text=black!80, align=left] at (0,-1.65) {\textit{Segments:} Forensics of LLMs ($n=23$); surveys ($n=12$); explicit cloud (red, $n=27$), not reported ($n=54$),\\cross-model open (yellow, 10.2\%, $n=13$), dedicated local (green, $n=33$); agentic ($n=35$: 28 tools, 7 targets).};
 \end{tikzpicture}%
 }
 \caption{Thematic subdomains and orthogonal structural indicators ($N=160$). Deployment locality is coded only for empirical LLM-for-DFIR tools ($n=127$); ``not reported'' means that the study does not state where inference runs.}
