@@ -1,0 +1,37 @@
+
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[
+    node distance=1.2cm and 0.5cm,
+    box/.style={draw, rectangle, rounded corners=2pt, text width=6.8cm, align=left, font=\scriptsize, inner sep=5pt, fill=gray!5},
+    arr/.style={-latex', thick}
+]
+
+\node[box] (id) {\textbf{Identification:}\\
+Records identified via Crossref API ($n = 691$)\\
+Duplicates removed prior to screening ($n = 6$)};
+
+\node[box, below=0.8cm of id] (screen) {\textbf{Screening Phase:}\\
+Records screened by Title and Abstract ($n = 685$)\\
+Records excluded ($n = 568$):\\
+\quad $\bullet$ EC1 (Non-digital forensics): $n = 192$\\
+\quad $\bullet$ EC2 (No GenAI/LLM component): $n = 284$\\
+\quad $\bullet$ EC4 (Out of date range / Grey literature): $n = 92$};
+
+\node[box, below=0.8cm of screen] (elig) {\textbf{Eligibility Assessment:}\\
+Full-text articles assessed for eligibility ($n = 117$)\\
+Articles excluded with justification ($n = 73$):\\
+\quad $\bullet$ EC3 (Superficial mention, non-core venue): $n = 57$\\
+\quad $\bullet$ EC4 (Book chapters / Non-refereed collections): $n = 16$};
+
+\node[box, below=0.8cm of elig, fill=blue!5] (incl) {\textbf{Included in Systematic Synthesis (Core Corpus):}\\
+Final studies included in quantitative bibliometric analysis and in-depth qualitative taxonomy ($n = 44$)};
+
+\draw[arr] (id) -- (screen);
+\draw[arr] (screen) -- (elig);
+\draw[arr] (elig) -- (incl);
+
+\end{tikzpicture}
+\caption{PRISMA 2020 Flow Diagram depicting record identification, screening, and inclusion phases ($N=44$).}
+\label{fig:prisma_flowchart}
+\end{figure}

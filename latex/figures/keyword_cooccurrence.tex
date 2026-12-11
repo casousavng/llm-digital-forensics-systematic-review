@@ -1,46 +1,72 @@
 \begin{figure}[!t]
 \centering
 \resizebox{\columnwidth}{!}{%
-\begin{tikzpicture}[
-    node/.style={draw, rounded corners=3pt, align=center, font=\tiny\bfseries, inner sep=3pt},
-    edge/.style={draw, gray!55}
-]
-  % Central hub
-  \node[node, fill=blue!18, draw=blue!70!black] (llm) at (0,0) {LLM / GenAI\\($n=100$)};
-
-  % Outer ring arranged to eliminate node crossings
-  \node[node, fill=blue!10, draw=blue!60!black] (df) at (-2.6,1.55) {Digital Forensics\\($n=65$)};
-  \node[node, fill=purple!10, draw=purple!60!black] (leg) at (0.0,2.35) {Legal / XAI /\\Custody ($n=24$)};
-  \node[node, fill=blue!10, draw=blue!60!black] (tr) at (2.6,1.55) {Triage / Reports /\\Datasets ($n=65$)};
-  \node[node, fill=red!10, draw=red!60!black] (adv) at (3.45,0.0) {Adversarial /\\Prompt Inj. ($n=23$)};
-  \node[node, fill=orange!15, draw=orange!70!black] (ir) at (2.5,-1.55) {Incident Response\\\& Logs ($n=41$)};
-  \node[node, fill=orange!10, draw=orange!60!black] (agt) at (0.15,-2.35) {Agentic / MCP\\($n=27$)};
-  \node[node, fill=teal!12, draw=teal!60!black] (mal) at (-1.95,-2.25) {Malware \& RE\\($n=16$)};
-  \node[node, fill=gray!14, draw=gray!60!black] (mem) at (-3.35,-0.95) {Memory\\($n=15$)};
-  \node[node, fill=green!14, draw=green!55!black] (loc) at (-3.25,0.35) {Local / Fine-Tuned\\($n=33$)};
-
-  % Hub edges
-  \draw[edge, line width=2.2pt, blue!50] (llm) -- node[above right, font=\tiny, text=black!75]{65} (df);
-  \draw[edge, line width=2.2pt, blue!50] (llm) -- node[above left, font=\tiny, text=black!75]{65} (tr);
-  \draw[edge, line width=1.6pt, orange!60] (llm) -- node[above right, font=\tiny, text=black!75]{41} (ir);
-  \draw[edge, line width=1.3pt, green!55!black] (llm) -- node[above, font=\tiny, text=black!75]{33} (loc);
-  \draw[edge, line width=1.1pt, orange!60] (llm) -- node[right, font=\tiny, text=black!75]{27} (agt);
-  \draw[edge, line width=1.0pt, purple!55] (llm) -- node[right, font=\tiny, text=black!75]{24} (leg);
-  \draw[edge, line width=1.0pt, red!55] (llm) -- node[above, font=\tiny, text=black!75]{23} (adv);
-  \draw[edge, line width=0.8pt, teal!60] (llm) -- node[left, font=\tiny, text=black!75]{16} (mal);
-  \draw[edge, line width=0.8pt, gray!70] (llm) -- node[below, font=\tiny, text=black!75]{15} (mem);
-
-  % Perimeter & thematic co-occurrence edges (n >= 12)
-  \draw[edge, line width=1.8pt, blue!60!black] (df) to[bend right=14] node[fill=white, inner sep=1pt, pos=0.35, font=\tiny, text=black!80]{46} (tr);
-  \draw[edge, line width=1.2pt, green!50!black] (df) -- node[fill=white, inner sep=1pt, font=\tiny, text=black!80]{23} (loc);
-  \draw[edge, line width=1.2pt, purple!55] (df) -- node[fill=white, inner sep=1pt, font=\tiny, text=black!80]{22} (leg);
-  \draw[edge, line width=1.0pt, green!50!black, dashed] (loc) to[bend left=22] node[fill=white, inner sep=1pt, pos=0.72, font=\tiny, text=black!75]{22} (tr);
-  \draw[edge, line width=1.0pt, purple!55] (tr) -- node[fill=white, inner sep=1pt, font=\tiny, text=black!80]{17} (leg);
-  \draw[edge, line width=1.1pt, orange!60] (ir) -- node[fill=white, inner sep=1pt, font=\tiny, text=black!80]{12} (agt);
-  \draw[edge, line width=1.1pt, red!55] (ir) -- node[fill=white, inner sep=1pt, font=\tiny, text=black!80]{14} (adv);
-  \draw[edge, line width=1.2pt, orange!55, dashed] (tr) to[bend right=24] node[fill=white, inner sep=1pt, pos=0.5, font=\tiny, text=black!80]{28} (ir);
+\begin{tikzpicture}[font=\scriptsize]
+  \node[anchor=east] at (-0.39,0.00) {Digital Forensics (DF)};
+  \draw[fill=black!80] (-0.310,-0.310) rectangle (0.310,0.310); \node[white, font=\scriptsize\bfseries] at (0.000,0.00) {117};
+  \node[anchor=east] at (-0.39,-0.62) {Triage / Reports / Datasets (TR)};
+  \draw[draw=gray!60, fill=black!60] (-0.310,-0.930) rectangle (0.310,-0.310); \node[white] at (0.000,-0.62) {56};
+  \draw[fill=black!80] (0.310,-0.930) rectangle (0.930,-0.310); \node[white, font=\scriptsize\bfseries] at (0.620,-0.62) {74};
+  \node[anchor=east] at (-0.39,-1.24) {Incident Response \& Logs (IR)};
+  \draw[draw=gray!60, fill=black!45] (-0.310,-1.550) rectangle (0.310,-0.930); \node[white] at (0.000,-1.24) {42};
+  \draw[draw=gray!60, fill=black!36] (0.310,-1.550) rectangle (0.930,-0.930); \node[black] at (0.620,-1.24) {34};
+  \draw[fill=black!80] (0.930,-1.550) rectangle (1.550,-0.930); \node[white, font=\scriptsize\bfseries] at (1.240,-1.24) {77};
+  \node[anchor=east] at (-0.39,-1.86) {Agentic / MCP (AG)};
+  \draw[draw=gray!60, fill=black!25] (-0.310,-2.170) rectangle (0.310,-1.550); \node[black] at (0.000,-1.86) {23};
+  \draw[draw=gray!60, fill=black!22] (0.310,-2.170) rectangle (0.930,-1.550); \node[black] at (0.620,-1.86) {21};
+  \draw[draw=gray!60, fill=black!29] (0.930,-2.170) rectangle (1.550,-1.550); \node[black] at (1.240,-1.86) {27};
+  \draw[fill=black!80] (1.550,-2.170) rectangle (2.170,-1.550); \node[white, font=\scriptsize\bfseries] at (1.860,-1.86) {44};
+  \node[anchor=east] at (-0.39,-2.48) {Legal / XAI / Custody (LG)};
+  \draw[draw=gray!60, fill=black!43] (-0.310,-2.790) rectangle (0.310,-2.170); \node[white] at (0.000,-2.48) {40};
+  \draw[draw=gray!60, fill=black!25] (0.310,-2.790) rectangle (0.930,-2.170); \node[black] at (0.620,-2.48) {23};
+  \draw[draw=gray!60, fill=black!18] (0.930,-2.790) rectangle (1.550,-2.170); \node[black] at (1.240,-2.48) {17};
+  \draw[draw=gray!60, fill=black!9] (1.550,-2.790) rectangle (2.170,-2.170); \node[black] at (1.860,-2.48) {8};
+  \draw[fill=black!80] (2.170,-2.790) rectangle (2.790,-2.170); \node[white, font=\scriptsize\bfseries] at (2.480,-2.48) {44};
+  \node[anchor=east] at (-0.39,-3.10) {Local / Fine-Tuned (LC)};
+  \draw[draw=gray!60, fill=black!24] (-0.310,-3.410) rectangle (0.310,-2.790); \node[black] at (0.000,-3.10) {22};
+  \draw[draw=gray!60, fill=black!21] (0.310,-3.410) rectangle (0.930,-2.790); \node[black] at (0.620,-3.10) {20};
+  \draw[draw=gray!60, fill=black!24] (0.930,-3.410) rectangle (1.550,-2.790); \node[black] at (1.240,-3.10) {22};
+  \draw[draw=gray!60, fill=black!10] (1.550,-3.410) rectangle (2.170,-2.790); \node[black] at (1.860,-3.10) {9};
+  \draw[draw=gray!60, fill=black!11] (2.170,-3.410) rectangle (2.790,-2.790); \node[black] at (2.480,-3.10) {10};
+  \draw[fill=black!80] (2.790,-3.410) rectangle (3.410,-2.790); \node[white, font=\scriptsize\bfseries] at (3.100,-3.10) {38};
+  \node[anchor=east] at (-0.39,-3.72) {Adversarial / Prompt Inj. (AD)};
+  \draw[draw=gray!60, fill=black!17] (-0.310,-4.030) rectangle (0.310,-3.410); \node[black] at (0.000,-3.72) {16};
+  \draw[draw=gray!60, fill=black!13] (0.310,-4.030) rectangle (0.930,-3.410); \node[black] at (0.620,-3.72) {12};
+  \draw[draw=gray!60, fill=black!15] (0.930,-4.030) rectangle (1.550,-3.410); \node[black] at (1.240,-3.72) {14};
+  \draw[draw=gray!60, fill=black!5] (1.550,-4.030) rectangle (2.170,-3.410); \node[black] at (1.860,-3.72) {5};
+  \draw[draw=gray!60, fill=black!9] (2.170,-4.030) rectangle (2.790,-3.410); \node[black] at (2.480,-3.72) {8};
+  \draw[draw=gray!60, fill=black!3] (2.790,-4.030) rectangle (3.410,-3.410); \node[black] at (3.100,-3.72) {3};
+  \draw[fill=black!80] (3.410,-4.030) rectangle (4.030,-3.410); \node[white, font=\scriptsize\bfseries] at (3.720,-3.72) {19};
+  \node[anchor=east] at (-0.39,-4.34) {Malware \& RE (MW)};
+  \draw[draw=gray!60, fill=black!9] (-0.310,-4.650) rectangle (0.310,-4.030); \node[black] at (0.000,-4.34) {8};
+  \draw[draw=gray!60, fill=black!9] (0.310,-4.650) rectangle (0.930,-4.030); \node[black] at (0.620,-4.34) {8};
+  \draw[draw=gray!60, fill=black!6] (0.930,-4.650) rectangle (1.550,-4.030); \node[black] at (1.240,-4.34) {6};
+  \draw[draw=gray!60, fill=black!8] (1.550,-4.650) rectangle (2.170,-4.030); \node[black] at (1.860,-4.34) {7};
+  \draw[draw=gray!60, fill=black!3] (2.170,-4.650) rectangle (2.790,-4.030); \node[black] at (2.480,-4.34) {3};
+  \draw[draw=gray!60, fill=black!6] (2.790,-4.650) rectangle (3.410,-4.030); \node[black] at (3.100,-4.34) {6};
+  \draw[draw=gray!60, fill=black!1] (3.410,-4.650) rectangle (4.030,-4.030); \node[black] at (3.720,-4.34) {1};
+  \draw[fill=black!80] (4.030,-4.650) rectangle (4.650,-4.030); \node[white, font=\scriptsize\bfseries] at (4.340,-4.34) {19};
+  \node[anchor=east] at (-0.39,-4.96) {Memory (ME)};
+  \draw[draw=gray!60, fill=black!15] (-0.310,-5.270) rectangle (0.310,-4.650); \node[black] at (0.000,-4.96) {14};
+  \draw[draw=gray!60, fill=black!4] (0.310,-5.270) rectangle (0.930,-4.650); \node[black] at (0.620,-4.96) {4};
+  \draw[draw=gray!60, fill=black!5] (0.930,-5.270) rectangle (1.550,-4.650); \node[black] at (1.240,-4.96) {5};
+  \draw[draw=gray!60, fill=black!3] (1.550,-5.270) rectangle (2.170,-4.650); \node[black] at (1.860,-4.96) {3};
+  \draw[draw=gray!60, fill=black!3] (2.170,-5.270) rectangle (2.790,-4.650); \node[black] at (2.480,-4.96) {3};
+  \draw[draw=gray!60, fill=black!2] (2.790,-5.270) rectangle (3.410,-4.650); \node[black] at (3.100,-4.96) {2};
+  \draw[draw=gray!60, fill=black!0] (3.410,-5.270) rectangle (4.030,-4.650); \node[black] at (3.720,-4.96) {0};
+  \draw[draw=gray!60, fill=black!3] (4.030,-5.270) rectangle (4.650,-4.650); \node[black] at (4.340,-4.96) {3};
+  \draw[fill=black!80] (4.650,-5.270) rectangle (5.270,-4.650); \node[white, font=\scriptsize\bfseries] at (4.960,-4.96) {14};
+  \node[font=\scriptsize\bfseries] at (0.000,-5.51) {DF};
+  \node[font=\scriptsize\bfseries] at (0.620,-5.51) {TR};
+  \node[font=\scriptsize\bfseries] at (1.240,-5.51) {IR};
+  \node[font=\scriptsize\bfseries] at (1.860,-5.51) {AG};
+  \node[font=\scriptsize\bfseries] at (2.480,-5.51) {LG};
+  \node[font=\scriptsize\bfseries] at (3.100,-5.51) {LC};
+  \node[font=\scriptsize\bfseries] at (3.720,-5.51) {AD};
+  \node[font=\scriptsize\bfseries] at (4.340,-5.51) {MW};
+  \node[font=\scriptsize\bfseries] at (4.960,-5.51) {ME};
 \end{tikzpicture}%
 }
-\caption{Controlled-term co-occurrence network across titles and abstracts of the multi-database corpus ($N=100$). Edge weights denote exact document co-occurrence counts (major cross-theme edges $\ge 12$).}
+\caption{Co-occurrence of nine controlled concepts in titles and abstracts ($N=160$). Diagonal cells give the number of studies matching each concept; off-diagonal cells give the number matching both concepts, with darker shading for higher counts. Concepts are defined by regular expressions archived in the replication package.}
 \label{fig:keyword_cooccurrence}
 \end{figure}

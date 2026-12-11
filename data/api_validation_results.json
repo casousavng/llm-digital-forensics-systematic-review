@@ -1,0 +1,820 @@
+{
+  "alharthi2025_llmpowered": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "LLM-Powered Automated Cloud Forensics: From Log Analysis to Investigation",
+    "authors": [
+      "Alharthi",
+      "Yasaei"
+    ],
+    "year": 2025,
+    "publisher": "IEEE",
+    "venue": "2025 IEEE 18th International Conference on Cloud Computing (CLOUD)",
+    "url": "https://doi.org/10.1109/cloud67622.2025.00012",
+    "bib_key": "alharthi2025_llmpowered",
+    "queried_doi": "10.1109/cloud67622.2025.00012"
+  },
+  "carrier2005": {
+    "status": "NO_DOI_FOUND",
+    "valid": false
+  },
+  "case2014volatility": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Android forensics: Interpretation of timestamps",
+    "authors": [
+      "Kaart",
+      "Laraghy"
+    ],
+    "year": 2014,
+    "publisher": "Elsevier BV",
+    "venue": "Digital Investigation",
+    "url": "https://doi.org/10.1016/j.diin.2014.05.001",
+    "bib_key": "case2014volatility",
+    "queried_doi": "10.1016/j.diin.2014.05.001"
+  },
+  "casey2011": {
+    "status": "NO_DOI_FOUND",
+    "valid": false
+  },
+  "chakir2025_forensicsdata": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "ForensicsData: A Digital Forensics Dataset for Large Language Models",
+    "authors": [
+      "Chakir",
+      "Lahsen-Cherif"
+    ],
+    "year": 2025,
+    "publisher": "IEEE",
+    "venue": "2025 21th International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)",
+    "url": "https://doi.org/10.1109/wimob66857.2025.11257556",
+    "bib_key": "chakir2025_forensicsdata",
+    "queried_doi": "10.1109/wimob66857.2025.11257556"
+  },
+  "chernyshev2023_towards": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Towards Large Language Model (LLM) Forensics Using LLM-based Invocation Log Analysis",
+    "authors": [
+      "Chernyshev",
+      "Baig",
+      "Doss"
+    ],
+    "year": 2023,
+    "publisher": "ACM",
+    "venue": "Proceedings of the 1st ACM Workshop on Large AI Systems and Models with Privacy and Safety Analysis",
+    "url": "https://doi.org/10.1145/3689217.3690616",
+    "bib_key": "chernyshev2023_towards",
+    "queried_doi": "10.1145/3689217.3690616"
+  },
+  "chernyshev2026_large": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Large language models in digital forensics: capabilities, challenges and future directions",
+    "authors": [
+      "Chernyshev",
+      "Baig",
+      "Syed",
+      "Doss",
+      "Shore"
+    ],
+    "year": 2026,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2025.302043",
+    "bib_key": "chernyshev2026_large",
+    "queried_doi": "10.1016/j.fsidi.2025.302043"
+  },
+  "clark2025_large": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Large Language Model-Based Malware Detection for the Windows Operating System",
+    "authors": [
+      "Clark",
+      "Chen"
+    ],
+    "year": 2025,
+    "publisher": "United Scholars Publishing",
+    "venue": "Journal of Cybersecurity, Digital Forensics and Jurisprudence",
+    "url": "https://doi.org/10.65879/3070-5789.2025.01.09",
+    "bib_key": "clark2025_large",
+    "queried_doi": "10.65879/3070-5789.2025.01.09"
+  },
+  "daubert1993": {
+    "status": "NO_DOI_FOUND",
+    "valid": false
+  },
+  "farber2025_scpaiscp": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "<scp>AI</scp>\n                    as a decision support tool in forensic image analysis: A pilot study on integrating large language models into crime scene investigation workflows",
+    "authors": [
+      "Farber"
+    ],
+    "year": 2025,
+    "publisher": "Wiley",
+    "venue": "Journal of Forensic Sciences",
+    "url": "https://doi.org/10.1111/1556-4029.70035",
+    "bib_key": "farber2025_scpaiscp",
+    "queried_doi": "10.1111/1556-4029.70035"
+  },
+  "frye1923": {
+    "status": "NO_DOI_FOUND",
+    "valid": false
+  },
+  "george2025_llm": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "LLM and Knowledge Graphs for Automated Cyber Threat Intelligence and Incident Response",
+    "authors": [
+      "George",
+      "Sayed",
+      "Mostafa",
+      "Zamzam"
+    ],
+    "year": 2025,
+    "publisher": "IEEE",
+    "venue": "2025 IEEE 7th International Conference on Cybernetics, Cognition and Machine Learning Applications (ICCCMLA)",
+    "url": "https://doi.org/10.1109/icccmla66092.2025.11580423",
+    "bib_key": "george2025_llm",
+    "queried_doi": "10.1109/icccmla66092.2025.11580423"
+  },
+  "gharaibeh2026_rusting": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Rusting Volatility: Accelerating memory forensics through LLM-assisted cross-language migration",
+    "authors": [
+      "Gharaibeh",
+      "Baggili"
+    ],
+    "year": 2026,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2026.302129",
+    "bib_key": "gharaibeh2026_rusting",
+    "queried_doi": "10.1016/j.fsidi.2026.302129"
+  },
+  "hammar2026_a": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "A Decision-Support System for Incident Response Using a Lightweight Large Language Model",
+    "authors": [
+      "Hammar",
+      "Alpcan",
+      "Lupu"
+    ],
+    "year": 2026,
+    "publisher": "IEEE",
+    "venue": "NOMS 2026-2026 IEEE Network Operations and Management Symposium",
+    "url": "https://doi.org/10.1109/noms69089.2026.11668303",
+    "bib_key": "hammar2026_a",
+    "queried_doi": "10.1109/noms69089.2026.11668303"
+  },
+  "hammar2026_incident": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Incident Response Planning Using a Lightweight Large Language Model with Reduced Hallucination",
+    "authors": [
+      "Hammar",
+      "Alpcan",
+      "Lupu",
+      "Hammar"
+    ],
+    "year": 2026,
+    "publisher": "Internet Society",
+    "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+    "url": "https://doi.org/10.14722/ndss.2026.240358",
+    "bib_key": "hammar2026_incident",
+    "queried_doi": "10.14722/ndss.2026.240358"
+  },
+  "iso27037_2012": {
+    "status": "NO_DOI_FOUND",
+    "valid": false
+  },
+  "jelodar2026_large": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Large language model (LLM) for software security: Code analysis, malware analysis, reverse engineering",
+    "authors": [
+      "Jelodar",
+      "Bai",
+      "Hamedi",
+      "Mohammadian",
+      "Razavi-Far",
+      "Ghorbani"
+    ],
+    "year": 2026,
+    "publisher": "Elsevier BV",
+    "venue": "Journal of Information Security and Applications",
+    "url": "https://doi.org/10.1016/j.jisa.2026.104390",
+    "bib_key": "jelodar2026_large",
+    "queried_doi": "10.1016/j.jisa.2026.104390"
+  },
+  "johnson2026_aiassisted": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "AI-Assisted Forensic Triage of Multilingual Online Gaming Chats Using Large Language Models",
+    "authors": [
+      "Johnson",
+      "Ibrahem",
+      "Abouyoussef"
+    ],
+    "year": 2026,
+    "publisher": "IEEE",
+    "venue": "2026 IEEE 2nd International Conference on Secure IoT, Assured and Trusted Computing (SATC)",
+    "url": "https://doi.org/10.1109/satc69565.2026.11542366",
+    "bib_key": "johnson2026_aiassisted",
+    "queried_doi": "10.1109/satc69565.2026.11542366"
+  },
+  "kao2026_a": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "A Local Hierarchical LLM Framework for Privacy-Preserving Memory Forensics of Cryptocurrency Wallets",
+    "authors": [
+      "Kao",
+      "Feng",
+      "Li",
+      "Lin"
+    ],
+    "year": 2026,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "venue": "IEEE Access",
+    "url": "https://doi.org/10.1109/access.2026.3682641",
+    "bib_key": "kao2026_a",
+    "queried_doi": "10.1109/access.2026.3682641"
+  },
+  "khatiwala2025_evaluating": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Evaluating the Reliability of Digital Forensic Evidence Discovered by Large Language Model: A Case Study",
+    "authors": [
+      "Khatiwala",
+      "Kwaku Ntiamoah Addai",
+      "Xu"
+    ],
+    "year": 2025,
+    "publisher": "IEEE",
+    "venue": "2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)",
+    "url": "https://doi.org/10.1109/compsac65507.2025.00138",
+    "bib_key": "khatiwala2025_evaluating",
+    "queried_doi": "10.1109/compsac65507.2025.00138"
+  },
+  "kim2025_digital": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Digital forensics in law enforcement: A case study of LLM-driven evidence analysis",
+    "authors": [
+      "Kim",
+      "Lee",
+      "Bae",
+      "Choi",
+      "Kang"
+    ],
+    "year": 2025,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2025.301939",
+    "bib_key": "kim2025_digital",
+    "queried_doi": "10.1016/j.fsidi.2025.301939"
+  },
+  "kim2026_evidenceborne": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Evidence-borne prompt injection in LLM-assisted textual evidence triage",
+    "authors": [
+      "Kim",
+      "Kim",
+      "Min"
+    ],
+    "year": 2026,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2026.302187",
+    "bib_key": "kim2026_evidenceborne",
+    "queried_doi": "10.1016/j.fsidi.2026.302187"
+  },
+  "ko2026_humansupervised": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Human‐supervised\n                    <scp>LLM</scp>\n                    triage of pig butchering complaints: A validation study of multi‐model identifier extraction",
+    "authors": [
+      "Ko",
+      "Kim",
+      "Jang",
+      "Kim"
+    ],
+    "year": 2026,
+    "publisher": "Wiley",
+    "venue": "Journal of Forensic Sciences",
+    "url": "https://doi.org/10.1111/1556-4029.70411",
+    "bib_key": "ko2026_humansupervised",
+    "queried_doi": "10.1111/1556-4029.70411"
+  },
+  "liu2025_autobnb": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "AutoBnB: Multi-Agent Incident Response with Large Language Models",
+    "authors": [
+      "Liu"
+    ],
+    "year": 2025,
+    "publisher": "IEEE",
+    "venue": "2025 13th International Symposium on Digital Forensics and Security (ISDFS)",
+    "url": "https://doi.org/10.1109/isdfs65363.2025.11012055",
+    "bib_key": "liu2025_autobnb",
+    "queried_doi": "10.1109/isdfs65363.2025.11012055"
+  },
+  "matsuda2025_enhancing": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Enhancing Incident Response Through Sigma MCP and Operational Policy Integration with LLM",
+    "authors": [
+      "Matsuda",
+      "Fujimoto",
+      "Hashimoto",
+      "Mitsunaga",
+      "Watanabe"
+    ],
+    "year": 2025,
+    "publisher": "IEEE",
+    "venue": "2025 IEEE International Conference on Computing (ICOCO)",
+    "url": "https://doi.org/10.1109/icoco67189.2025.11334152",
+    "bib_key": "matsuda2025_enhancing",
+    "queried_doi": "10.1109/icoco67189.2025.11334152"
+  },
+  "meskova2026_aidriven": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "AI-Driven Malware Defense: Transformer Model for Real-Time Detection and Threat Analysis",
+    "authors": [
+      "Meskova",
+      "Valencia",
+      "Chaparro-Baquero",
+      "Perez-Pons"
+    ],
+    "year": 2026,
+    "publisher": "IEEE",
+    "venue": "2026 14th International Symposium on Digital Forensics and Security (ISDFS)",
+    "url": "https://doi.org/10.1109/isdfs69419.2026.11459044",
+    "bib_key": "meskova2026_aidriven",
+    "queried_doi": "10.1109/isdfs69419.2026.11459044"
+  },
+  "michelet2024_chatgpt": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "ChatGPT, Llama, can you write my report? An experiment on assisted digital forensics reports written using (local) large language models",
+    "authors": [
+      "Michelet",
+      "Breitinger"
+    ],
+    "year": 2024,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2023.301683",
+    "bib_key": "michelet2024_chatgpt",
+    "queried_doi": "10.1016/j.fsidi.2023.301683"
+  },
+  "michelet2025_finetuning": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Fine-Tuning Large Language Models for Digital Forensics: Case Study and General Recommendations",
+    "authors": [
+      "Michelet",
+      "Henseler",
+      "Beek",
+      "Scanlon",
+      "Breitinger"
+    ],
+    "year": 2025,
+    "publisher": "Association for Computing Machinery (ACM)",
+    "venue": "Digital Threats: Research and Practice",
+    "url": "https://doi.org/10.1145/3748264",
+    "bib_key": "michelet2025_finetuning",
+    "queried_doi": "10.1145/3748264"
+  },
+  "nist_sp800_86": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Guide to integrating forensic techniques into incident response",
+    "authors": [
+      "Kent",
+      "Chevalier",
+      "Grance",
+      "Dang"
+    ],
+    "year": 2006,
+    "publisher": "National Institute of Standards and Technology",
+    "venue": "",
+    "url": "https://doi.org/10.6028/NIST.SP.800-86",
+    "bib_key": "nist_sp800_86",
+    "queried_doi": "10.6028/NIST.SP.800-86"
+  },
+  "oh2024_volgpt": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "volGPT: Evaluation on triaging ransomware process in memory forensics with Large Language Model",
+    "authors": [
+      "Oh",
+      "Kim",
+      "Kim",
+      "Kim"
+    ],
+    "year": 2024,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2024.301756",
+    "bib_key": "oh2024_volgpt",
+    "queried_doi": "10.1016/j.fsidi.2024.301756"
+  },
+  "ozyurt2026_llmorchestrated": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "LLM-Orchestrated Multi-Agent Framework for Android Malware Detection from APK Analysis",
+    "authors": [
+      "Ozyurt",
+      "Akkok",
+      "Sahingoz"
+    ],
+    "year": 2026,
+    "publisher": "IEEE",
+    "venue": "2026 International Conference on Cybersecurity, Digital Forensics, and AI Applications (ICCSDFAI)",
+    "url": "https://doi.org/10.1109/iccsdfai70505.2026.11647943",
+    "bib_key": "ozyurt2026_llmorchestrated",
+    "queried_doi": "10.1109/iccsdfai70505.2026.11647943"
+  },
+  "page2021prisma": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "authors": [
+      "Page",
+      "McKenzie",
+      "Bossuyt",
+      "Boutron",
+      "Hoffmann",
+      "Mulrow",
+      "Shamseer",
+      "Tetzlaff",
+      "Akl",
+      "Brennan",
+      "Chou",
+      "Glanville",
+      "Grimshaw",
+      "Hróbjartsson",
+      "Lalu",
+      "Li",
+      "Loder",
+      "Mayo-Wilson",
+      "McDonald",
+      "McGuinness",
+      "Stewart",
+      "Thomas",
+      "Tricco",
+      "Welch",
+      "Whiting",
+      "Moher"
+    ],
+    "year": 2021,
+    "publisher": "BMJ",
+    "venue": "BMJ",
+    "url": "https://doi.org/10.1136/bmj.n71",
+    "bib_key": "page2021prisma",
+    "queried_doi": "10.1136/bmj.n71"
+  },
+  "satter2026_with": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "With or without logs: Memory forensic reconstruction of Model Context Protocol (MCP) activity in agentic LLM systems",
+    "authors": [
+      "Satter",
+      "Salmon",
+      "Muhanna",
+      "Spinosa",
+      "Gharaibeh",
+      "Baggili"
+    ],
+    "year": 2026,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2026.302130",
+    "bib_key": "satter2026_with",
+    "queried_doi": "10.1016/j.fsidi.2026.302130"
+  },
+  "sava2026_triagecpg": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "TRIAGE-CPG: A Cross-Model Study of Budgeted Static Malware Triage with Large Language Models",
+    "authors": [
+      "Sava",
+      "Küchler",
+      "Kowatsch",
+      "Grill",
+      "Pullman",
+      "Fratantonio",
+      "Invernizzi"
+    ],
+    "year": 2026,
+    "publisher": "ACM",
+    "venue": "Proceedings of the 19th ACM Workshop on Artificial Intelligence and Security",
+    "url": "https://doi.org/10.1145/3847352.3848112",
+    "bib_key": "sava2026_triagecpg",
+    "queried_doi": "10.1145/3847352.3848112"
+  },
+  "scanlon2023_chatgpt": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "ChatGPT for digital forensic investigation: The good, the bad, and the unknown",
+    "authors": [
+      "Scanlon",
+      "Breitinger",
+      "Hargreaves",
+      "Hilgert",
+      "Sheppard"
+    ],
+    "year": 2023,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2023.301609",
+    "bib_key": "scanlon2023_chatgpt",
+    "queried_doi": "10.1016/j.fsidi.2023.301609"
+  },
+  "scanlon2023_digital": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Digital forensic investigation in the age of ChatGPT",
+    "authors": [
+      "Scanlon",
+      "Nikkel",
+      "Geradts"
+    ],
+    "year": 2023,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2023.301543",
+    "bib_key": "scanlon2023_digital",
+    "queried_doi": "10.1016/j.fsidi.2023.301543"
+  },
+  "scanlon2026_investigation": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Investigation of large language models, GenAI, and proprietary AI systems:Digital forensic evidence, readiness and regulation",
+    "authors": [
+      "Scanlon"
+    ],
+    "year": 2026,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2026.302135",
+    "bib_key": "scanlon2026_investigation",
+    "queried_doi": "10.1016/j.fsidi.2026.302135"
+  },
+  "sharma2025_forensicllm": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "ForensicLLM: A local large language model for digital forensics",
+    "authors": [
+      "Sharma",
+      "Ghawaly",
+      "McCleary",
+      "Webb",
+      "Baggili"
+    ],
+    "year": 2025,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2025.301872",
+    "bib_key": "sharma2025_forensicllm",
+    "queried_doi": "10.1016/j.fsidi.2025.301872"
+  },
+  "studiawan2025_towards": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Towards a standardized methodology and dataset for evaluating LLM-based digital forensic timeline analysis",
+    "authors": [
+      "Studiawan",
+      "Breitinger",
+      "Scanlon"
+    ],
+    "year": 2025,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2025.301982",
+    "bib_key": "studiawan2025_towards",
+    "queried_doi": "10.1016/j.fsidi.2025.301982"
+  },
+  "sudheer2026_least": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Least Significant Bit Steganography Detection and Analysis Using Large Language Models for Digital Forensics",
+    "authors": [
+      "Sudheer",
+      "Kim",
+      "Park"
+    ],
+    "year": 2026,
+    "publisher": "IEEE",
+    "venue": "2026 Silicon Valley Cybersecurity Conference (SVCC)",
+    "url": "https://doi.org/10.1109/svcc69905.2026.11642309",
+    "bib_key": "sudheer2026_least",
+    "queried_doi": "10.1109/svcc69905.2026.11642309"
+  },
+  "tian2026_gala": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices",
+    "authors": [
+      "Tian",
+      "Liu",
+      "Chong",
+      "Huang",
+      "Li",
+      "Jacobsen"
+    ],
+    "year": 2026,
+    "publisher": "ACM",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "url": "https://doi.org/10.1145/3832783.3834335",
+    "bib_key": "tian2026_gala",
+    "queried_doi": "10.1145/3832783.3834335"
+  },
+  "tiwari2026_xforensicnet": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "X-ForensicNet: An Explainable Offline LLM Framework for Automated Windows Digital Forensics with Neuro-Symbolic Validation",
+    "authors": [
+      "Tiwari",
+      "Nene"
+    ],
+    "year": 2026,
+    "publisher": "IEEE",
+    "venue": "2026 IEEE International Conference for Convergence in Computing Technology (I3CTCON)",
+    "url": "https://doi.org/10.1109/i3ctcon68242.2026.11507245",
+    "bib_key": "tiwari2026_xforensicnet",
+    "queried_doi": "10.1109/i3ctcon68242.2026.11507245"
+  },
+  "trivedi2026_when": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "When the Tool Agrees with You: Large Language Model Sycophancy, Examiner Impartiality, and the Admissibility of AIAssisted Forensic Opinion",
+    "authors": [
+      "Trivedi"
+    ],
+    "year": 2026,
+    "publisher": "United Scholars Publishing",
+    "venue": "Journal of Cybersecurity, Digital Forensics and Jurisprudence",
+    "url": "https://doi.org/10.65879/3070-5789.2026.02.06",
+    "bib_key": "trivedi2026_when",
+    "queried_doi": "10.65879/3070-5789.2026.02.06"
+  },
+  "walker2024_forensic": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Forensic Analysis of Artifacts from Microsoft's Multi-Agent LLM Platform AutoGen",
+    "authors": [
+      "Walker",
+      "Gharaibeh",
+      "Alsmadi",
+      "Hall",
+      "Baggili"
+    ],
+    "year": 2024,
+    "publisher": "ACM",
+    "venue": "Proceedings of the 19th International Conference on Availability, Reliability and Security",
+    "url": "https://doi.org/10.1145/3664476.3670908",
+    "bib_key": "walker2024_forensic",
+    "queried_doi": "10.1145/3664476.3670908"
+  },
+  "wickramasekara2025_exploring": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Exploring the potential of large language models for improving digital forensic investigation efficiency",
+    "authors": [
+      "Wickramasekara",
+      "Breitinger",
+      "Scanlon"
+    ],
+    "year": 2025,
+    "publisher": "Elsevier BV",
+    "venue": "Forensic Science International: Digital Investigation",
+    "url": "https://doi.org/10.1016/j.fsidi.2024.301859",
+    "bib_key": "wickramasekara2025_exploring",
+    "queried_doi": "10.1016/j.fsidi.2024.301859"
+  },
+  "xu2024_transforming": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Transforming Digital Forensics with Large Language Models: Unlocking Automation, Insights, and Justice",
+    "authors": [
+      "Xu",
+      "Zhang",
+      "Xu"
+    ],
+    "year": 2024,
+    "publisher": "ACM",
+    "venue": "Proceedings of the 33rd ACM International Conference on Information and Knowledge Management",
+    "url": "https://doi.org/10.1145/3627673.3679091",
+    "bib_key": "xu2024_transforming",
+    "queried_doi": "10.1145/3627673.3679091"
+  },
+  "xu2025_enhancing": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Enhancing Digital Forensics Evidence Analysis with Large Language Models",
+    "authors": [
+      "Xu",
+      "Deng"
+    ],
+    "year": 2025,
+    "publisher": "ACM",
+    "venue": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+    "url": "https://doi.org/10.1145/3711896.3737600",
+    "bib_key": "xu2025_enhancing",
+    "queried_doi": "10.1145/3711896.3737600"
+  },
+  "xu2026_recovering": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Recovering and Rehosting Mobile Local LLM Conversations and Contexts via Memory Forensics",
+    "authors": [
+      "Xu",
+      "Oygenblik",
+      "Zhang",
+      "Yao",
+      "Ibrahim",
+      "Saltaformaggio"
+    ],
+    "year": 2026,
+    "publisher": "IEEE",
+    "venue": "2026 IEEE Symposium on Security and Privacy (SP)",
+    "url": "https://doi.org/10.1109/sp63933.2026.00252",
+    "bib_key": "xu2026_recovering",
+    "queried_doi": "10.1109/sp63933.2026.00252"
+  },
+  "yoo2026_scpllmscp": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "<scp>LLM</scp>\n                    ‐based keyword augmentation for title‐driven evidence selection: A practical approach",
+    "authors": [
+      "Yoo",
+      "Jeong"
+    ],
+    "year": 2026,
+    "publisher": "Wiley",
+    "venue": "Journal of Forensic Sciences",
+    "url": "https://doi.org/10.1111/1556-4029.70311",
+    "bib_key": "yoo2026_scpllmscp",
+    "queried_doi": "10.1111/1556-4029.70311"
+  },
+  "zgzler2026_eventdriven": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Event-Driven Agentic SOC (ED-ASOC): Supervisor-Based LLM Framework for Dynamic Incident Response and SOAR Orchestration",
+    "authors": [
+      "Özgözler",
+      "Varol",
+      "Tanrıverdi"
+    ],
+    "year": 2026,
+    "publisher": "IEEE",
+    "venue": "2026 14th International Symposium on Digital Forensics and Security (ISDFS)",
+    "url": "https://doi.org/10.1109/isdfs69419.2026.11458922",
+    "bib_key": "zgzler2026_eventdriven",
+    "queried_doi": "10.1109/isdfs69419.2026.11458922"
+  },
+  "zheng2025_avagent": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "AV-Agent: A Bottom-Up Interpretable Malware Classifier Based on Large Language Models",
+    "authors": [
+      "Zheng",
+      "Wang",
+      "Ren",
+      "Chen"
+    ],
+    "year": 2025,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "venue": "IEEE Transactions on Information Forensics and Security",
+    "url": "https://doi.org/10.1109/tifs.2025.3597221",
+    "bib_key": "zheng2025_avagent",
+    "queried_doi": "10.1109/tifs.2025.3597221"
+  },
+  "zhou2025_forensic": {
+    "status": "VALID_HTTP_200",
+    "http_code": 200,
+    "title": "Forensic Intelligence Graphs: An LLM Approach to Digital Evidence Extraction and Relationship Analysis",
+    "authors": [
+      "Zhou",
+      "Xu",
+      "Dehlinger",
+      "Chakraborty",
+      "Deng"
+    ],
+    "year": 2025,
+    "publisher": "IEEE",
+    "venue": "2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)",
+    "url": "https://doi.org/10.1109/compsac65507.2025.00278",
+    "bib_key": "zhou2025_forensic",
+    "queried_doi": "10.1109/compsac65507.2025.00278"
+  }
+}

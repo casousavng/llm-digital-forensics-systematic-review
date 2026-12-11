@@ -1,26 +1,26 @@
 \begin{table*}[!t]
-\caption{Taxonomic Synthesis of Core Literature Across All Six Mutually Exclusive Subdomains ($N=100$)}
+\caption{Taxonomic Synthesis of the Included Literature Across Six Mutually Exclusive Subdomains ($N=160$)}
 \label{tab:taxonomy_summary}
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{p{2.2cm}cp{3.8cm}p{2.1cm}cp{3.8cm}}
+\begin{tabular}{p{2.2cm}cp{4.0cm}p{2.1cm}cp{3.6cm}}
 \toprule
-\textbf{Subdomain} & \textbf{Corpus} & \textbf{Verified Exemplar Studies} & \textbf{Dominant Paradigm} & \textbf{RQs} & \textbf{Forensic Relevance \& Safeguards} \\
+\textbf{Subdomain} & \textbf{Corpus} & \textbf{Exemplar Studies} & \textbf{Dominant Paradigm} & \textbf{RQs} & \textbf{Forensic Relevance and Open Safeguard Questions} \\
 \midrule
-Evidence Triage, Reporting \& Datasets & 31 (31.0\%) & ForensicLLM~\cite{sharma2025_forensicllm}, DFIR-Metric~\cite{cherif2026_dfir}, ForSQLiteLM~\cite{pawlaszczyk2026_based}, NFI Robin~\cite{meconi2026_integrating}, AutoDFBench~\cite{wickramasekara2025_autodfbench} & Cloud APIs / Local Fine-Tuned & RQ2, RQ3, RQ4 & Case-note synthesis, SQLite querying, and CFTT-aligned benchmarks; requires air-gapped weights and prompt-injection defense. \\
+Evidence Triage, Reporting \& Datasets & 59 (36.9\%) & ForensicLLM~\cite{sharma2025_forensicllm}, DFIR-Metric~\cite{cherif2026_dfir}, ForSQLiteLM~\cite{pawlaszczyk2026_based}, NFI Robin~\cite{meconi2026_integrating}, AutoDFBench~\cite{wickramasekara2025_autodfbench}, DFLER~\cite{silalahi2023_dfler}, legal-code RAG~\cite{fedynyshyn2026_retrieval} & Cloud APIs, local fine-tuned models, RAG & RQ2, RQ3, RQ4 & Case-note synthesis, SQLite querying, entity extraction, and synthetic dataset generation; locality and injection resistance are rarely reported. \\
 \addlinespace
-Incident Response, Logs \& Agentic SOC & 30 (30.0\%) & AutoBnB/-RAG~\cite{liu2025_autobnb, liu2025_autobnb2}, CFA-bench~\cite{desantis2025_cfa}, LANCE~\cite{lin2026_llm}, GenDFIR~\cite{loumachi2025_advancing}, PromptShield~\cite{alharthi2026_automating} & Multi-Agent / RAG / Lightweight & RQ2, RQ4 & Telemetry correlation, timeline reconstruction, and digital-twin IR; requires immutable \texttt{plaso} timelines to block smoothing. \\
+Incident Response, Logs \& Agentic SOC & 50 (31.3\%) & AutoBnB/-RAG~\cite{liu2025_autobnb, liu2025_autobnb2}, CFA-bench~\cite{desantis2025_cfa}, LANCE~\cite{lin2026_llm}, GenDFIR~\cite{loumachi2025_advancing}, Clouseau~\cite{aldaihan2025_clouseau}, ANTEATER~\cite{ren2026_anteater}, OnDevice audit logging~\cite{hamidi2026_ondevice} & Multi-agent, RAG, lightweight local models & RQ2, RQ4 & Telemetry correlation, timeline reconstruction, and attack investigation; outputs require anchoring to deterministic parser timelines. \\
 \addlinespace
-Forensics of LLM \& Agentic Systems & 14 (14.0\%) & Mobile RAM~\cite{xu2026_recovering}, MCP RAM~\cite{satter2026_with}, STAFT~\cite{hur2026_staft}, Ray-Ban AI~\cite{panta2026_seeing}, VCT~\cite{xing2026_vct}, AI Browsers~\cite{ma2026_forensic} & Target Subject (Disk / RAM / Ledger) & RQ1, RQ2, RQ3 & Recovers prompts, tool invocations, wearable traces, and Merkle-authenticated transcripts under ISO/IEC 27037/27042. \\
+Forensics of LLM \& Agentic Systems & 23 (14.4\%) & Mobile RAM~\cite{xu2026_recovering}, MCP RAM~\cite{satter2026_with}, STAFT~\cite{hur2026_staft}, AI browsers~\cite{ma2026_forensic}, LangurTrace~\cite{jeong2025_langurtrace}, OpenClaw~\cite{gruber2026_foundations}, injection traces~\cite{chernyshev2024_forensic} & Target subject (disk, RAM, logs) & RQ1, RQ2, RQ3 & Recovers prompts, tool invocations, conversation histories, and agent logs from clients, devices, and memory. \\
 \addlinespace
-Malware Analysis \& Reverse Eng. & 9 (9.0\%) & RoBERTa API~\cite{clark2025_large}, TRIAGE-CPG~\cite{sava2026_triagecpg}, MaLAware~\cite{saha2025_malaware}, AV-Agent~\cite{zheng2025_avagent}, OpenLLMs~\cite{salem2025_openllms} & Fine-Tuned / Graph + Agentic & RQ2, RQ4 & Behavioral narrative synthesis and CPG static triage; vulnerable to adversarial call padding and semantic obfuscation. \\
+Malware Analysis \& Reverse Eng. & 10 (6.3\%) & RoBERTa API~\cite{clark2025_large}, TRIAGE-CPG~\cite{sava2026_triagecpg}, MaLAware~\cite{saha2025_malaware}, AV-Agent~\cite{zheng2025_avagent}, OpenLLMs~\cite{salem2025_openllms}, bootkit SLM~\cite{jang2026_small} & Fine-tuned, graph-based, agentic & RQ2, RQ4 & Behavioral summaries and static triage; robustness to adversarially crafted samples is largely untested. \\
 \addlinespace
-Admissibility, XAI \& Covert Artifacts & 8 (8.0\%) & Premise Bias~\cite{trivedi2026_when}, Hey GPT-OSS~\cite{michelet2026_hey}, X-ForensicNet~\cite{tiwari2026_xforensicnet}, IRDF~\cite{kassa2026_intention}, MCP DFIR~\cite{hilgert2026_chances} & Reasoning / Neuro-Symbolic / Audit & RQ3, RQ4 & FRE 702(d) premise auditing, chain-of-thought validation, SOC forensic readiness, and neuro-symbolic grounding. \\
+Admissibility, XAI \& Covert Artifacts & 10 (6.3\%) & Premise bias~\cite{trivedi2026_when}, Hey GPT-OSS~\cite{michelet2026_hey}, X-ForensicNet~\cite{tiwari2026_xforensicnet}, deterministic inference~\cite{molina2026_deterministic}, Holmes~\cite{farhan2026_holmes} & Reasoning audit, neuro-symbolic, deterministic decoding & RQ3, RQ4 & Premise auditing, reasoning validation, bit-identical local inference, and procedural constraints on generation. \\
 \addlinespace
-Volatile Memory Forensics (Assisted) & 8 (8.0\%) & volGPT~\cite{oh2024_volgpt}, MemBERT~\cite{fellicious2025_membert}, RAM-Weaver~\cite{wu2026_ram}, Rusting Vol3~\cite{gharaibeh2026_rusting}, Wallet RAM~\cite{kao2026_a} & Local Foundation / Cloud + Vol3 & RQ2, RQ3 & Process behavior reconstruction, RAM carving, and Volatility migration; mandates isolated RAM scratch and FP control. \\
+Volatile Memory Forensics (Assisted) & 8 (5.0\%) & volGPT~\cite{oh2024_volgpt}, MemBERT~\cite{fellicious2025_membert}, RAM-Weaver~\cite{wu2026_ram}, Rusting Vol3~\cite{gharaibeh2026_rusting}, wallet RAM~\cite{kao2026_a} & Local models, cloud LLMs with Volatility~3 & RQ2, RQ3 & Process behavior reconstruction, RAM carving, and plugin migration; false-positive control remains examiner-dependent. \\
 \midrule
-\textbf{Total Corpus} & \textbf{100 (100.0\%)} & \multicolumn{4}{p{10.8cm}}{\textit{Mutually exclusive partition across Axis A ($n=86$, LLMs for DFIR) and Axis B ($n=14$, Forensics of LLM and Agentic Systems).}} \\
+\textbf{Total Corpus} & \textbf{160 (100.0\%)} & \multicolumn{4}{p{11.0cm}}{\textit{Mutually exclusive partition across Axis A ($n=137$, LLMs for DFIR) and Axis B ($n=23$, forensics of LLM and agentic systems). Safeguard entries summarize gaps observed in the corpus, not requirements validated by the included studies.}} \\
 \bottomrule
 \end{tabular}
 \end{table*}

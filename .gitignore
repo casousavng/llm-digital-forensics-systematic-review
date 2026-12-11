@@ -5,3 +5,7 @@
 *.log
 *.out
 pdfs/
+.venv/
+__pycache__/
+data/SCOPUS_export*
+data/WoS*

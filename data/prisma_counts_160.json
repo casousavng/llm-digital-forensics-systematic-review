@@ -1,0 +1,65 @@
+{
+  "database_stream": {
+    "identified": 1254,
+    "removed_before_screening": 75,
+    "screened": 1179,
+    "stage1_excluded_original": 871,
+    "stage1_reinstated_by_validation": 24,
+    "stage1_reinstated_by_original_reason": {
+      "EC3": 17,
+      "EC2": 3,
+      "EC4": 4
+    },
+    "stage1_excluded_final": 847,
+    "assessed_eligibility": 332,
+    "stage2_excluded_original": 208,
+    "stage2_reversed_book_chapter": 4,
+    "stage2_excluded_final": 207,
+    "included": 125,
+    "included_breakdown": {
+      "original": 100,
+      "R1": 18,
+      "R2": 4,
+      "R3": 3
+    }
+  },
+  "other_methods_openalex": {
+    "search_date": "2026-12-11",
+    "queries": 3,
+    "hits_per_query": [
+      686,
+      588,
+      170
+    ],
+    "unique_records": 1216,
+    "duplicates_of_database_stream": 137,
+    "novel_records_screened": 1079,
+    "lexical_candidates": 611,
+    "assessed_title_abstract": 368,
+    "excluded": 333,
+    "excluded_by_reason": {
+      "EC2": 118,
+      "EC3": 128,
+      "EC4": 77,
+      "EC1": 9,
+      "Companion": 1
+    },
+    "included": 35
+  },
+  "total_included": 160,
+  "prefilter_validation": {
+    "flagged_records_read": 70,
+    "assessment_counts": {
+      "Likely eligible": 20,
+      "Not eligible": 40,
+      "Borderline": 10
+    },
+    "random_sample_n": 87,
+    "random_sample_seed": 20261211,
+    "random_sample_eligible_fn": 4,
+    "random_sample_borderline": 2,
+    "random_sample_not_eligible": 81,
+    "random_sample_fn_rate_decisive": 0.0471,
+    "random_sample_note": "All 4 FNs already recovered by flagged re-screen or 2027-volume date check"
+  }
+}

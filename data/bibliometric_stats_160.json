@@ -1,0 +1,682 @@
+{
+  "N": 160,
+  "enrichment_date": "2026-12-11",
+  "routes": {
+    "R0_Database_Stream": 100,
+    "R4_Supplementary_OpenAlex": 35,
+    "R1_PreFilter_FalseNegative": 18,
+    "R2_Stage2_Retyped_Conference": 4,
+    "R3_OnlineFirst_2026": 3
+  },
+  "oa_doi_match": 159,
+  "years": {
+    "2023": 5,
+    "2024": 13,
+    "2025": 54,
+    "2026": 88
+  },
+  "pub_types": {
+    "proceedings-article": 65,
+    "journal-article": 95
+  },
+  "year_by_type": {
+    "2023_journal-article": 4,
+    "2023_proceedings-article": 1,
+    "2024_journal-article": 7,
+    "2024_proceedings-article": 6,
+    "2025_journal-article": 28,
+    "2025_proceedings-article": 26,
+    "2026_journal-article": 56,
+    "2026_proceedings-article": 32
+  },
+  "directions": {
+    "Forensics_of_LLM_Systems": 23,
+    "LLMs_for_DFIR": 137
+  },
+  "study_types": {
+    "Empirical_System_Benchmark": 148,
+    "Survey_Roadmap": 12
+  },
+  "direction_by_type": {
+    "Forensics_of_LLM_Systems|Empirical_System_Benchmark": 21,
+    "LLMs_for_DFIR|Survey_Roadmap": 10,
+    "LLMs_for_DFIR|Empirical_System_Benchmark": 127,
+    "Forensics_of_LLM_Systems|Survey_Roadmap": 2
+  },
+  "subdomains": {
+    "Evidence Triage, Reporting & Datasets": 59,
+    "Incident Response, Logs & Agentic SOC": 50,
+    "Forensics of LLM & Agentic Systems": 23,
+    "Malware Analysis & Reverse Engineering": 10,
+    "Admissibility, Explainability & Covert Artifacts": 10,
+    "Volatile Memory Forensics (LLM-Assisted)": 8
+  },
+  "subdomain_by_route": {
+    "Forensics of LLM & Agentic Systems|R0_Database_Stream": 14,
+    "Evidence Triage, Reporting & Datasets|R0_Database_Stream": 31,
+    "Evidence Triage, Reporting & Datasets|R4_Supplementary_OpenAlex": 16,
+    "Forensics of LLM & Agentic Systems|R1_PreFilter_FalseNegative": 6,
+    "Evidence Triage, Reporting & Datasets|R1_PreFilter_FalseNegative": 8,
+    "Incident Response, Logs & Agentic SOC|R0_Database_Stream": 30,
+    "Volatile Memory Forensics (LLM-Assisted)|R0_Database_Stream": 8,
+    "Incident Response, Logs & Agentic SOC|R1_PreFilter_FalseNegative": 3,
+    "Incident Response, Logs & Agentic SOC|R4_Supplementary_OpenAlex": 16,
+    "Malware Analysis & Reverse Engineering|R0_Database_Stream": 9,
+    "Admissibility, Explainability & Covert Artifacts|R0_Database_Stream": 8,
+    "Evidence Triage, Reporting & Datasets|R2_Stage2_Retyped_Conference": 3,
+    "Forensics of LLM & Agentic Systems|R2_Stage2_Retyped_Conference": 1,
+    "Admissibility, Explainability & Covert Artifacts|R3_OnlineFirst_2026": 1,
+    "Forensics of LLM & Agentic Systems|R4_Supplementary_OpenAlex": 2,
+    "Malware Analysis & Reverse Engineering|R4_Supplementary_OpenAlex": 1,
+    "Evidence Triage, Reporting & Datasets|R3_OnlineFirst_2026": 1,
+    "Admissibility, Explainability & Covert Artifacts|R1_PreFilter_FalseNegative": 1,
+    "Incident Response, Logs & Agentic SOC|R3_OnlineFirst_2026": 1
+  },
+  "empirical_dfir_tools_n": 127,
+  "deployment_locality": {
+    "Dedicated_Local_Offline_Lightweight": 33,
+    "Unspecified_Locality": 54,
+    "Cross_Model_Incl_OpenWeights": 13,
+    "Explicit_Cloud_API": 27
+  },
+  "agentic_scope": {
+    "Non_Agentic": 125,
+    "Agentic_Forensic_Target": 7,
+    "Multi_Agent_DFIR_Tool": 28
+  },
+  "source_db": {
+    "Crossref+Scopus+WoS": 8,
+    "Crossref+WoS": 18,
+    "OpenAlex": 35,
+    "Crossref": 40,
+    "WoS": 53,
+    "Scopus+WoS": 4,
+    "Scopus": 2
+  },
+  "top_venues": [
+    [
+      "Forensic Science International: Digital Investigation",
+      34
+    ],
+    [
+      "IEEE Access",
+      4
+    ],
+    [
+      "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+      4
+    ],
+    [
+      "Journal of Forensic Sciences",
+      3
+    ],
+    [
+      "2026 14th International Symposium on Digital Forensics and Security (ISDFS)",
+      3
+    ],
+    [
+      "IEEE Conference on Communications and Network Security",
+      2
+    ],
+    [
+      "Journal of Cybersecurity, Digital Forensics and Jurisprudence",
+      2
+    ],
+    [
+      "ACM Symposium on Applied Computing",
+      2
+    ],
+    [
+      "International Journal of Information Security",
+      2
+    ],
+    [
+      "2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)",
+      2
+    ],
+    [
+      "Digital Threats: Research and Practice",
+      2
+    ],
+    [
+      "Journal of Data Forensics Research",
+      2
+    ],
+    [
+      "IEEE Annual International Computer Software and Applications Conference (COMPSAC)",
+      2
+    ],
+    [
+      "Cluster Computing",
+      2
+    ],
+    [
+      "Lecture Notes in Computer Science",
+      2
+    ],
+    [
+      "IFIP Advances in Information and Communication Technology",
+      2
+    ],
+    [
+      "Lecture Notes in Networks and Systems",
+      2
+    ],
+    [
+      "Proceedings of the 1st ACM Workshop on Large AI Systems and Models with Privacy and Safety Analysis",
+      1
+    ],
+    [
+      "Software Impacts",
+      1
+    ],
+    [
+      "2024 IEEE 6th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA)",
+      1
+    ]
+  ],
+  "aff_indexed": 157,
+  "unique_countries": 46,
+  "top_countries": [
+    [
+      "US",
+      37
+    ],
+    [
+      "KR",
+      18
+    ],
+    [
+      "DE",
+      14
+    ],
+    [
+      "GB",
+      13
+    ],
+    [
+      "IN",
+      13
+    ],
+    [
+      "AU",
+      11
+    ],
+    [
+      "ID",
+      9
+    ],
+    [
+      "CN",
+      8
+    ],
+    [
+      "IE",
+      7
+    ],
+    [
+      "CA",
+      7
+    ],
+    [
+      "CH",
+      6
+    ],
+    [
+      "UA",
+      5
+    ],
+    [
+      "MA",
+      4
+    ],
+    [
+      "AE",
+      4
+    ],
+    [
+      "TW",
+      3
+    ]
+  ],
+  "multi_inst": 71,
+  "cross_border": 31,
+  "top_institutions": [
+    [
+      "Sungkyunkwan University",
+      8
+    ],
+    [
+      "University College Dublin",
+      7
+    ],
+    [
+      "Institut Teknologi Sepuluh Nopember",
+      6
+    ],
+    [
+      "Deakin University",
+      5
+    ],
+    [
+      "Louisiana State University",
+      5
+    ],
+    [
+      "University of Baltimore",
+      5
+    ],
+    [
+      "Imperial College London",
+      5
+    ],
+    [
+      "University of Lausanne",
+      4
+    ],
+    [
+      "Korea University",
+      4
+    ],
+    [
+      "University of Augsburg",
+      4
+    ],
+    [
+      "Lviv Polytechnic National University",
+      4
+    ],
+    [
+      "Fraunhofer Institute for Communication, Information Processing and Ergonomics",
+      3
+    ],
+    [
+      "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      3
+    ],
+    [
+      "Florida International University",
+      3
+    ],
+    [
+      "University of Maryland, College Park",
+      3
+    ]
+  ],
+  "oa_citations": {
+    "sum": 1875,
+    "mean": 11.72,
+    "median": 2.0,
+    "max": 201,
+    "uncited": 49
+  },
+  "top_cited": [
+    [
+      "scanlon2023_chatgpt",
+      201,
+      "2023"
+    ],
+    [
+      "michelet2024_chatgpt",
+      102,
+      "2024"
+    ],
+    [
+      "pan2024_raglog",
+      102,
+      "2024"
+    ],
+    [
+      "wickramasekara2025_exploring",
+      99,
+      "2025"
+    ],
+    [
+      "jelodar2026_large",
+      89,
+      "2026"
+    ],
+    [
+      "loumachi2025_advancing",
+      82,
+      "2025"
+    ],
+    [
+      "sharma2025_forensicllm",
+      65,
+      "2025"
+    ],
+    [
+      "jia2026_promptlocate",
+      65,
+      "2026"
+    ],
+    [
+      "farber2025_scpaiscp",
+      58,
+      "2025"
+    ],
+    [
+      "oh2024_volgpt",
+      53,
+      "2024"
+    ],
+    [
+      "silalahi2023_transformer",
+      43,
+      "2023"
+    ],
+    [
+      "tellache2025_advancing",
+      40,
+      "2025"
+    ]
+  ],
+  "coauthorship": {
+    "appearances": 567,
+    "unique_authors": 477,
+    "mean_authors": 3.54,
+    "single_authored": 14,
+    "components": 114,
+    "largest_components": [
+      28,
+      14,
+      13,
+      10,
+      10,
+      9
+    ],
+    "top_components": [
+      {
+        "size": 28,
+        "papers": [
+          "dehing2026_structured",
+          "gruber2026_foundations",
+          "hilgert2026_chances",
+          "meconi2026_integrating",
+          "michelet2024_chatgpt",
+          "michelet2025_finetuning",
+          "michelet2026_hey",
+          "scanlon2023_chatgpt",
+          "scanlon2023_digital",
+          "scanlon2026_investigation",
+          "silalahi2023_dfler",
+          "silalahi2023_transformer",
+          "silalahi2026_automated",
+          "silalahi2026_towards",
+          "studiawan2025_towards",
+          "voigt2024_imagen",
+          "wickramasekara2025_autodfbench",
+          "wickramasekara2025_exploring"
+        ],
+        "lead_authors": [
+          [
+            "Mark Scanlon",
+            7
+          ],
+          [
+            "Frank Breitinger",
+            7
+          ],
+          [
+            "Hudan Studiawan",
+            6
+          ],
+          [
+            "Swardiantara Silalahi",
+            4
+          ],
+          [
+            "Tohari Ahmad",
+            4
+          ]
+        ]
+      },
+      {
+        "size": 14,
+        "papers": [
+          "gharaibeh2026_rusting",
+          "panta2026_seeing",
+          "satter2026_with",
+          "walker2024_forensic"
+        ],
+        "lead_authors": [
+          [
+            "Ibrahim Baggili",
+            5
+          ],
+          [
+            "Taha Gharaibeh",
+            3
+          ],
+          [
+            "Ruba Alsmadi",
+            2
+          ],
+          [
+            "Clinton Walker",
+            1
+          ],
+          [
+            "Cory Hall",
+            1
+          ]
+        ]
+      },
+      {
+        "size": 13,
+        "papers": [
+          "xu2024_transforming",
+          "xu2025_enhancing",
+          "xu2025_leveraging",
+          "zhou2025_forensic"
+        ],
+        "lead_authors": [
+          [
+            "Eric Xu",
+            3
+          ],
+          [
+            "Lin Deng",
+            3
+          ],
+          [
+            "Weifeng Xu",
+            2
+          ],
+          [
+            "Wenbin Zhang",
+            1
+          ],
+          [
+            "Omar Ramadan",
+            1
+          ]
+        ]
+      }
+    ],
+    "top_authors": [
+      [
+        "Mark Scanlon",
+        7
+      ],
+      [
+        "Frank Breitinger",
+        7
+      ],
+      [
+        "Hudan Studiawan",
+        6
+      ],
+      [
+        "Ibrahim Baggili",
+        5
+      ],
+      [
+        "Maxim Chernyshev",
+        4
+      ],
+      [
+        "Zubair Ahmed Baig",
+        4
+      ],
+      [
+        "Robin Doss",
+        4
+      ],
+      [
+        "Swardiantara Silalahi",
+        4
+      ],
+      [
+        "Tohari Ahmad",
+        4
+      ],
+      [
+        "Jan-Niclas Hilgert",
+        3
+      ],
+      [
+        "Yunji Park",
+        3
+      ],
+      [
+        "Doowon Jeong",
+        3
+      ]
+    ]
+  },
+  "fisher_tests": {
+    "axisB_by_period": {
+      "group1": "7/72",
+      "group2": "16/88",
+      "pct1": 9.7,
+      "pct2": 18.2,
+      "OR": 2.06,
+      "p": 0.1744,
+      "labels": [
+        "<=2025",
+        "2026"
+      ],
+      "p_holm": 0.8722
+    },
+    "journal_by_period": {
+      "group1": "39/72",
+      "group2": "56/88",
+      "pct1": 54.2,
+      "pct2": 63.6,
+      "OR": 1.48,
+      "p": 0.2589,
+      "labels": [
+        "<=2025",
+        "2026"
+      ],
+      "p_holm": 0.8722
+    },
+    "disclosure_by_pubtype": {
+      "group1": "31/54",
+      "group2": "42/73",
+      "pct1": 57.4,
+      "pct2": 57.5,
+      "OR": 1.01,
+      "p": 1.0,
+      "labels": [
+        "proceedings",
+        "journal"
+      ],
+      "p_holm": 1.0
+    },
+    "local_open_by_period": {
+      "group1": "18/60",
+      "group2": "28/67",
+      "pct1": 30.0,
+      "pct2": 41.8,
+      "OR": 1.68,
+      "p": 0.1976,
+      "labels": [
+        "<=2025",
+        "2026"
+      ],
+      "p_holm": 0.8722
+    },
+    "agentic_by_period": {
+      "group1": "16/72",
+      "group2": "19/88",
+      "pct1": 22.2,
+      "pct2": 21.6,
+      "OR": 0.96,
+      "p": 1.0,
+      "labels": [
+        "<=2025",
+        "2026"
+      ],
+      "p_holm": 1.0
+    }
+  },
+  "structure_full": {
+    "N": 160,
+    "n_emp_tools": 127,
+    "share_2025_2026": 88.8,
+    "axisB_pct": 14.4,
+    "agentic_pct": 21.9,
+    "locality_pct": {
+      "Dedicated_Local_Offline_Lightweight": 26.0,
+      "Cross_Model_Incl_OpenWeights": 10.2,
+      "Explicit_Cloud_API": 21.3,
+      "Unspecified_Locality": 42.5
+    },
+    "locality_n": {
+      "Dedicated_Local_Offline_Lightweight": 33,
+      "Cross_Model_Incl_OpenWeights": 13,
+      "Explicit_Cloud_API": 27,
+      "Unspecified_Locality": 54
+    }
+  },
+  "structure_sensitivity_flags": {
+    "N": 153,
+    "n_emp_tools": 121,
+    "share_2025_2026": 88.9,
+    "axisB_pct": 14.4,
+    "agentic_pct": 20.9,
+    "locality_pct": {
+      "Dedicated_Local_Offline_Lightweight": 26.4,
+      "Cross_Model_Incl_OpenWeights": 9.9,
+      "Explicit_Cloud_API": 21.5,
+      "Unspecified_Locality": 42.1
+    },
+    "locality_n": {
+      "Dedicated_Local_Offline_Lightweight": 32,
+      "Cross_Model_Incl_OpenWeights": 12,
+      "Explicit_Cloud_API": 26,
+      "Unspecified_Locality": 51
+    }
+  },
+  "structure_database_stream_only": {
+    "N": 125,
+    "n_emp_tools": 95,
+    "share_2025_2026": 88.0,
+    "axisB_pct": 16.8,
+    "agentic_pct": 19.2,
+    "locality_pct": {
+      "Dedicated_Local_Offline_Lightweight": 23.2,
+      "Cross_Model_Incl_OpenWeights": 12.6,
+      "Explicit_Cloud_API": 26.3,
+      "Unspecified_Locality": 37.9
+    },
+    "locality_n": {
+      "Dedicated_Local_Offline_Lightweight": 22,
+      "Cross_Model_Incl_OpenWeights": 12,
+      "Explicit_Cloud_API": 25,
+      "Unspecified_Locality": 36
+    }
+  },
+  "sensitivity_flagged": [
+    "chernyshev2024_forensic",
+    "farber2025_scpaiscp",
+    "sudheer2025_demo",
+    "xu2025_enhancing",
+    "hammar2026_a",
+    "sudheer2026_least",
+    "tian2026_gala"
+  ]
+}

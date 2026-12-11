@@ -1,0 +1,238 @@
+{
+ "vocabulary": {
+  "df": {
+   "label": "Digital Forensics",
+   "regex": "digital forensic|forensic (investigat|analys|examin|artifact|artefact|tool|workflow|practitioner|triage|report)|digital evidence|forensics\\b"
+  },
+  "tr": {
+   "label": "Triage / Reports / Datasets",
+   "regex": "triage|report generation|forensic report|investigative report|dataset|benchmark|summari[sz]"
+  },
+  "ir": {
+   "label": "Incident Response & Logs",
+   "regex": "incident response|incident (analysis|investigation)|attack investigation|security operations? cent|\\bSOCs?\\b|\\blogs?\\b|SIEM|threat hunting|provenance graph"
+  },
+  "loc": {
+   "label": "Local / Fine-Tuned",
+   "regex": "\\blocal(ly)?[- ](deploy|host|run|model|llm|inference)|on-device|on-premise|offline|open[- ]weight|open[- ]source (llm|model|large)|fine-tun|\\blora\\b|qlora|quantiz|small language model|air-gapped"
+  },
+  "agt": {
+   "label": "Agentic / MCP",
+   "regex": "\\bagents?\\b|agentic|multi-agent|model context protocol|\\bmcp\\b|tool[- ]call"
+  },
+  "leg": {
+   "label": "Legal / XAI / Custody",
+   "regex": "admissib|chain of custody|\\blegal\\b|\\bcourts?\\b|explainab|\\bxai\\b|daubert|reproducib|accountab|evidential (integrity|value|safety)"
+  },
+  "adv": {
+   "label": "Adversarial / Prompt Inj.",
+   "regex": "prompt injection|adversarial|jailbreak|anti-forensic|evasion|poisoning"
+  },
+  "mal": {
+   "label": "Malware & RE",
+   "regex": "malware|reverse engineer|stripped binar|binary analysis|ransomware|bootkit|decompil"
+  },
+  "mem": {
+   "label": "Memory",
+   "regex": "memory forensic|volatile memory|\\bram\\b|memory (dump|image|snapshot|analysis)|volatility|heap snapshot"
+  }
+ },
+ "abstract_coverage": {
+  "openalex": 135,
+  "title_only": 4,
+  "wos_scopus": 21
+ },
+ "node_counts": {
+  "df": 117,
+  "tr": 74,
+  "ir": 77,
+  "loc": 38,
+  "agt": 44,
+  "leg": 44,
+  "adv": 19,
+  "mal": 19,
+  "mem": 14
+ },
+ "pairs": [
+  [
+   "df",
+   "tr",
+   56
+  ],
+  [
+   "df",
+   "ir",
+   42
+  ],
+  [
+   "df",
+   "leg",
+   40
+  ],
+  [
+   "tr",
+   "ir",
+   34
+  ],
+  [
+   "ir",
+   "agt",
+   27
+  ],
+  [
+   "df",
+   "agt",
+   23
+  ],
+  [
+   "tr",
+   "leg",
+   23
+  ],
+  [
+   "df",
+   "loc",
+   22
+  ],
+  [
+   "ir",
+   "loc",
+   22
+  ],
+  [
+   "tr",
+   "agt",
+   21
+  ],
+  [
+   "tr",
+   "loc",
+   20
+  ],
+  [
+   "ir",
+   "leg",
+   17
+  ],
+  [
+   "df",
+   "adv",
+   16
+  ],
+  [
+   "df",
+   "mem",
+   14
+  ],
+  [
+   "ir",
+   "adv",
+   14
+  ],
+  [
+   "tr",
+   "adv",
+   12
+  ],
+  [
+   "loc",
+   "leg",
+   10
+  ],
+  [
+   "loc",
+   "agt",
+   9
+  ],
+  [
+   "df",
+   "mal",
+   8
+  ],
+  [
+   "tr",
+   "mal",
+   8
+  ],
+  [
+   "agt",
+   "leg",
+   8
+  ],
+  [
+   "leg",
+   "adv",
+   8
+  ],
+  [
+   "agt",
+   "mal",
+   7
+  ],
+  [
+   "ir",
+   "mal",
+   6
+  ],
+  [
+   "loc",
+   "mal",
+   6
+  ],
+  [
+   "ir",
+   "mem",
+   5
+  ],
+  [
+   "agt",
+   "adv",
+   5
+  ],
+  [
+   "tr",
+   "mem",
+   4
+  ],
+  [
+   "loc",
+   "adv",
+   3
+  ],
+  [
+   "agt",
+   "mem",
+   3
+  ],
+  [
+   "leg",
+   "mal",
+   3
+  ],
+  [
+   "leg",
+   "mem",
+   3
+  ],
+  [
+   "mal",
+   "mem",
+   3
+  ],
+  [
+   "loc",
+   "mem",
+   2
+  ],
+  [
+   "adv",
+   "mal",
+   1
+  ],
+  [
+   "adv",
+   "mem",
+   0
+  ]
+ ]
+}

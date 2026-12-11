@@ -1,47 +1,80 @@
-\begin{figure}[!t]
+\begin{figure*}[!t]
 \centering
-\resizebox{\columnwidth}{!}{%
+\resizebox{0.94\textwidth}{!}{%
 \begin{tikzpicture}[
-    node distance=0.55cm and 0.4cm,
-    box/.style={draw, rectangle, rounded corners=2pt, text width=7.2cm, align=left, font=\scriptsize, inner sep=4.5pt, fill=gray!5},
-    excl/.style={draw, rectangle, rounded corners=2pt, text width=3.2cm, align=left, font=\tiny, inner sep=3.5pt, fill=red!4, draw=red!40!black},
+    box/.style={draw, rectangle, rounded corners=2pt, text width=4.6cm, align=left, font=\scriptsize, inner sep=3.5pt, fill=gray!5},
+    excl/.style={draw, rectangle, rounded corners=2pt, text width=3.7cm, align=left, font=\scriptsize, inner sep=3pt, fill=gray!12},
+    head/.style={font=\scriptsize\bfseries, align=center, text width=8cm},
     arr/.style={-latex', thick}
 ]
 
-\node[box, text width=4.6cm] (id) {\textbf{Identification (Multi-Database, 2021--2026):}\\
-Crossref REST API (28 queries, Nov 10): $n = 691$\\
-Scopus (\texttt{TITLE-ABS-KEY}, Dec 7): $n = 100$\\
-Web of Science (\texttt{TS=}, Dec 7): $n = 463$\\
-\textbf{Combined identified pool:} $n = 1{,}254$};
+\node[head] at (2.05,0.7) {Identification of studies via databases and registers};
+\node[head] at (11.45,0.7) {Identification of studies via other methods};
 
-\node[excl, right=0.45cm of id] (preexcl) {\textbf{Removed before screening ($n = 75$):}\\
-Cross-DB \& internal duplicates (EC5): $n = 69$\\
-\quad (19 SC--CR, 42 WoS--CR, 7 WoS--SC, 1 int.)\\
-Invalid short titles ($<8$ chars): $n = 6$};
+% ---------------- Database stream ----------------
+\node[box, anchor=north] (id) at (0,0) {\textbf{Records identified ($n=1{,}254$)}\\
+Crossref API, 28 queries (Nov 10, 2026): 691\\
+Scopus (Dec 7, 2026): 100\\
+Web of Science (Dec 7, 2026): 463};
+\node[excl, anchor=west] (pre) at ($(id.east)+(0.35,0)$) {\textbf{Removed before screening ($n=75$)}\\
+Duplicates (EC5): 69\\
+Invalid short titles: 6};
 
-\node[box, below=0.55cm of id.south west, anchor=north west, text width=8.35cm] (screen) {\textbf{Screening (Title/Abstract Pre-Filter; 685 Crossref + 494 Novel Scopus/WoS):}\\
-Unique records screened ($n = 1{,}179$); Records excluded ($n = 871$):\\
-\quad $\bullet$ EC1 (Physical/medical forensics): $n = 23$ \quad $\bullet$ EC2 (No GenAI/LLM terms): $n = 266$\\
-\quad $\bullet$ EC3 (No digital forensics/IR terms): $n = 249$ \quad $\bullet$ EC4 (Ineligible type/window/lang): $n = 333$};
+\node[box, below=0.45cm of id] (scr) {\textbf{Records screened ($n=1{,}179$)}\\
+Automated lexical pre-filter, validation re-read of 70 flagged exclusions, and date-rule check};
+\node[excl, anchor=west] (scrx) at ($(scr.east)+(0.35,0)$) {\textbf{Records excluded ($n=847$)}\\
+EC1: 23 $\mid$ EC2: 263 $\mid$ EC3: 232 $\mid$ EC4: 329\\
+(871 originally; 24 reinstated)};
 
-\node[box, below=0.5cm of screen, text width=8.35cm] (elig) {\textbf{Eligibility Assessment (117 Crossref + 191 Novel Scopus/WoS Candidates):}\\
-Candidate records assessed ($n = 308$); Excluded with justification ($n = 208$):\\
-\quad $\bullet$ EC2 (Non-LLM classical ML/KGQA/image detectors): $n = 8$\\
-\quad $\bullet$ EC3 (Peripheral scope, generic SOC/cybersecurity, non-core venue): $n = 178$\\
-\quad $\bullet$ EC4 (Book chapters, posters superseded by journals, missing DOI): $n = 22$};
+\node[box, below=0.45cm of scr] (elig) {\textbf{Records assessed for eligibility ($n=332$)}\\
+308 original candidates + 24 reinstated};
+\node[excl, anchor=west] (eligx) at ($(elig.east)+(0.35,0)$) {\textbf{Records excluded ($n=207$)}\\
+EC2: 8 $\mid$ EC3: 180 $\mid$ EC4: 19};
 
-\node[box, below=0.5cm of elig, text width=8.35cm, fill=blue!5] (incl) {\textbf{Included Core Corpus ($N = 100$ Peer-Reviewed Studies):}\\
-44 Crossref (26 cross-indexed in WoS/Scopus) + 56 novel Scopus/WoS studies\\
-Axis A: LLMs for DFIR ($n=86$, 86.0\%) $\mid$ Axis B: Forensics of LLMs ($n=14$, 14.0\%)\\
-Open-access full-text empirical QA subset: $n_{\text{OA-Emp}} = 26$ (28.9\% of 90 empirical studies)};
+\node[box, below=0.45cm of elig] (dbinc) {\textbf{Studies included from databases ($n=125$)}\\
+100 original + 18 Stage-1 false negatives + 4 retyped conference papers + 3 online-first 2026};
 
-\draw[arr] (id) -- (preexcl);
-\draw[arr] (id.south) -- (id.south |- screen.north);
-\draw[arr] (screen) -- (elig);
-\draw[arr] (elig) -- (incl);
+% ---------------- Other methods ----------------
+\node[box, anchor=north] (oid) at (9.4,0) {\textbf{Records identified via OpenAlex ($n=1{,}444$)}\\
+Dec 11, 2026; cutoff Dec 7, 2026\\
+S1: 686 $\mid$ S2: 588 $\mid$ S3: 170};
+\node[excl, anchor=west] (opre) at ($(oid.east)+(0.35,0)$) {\textbf{Removed ($n=365$)}\\
+Overlap between queries: 228\\
+Already in database stream: 137};
 
+\node[box, below=0.45cm of oid] (oscr) {\textbf{Records screened automatically ($n=1{,}079$)}\\
+Gate 1: English, DOI, AI and forensic terms in title and full abstract\\
+Gate 2: both term families in title and first 900 characters of abstract};
+\node[excl, anchor=west] (oscrx) at ($(oscr.east)+(0.35,0)$) {\textbf{Excluded by gates ($n=711$)}\\
+Gate 1: 468 $\mid$ Gate 2: 243};
+
+\node[box, below=0.45cm of oscr] (oelig) {\textbf{Records assessed on title and abstract ($n=368$)}};
+\node[excl, anchor=west] (oeligx) at ($(oelig.east)+(0.35,0)$) {\textbf{Records excluded ($n=333$)}\\
+EC1: 9 $\mid$ EC2: 118 $\mid$ EC3: 128 $\mid$ EC4: 77\\
+Companion report: 1};
+
+\node[box, below=0.45cm of oelig] (oinc) {\textbf{Studies included via other methods ($n=35$)}};
+
+% ---------------- Total ----------------
+\node[draw, rectangle, rounded corners=2pt, fill=gray!18, font=\scriptsize, align=center, inner sep=4pt] (total) at ($(dbinc.south)!0.5!(oinc.south |- dbinc.south) + (0,-1.0)$) {\textbf{Total studies included in review ($N=160$)}\\
+95 journal articles $\mid$ 65 conference/workshop papers $\mid$ Axis~A: 137 $\mid$ Axis~B: 23};
+
+\draw[arr] (id) -- (pre);
+\draw[arr] (id) -- (scr);
+\draw[arr] (scr) -- (scrx);
+\draw[arr] (scr) -- (elig);
+\draw[arr] (elig) -- (eligx);
+\draw[arr] (elig) -- (dbinc);
+\draw[arr] (oid) -- (opre);
+\draw[arr] (oid) -- (oscr);
+\draw[arr] (oscr) -- (oscrx);
+\draw[arr] (oscr) -- (oelig);
+\draw[arr] (oelig) -- (oeligx);
+\draw[arr] (oelig) -- (oinc);
+\draw[arr] (dbinc.south) |- (total.west);
+\draw[arr] (oinc.south) |- (total.east);
 \end{tikzpicture}%
 }
-\caption{PRISMA 2020 flow diagram detailing multi-database identification across Crossref (November 10, 2026), Scopus, and Web of Science (December 7, 2026), cross-database deduplication, two-stage screening, and dual-axis inclusion ($N=100$).}
+\caption{PRISMA 2020 flow diagram. Left: database stream (Crossref, Scopus, and Web of Science), including the validation re-screen of automated exclusions; four retyped Springer conference papers were reversed at eligibility and three reinstated records were excluded. Right: supplementary OpenAlex search (other methods) with queries S1 (transformer/BERT), S2 (agentic), and S3 (RAG/GPT).}
 \label{fig:prisma_flowchart}
-\end{figure}
+\end{figure*}

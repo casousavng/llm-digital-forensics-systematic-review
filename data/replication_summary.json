@@ -1,0 +1,18 @@
+{
+  "N": 44,
+  "openalex_doi_coverage": "44/44",
+  "openalex_broad_search_count_2021_2026": 2457,
+  "deployment_counts": {
+    "Dedicated_Local_Offline_Lightweight": 8,
+    "Explicit_Cloud_API": 10,
+    "Unspecified_Locality": 13,
+    "N/A_Survey_Or_Subject": 10,
+    "Cross_Model_Incl_OpenWeights": 3
+  },
+  "agentic_counts": {
+    "Non_Agentic": 36,
+    "Multi_Agent_DFIR_Tool": 6,
+    "Agentic_Forensic_Target": 2
+  },
+  "reviewer_protocol": "Single-author verification with open replication artifacts (no dual-human inter-rater kappa claimed)"
+}

@@ -6,28 +6,35 @@ Public replication repository accompanying the IEEE systematic review and biblio
 
 ## Repository Contents
 
-- `latex/` — Complete IEEEtran journal LaTeX manuscript (`main.tex`, `sections/*.tex`, native TikZ `figures/*.tex`, `references.bib`, and compiled 22-page `main.pdf`).
-- `data/raw_crossref.json` — Crossref REST API bibliographic snapshot executed on **November 10, 2026** across 28 keyword query inputs (`rows=35`, 2021–2026; 691 unique records after in-harvest deduplication).
-- `data/orthogonal_coding_matrix_100.csv` — Complete decoupled orthogonal coding matrix for the $N=100$ multi-database core corpus (Crossref + Scopus + Web of Science; Direction, Study Type, 6 Subdomains, Deployment Locality verified via 100/100 abstracts and 26 OA full texts, Agentic Scope, citations, countries, and institutions).
-- `data/openalex_enrichment_100.json` — OpenAlex metadata cross-validation and enrichment (**99/100 DOI match**, 98% OpenAlex affiliation coverage, citation counts as of December 7, 2026).
-- `data/qa_audit_oa_empirical_26.csv` — Full-text forensic quality appraisal (QA1–QA4) across all directly accessible open-access empirical PDFs ($n=26$ of 90 empirical studies, 28.9%).
-- `data/prisma_counts.json` & `data/bibliometric_stats.json` — Complete multi-database PRISMA 2020 flow counts (`1,254 -> 1,179 -> 308 -> N=100`) and bibliometric summary metrics.
-- `scripts/` — Python harvesting (`harvest_and_screen.py`), multi-database Scopus/WoS integration (`integrate_scopus_wos.py`), OpenAlex enrichment (`enrich_openalex_and_audit.py`), and LaTeX compilation (`compile.sh`).
+- `latex/` — IEEEtran manuscript (`main.tex`, sections, TikZ figures, `references.bib`, compiled `main.pdf`).
+- `data/orthogonal_coding_matrix_160.csv` — Study-level coding for the final corpus (\(N=160\)).
+- `data/openalex_enrichment_160.json` — OpenAlex enrichment (159/160 DOI match; snapshot of 11 December 2026).
+- `data/prisma_counts_160.json` — PRISMA counts for the database stream and the supplementary OpenAlex search.
+- `data/screening_log_1179.csv` — Record-level Stage-1/Stage-2 decisions for the database stream.
+- `data/validation_screening_decisions.csv` — Validation re-screen decisions.
+- `data/prefilter_validation_sample.csv` — Stratified random sample of Stage-1 exclusions (seed `20261211`) with assessed false-negative labels.
+- `data/qa_audit_oa_empirical_26.csv` — Full-text QA1–QA4 and QA3b for 26 open-access empirical studies.
+- `data/bibliometric_stats_160.json`, `data/keyword_cooccurrence_160.json` — Bibliometric and keyword-co-occurrence inputs.
+- `scripts/` — Harvest, screening, validation, supplementary search, enrichment, and compilation scripts.
+- `DUAL_CODING_PROTOCOL.md` — Protocol for a second human coder before journal submission. Inter-rater agreement is not yet computed.
 
-## Key Summary Metrics ($N=100$)
+Earlier \(N=44\) and \(N=100\) matrices and counts are retained so the expansion can be audited.
+
+## Key Summary Metrics (\(N=160\))
 
 | Indicator | Value |
 | :--- | :--- |
-| Multi-Database Identified / Screened | 1,254 identified (691 Crossref + 100 Scopus + 463 WoS) / 1,179 screened |
-| Validated Core Corpus ($N$) | 100 (48 journal articles, 52 archival proceedings; 44 Crossref + 56 novel Scopus/WoS) |
-| Temporal Surge (2025–2026 YTD, Dec 7) | 91.0% ($n=91$; journal maturation in 2026: Fisher $p=0.0483$) |
-| OpenAlex DOI / Abstract Coverage | 99/100 (99.0%) DOI match / 100/100 (100.0%) verified abstracts |
-| Forensic Direction | 86.0% ($n=86$) LLMs for DFIR \| 14.0% ($n=14$) Forensics of LLMs (2026 surge: $p=0.0083$) |
-| Empirical LLM-for-DFIR Tools ($n=78$) | 21.8% ($n=17$) Dedicated Local \| 12.8% ($n=10$) Cross-Model Open \| 26.9% ($n=21$) Cloud API \| 38.5% ($n=30$) Unspecified (local/open trend $p=0.4844$) |
-| Agentic Scope ($N=100$) | 20.0% ($n=20$: 15 multi-agent DFIR tools, 5 agentic forensic targets) |
-| Full-Text OA Empirical QA ($n=26$) | QA1: 80.8% \| QA2 Full: 0.0% (Partial: 34.6%) \| QA3: 100.0% \| QA4: 57.7% (Prompt Injection: 7.7%) |
-| Sensitivity Stability ($N_{\text{sens}}=94$) | All structural proportions stable within $\le 1.0$ percentage point |
+| Database stream | 1,254 identified / 1,179 screened; 125 included after validation re-screen |
+| Supplementary OpenAlex search | 1,216 unique hits; 35 included |
+| Final corpus | 160 (95 journal articles, 65 conference or workshop papers) |
+| Years 2025–2026 (through 7 Dec 2026) | 88.8% |
+| Forensic direction | 85.6% Axis A (LLMs for DFIR) / 14.4% Axis B (forensics of LLM systems) |
+| Empirical Axis A tools (\(n=127\)) | 26.0% dedicated local; 10.2% open-weight cross-model benchmarks; 21.3% cloud API; 42.5% locality not reported |
+| Fisher's exact tests | None of five comparisons significant after Holm correction |
+| Open-access QA (\(n=26\)) | QA2 complete manifests: 0/26; prompt-injection tests: 2/26; real-world operational data (QA3b): 3/26 |
+
+"Not reported" locality is a reporting gap. It is not evidence of cloud use or of non-compliance with the GDPR or the Law Enforcement Directive.
 
 ## Licensing Notice
 
-Scripts and structured replication data are released under the MIT / CC-BY-4.0 open research licenses. Third-party copyrighted publisher PDFs and raw proprietary Scopus/Web of Science database exports are deliberately excluded in compliance with publisher licensing terms.
+Scripts and structured replication data are released for research reuse. Third-party copyrighted publisher PDFs and raw proprietary Scopus and Web of Science exports are excluded.

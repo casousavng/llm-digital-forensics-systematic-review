@@ -12,16 +12,16 @@
 \node[stage, right=0.32cm of evid] (block) {2. Ingestion Isolation\\Hardware Write-Block\\Read-Only (\texttt{noatime})};
 \node[stage, right=0.32cm of block] (parse) {3. Deterministic Parse\\Plaso / Volatility\\Immutable Timeline};
 \node[stage, right=0.32cm of parse] (envel) {4. Envelope \& Manifest\\Canonical Sanitization\\Manifest $\mathcal{M}$ (SHA-256)};
-\node[stage, right=0.32cm of envel] (slm) {5. Air-Gapped SLM\\Quantized + KV Budget\\EBNF + Rule Check};
+\node[stage, right=0.32cm of envel] (slm) {5. Locally Controlled LM\\Quantized + KV Budget\\EBNF + Rule Check};
 \node[stage, right=0.32cm of slm, fill=green!10, draw=green!60!black] (human) {6. Verified Report\\Examiner Audit\\CPP 163 / FRE 702(d)};
 
 % Controls underneath
 \node[control, below=0.25cm of evid] (c1) {ISO/IEC 27037 Custody\\SHA-256 / BLAKE3};
-\node[control, below=0.25cm of block] (c2) {LED / Lei 59/2019\\Physical Air-Gap};
+\node[control, below=0.25cm of block] (c2) {GDPR / LED / Lei 59/2019\\Controlled Data Flows};
 \node[control, below=0.25cm of parse] (c3) {ISO/IEC 27042 Analysis\\Anti-Timestomping UTC};
 \node[control, below=0.25cm of envel] (c4) {Base64 Transport Layer\\Pre-Inference Strip};
 \node[control, below=0.25cm of slm] (c5) {Offline \texttt{llama.cpp} / vLLM\\Dual-Agent + YARA/Sigma};
-\node[control, below=0.25cm of human] (c6) {EU AI Act Annex III\\Sworn \textit{In Personam} Oath};
+\node[control, below=0.25cm of human] (c6) {EU AI Act Annex III\\Personal Examiner Accountability};
 
 % Arrows
 \draw[arr] (evid) -- (block);
@@ -38,6 +38,6 @@
 \draw[dotted, thick, gray] (human) -- (c6);
 
 \end{tikzpicture}
-\caption{End-to-end air-gapped forensic ingestion pipeline reconciling local generative inference with ISO/IEC 27037/27042 custody and analysis standards, EU LED/AI Act mandates, adversarial sanitization, and courtroom verifiability.}
+\caption{Conceptual (unevaluated) reference pipeline combining locally controlled generative inference with ISO/IEC 27037/27042 custody and analysis controls, European data protection and AI Act requirements, adversarial sanitization, and examiner verification.}
 \label{fig:forensic_pipeline}
 \end{figure*}

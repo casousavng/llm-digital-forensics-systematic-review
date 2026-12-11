@@ -1,0 +1,43 @@
+{
+  "crossref_unique": 691,
+  "crossref_short_titles_removed": 6,
+  "screened_total": 1179,
+  "screened_by_source": {
+    "Crossref": 685,
+    "Scopus": 73,
+    "Scopus+WoS": 7,
+    "WoS": 414
+  },
+  "stage1_excluded": 871,
+  "stage1_by_reason_code": {
+    "EC3": 249,
+    "EC2": 266,
+    "EC1": 23,
+    "EC4": 333
+  },
+  "stage1_passed": 308,
+  "stage2_included": 100,
+  "stage2_by_reason_code": {
+    "EC4": 24,
+    "EC3": 176,
+    "EC2": 8
+  },
+  "validation_sample_n": 87,
+  "validation_sample_by_stratum": {
+    "EC1": 2,
+    "EC2": 27,
+    "EC3": 25,
+    "EC4": 33
+  },
+  "seed": 20261211,
+  "random_validation_sample": {
+    "n": 87,
+    "seed": 20261211,
+    "eligible_fn": 4,
+    "borderline": 2,
+    "not_eligible": 81,
+    "fn_rate_decisive": 0.0471,
+    "fn_rate_including_borderline_as_fn": 0.069,
+    "note": "Title/type assessment of stratified random sample of original Stage-1 exclusions; borderline treated as excluded for primary FN rate."
+  }
+}

@@ -1,0 +1,61 @@
+BibKey,DOI,Route,Crossref_Type,Crossref_Year,OpenAlex_Year,Year_Used,Title_Similarity_CR_vs_OA,Authors_Crossref,Authors_OpenAlex,First_Author_Crossref,Container
+lam2026_enhancing,10.1007/978-3-032-09802-3_4,R2_Stage2_Retyped_Conference,book-chapter,2026,2026,2026,1.0,3,3,Lam,IFIP Advances in Information and Communication Technology | Advances in Digital Forensics XXI
+mao2026_chat,10.1007/978-3-032-09802-3_5,R2_Stage2_Retyped_Conference,book-chapter,2026,2026,2026,1.0,8,8,Mao,IFIP Advances in Information and Communication Technology | Advances in Digital Forensics XXI
+chernyshev2026_llm,10.1007/978-3-032-22542-9_21,R2_Stage2_Retyped_Conference,book-chapter,2026,2026,2026,1.0,5,5,Chernyshev,"Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering | Digital Forensics and Cyber Crime"
+kunwar2026_llm,10.1007/978-3-032-22542-9_23,R3_OnlineFirst_2026,book-chapter,2026,2026,2026,1.0,2,2,Kunwar,"Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering | Digital Forensics and Cyber Crime"
+radah2026_bridging,10.1007/978-3-032-34621-6_8,R3_OnlineFirst_2026,book-chapter,2026,2026,2026,1.0,3,3,Radah,Lecture Notes in Networks and Systems | Proceedings of 11th International Congress on Information and Communication Technology
+farhan2026_holmes,10.1007/978-981-92-2859-1_1,R3_OnlineFirst_2026,book-chapter,2026,2026,2026,1.0,3,3,Farhan,"Lecture Notes in Computer Science | Knowledge Science, Engineering and Management"
+chaudhary2026_large,10.1007/978-981-95-2196-8_18,R2_Stage2_Retyped_Conference,book-chapter,2026,2026,2026,1.0,3,3,Chaudhary,"Lecture Notes in Electrical Engineering | Information Security, Privacy and Digital Forensics"
+philip2026_query,10.1007/s10586-026-06138-1,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,5,5,Philip,Cluster Computing
+yan2026_deep,10.1007/s42452-026-08804-w,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,1,1,Yan,Discover Applied Sciences
+kizhakel2026_adaptive,10.1007/s44163-026-02058-6,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,2,2,Kizhakel,Discover Artificial Intelligence
+fayyaz2024_hybrid,10.1016/j.fsidi.2024.301751,R1_PreFilter_FalseNegative,journal-article,2024,2024,2024,1.0,3,3,Fayyaz,Forensic Science International: Digital Investigation
+dragonas2024_forensic,10.1016/j.fsidi.2024.301801,R1_PreFilter_FalseNegative,journal-article,2024,2024,2024,1.0,3,3,Dragonas,Forensic Science International: Digital Investigation
+voigt2024_imagen,10.1016/j.fsidi.2024.301805,R1_PreFilter_FalseNegative,journal-article,2024,2024,2024,1.0,3,3,Voigt,Forensic Science International: Digital Investigation
+cho2024_exploring,10.1016/j.fsidi.2024.301814,R1_PreFilter_FalseNegative,journal-article,2024,2024,2024,1.0,4,4,Cho,Forensic Science International: Digital Investigation
+cho2025_conversational,10.1016/j.fsidi.2024.301855,R1_PreFilter_FalseNegative,journal-article,2025,2024,2025,1.0,5,5,Cho,Forensic Science International: Digital Investigation
+tyagi2025_forensic,10.1016/j.fsidi.2025.301974,R1_PreFilter_FalseNegative,journal-article,2025,2025,2025,1.0,3,3,Tyagi,Forensic Science International: Digital Investigation
+lee2025_graph,10.1016/j.fsidi.2025.301981,R4_Supplementary_OpenAlex,journal-article,2025,2025,2025,1.0,5,5,Lee,Forensic Science International: Digital Investigation
+jeong2025_langurtrace,10.1016/j.fsidi.2025.301987,R1_PreFilter_FalseNegative,journal-article,2025,2025,2025,1.0,3,3,Jeong,Forensic Science International: Digital Investigation
+pawlaszczyk2025_driven,10.1016/j.fsidi.2025.302002,R1_PreFilter_FalseNegative,journal-article,2025,2025,2025,1.0,6,6,Pawlaszczyk,Forensic Science International: Digital Investigation
+plankl2026_addressing,10.1016/j.fsidi.2026.302053,R1_PreFilter_FalseNegative,journal-article,2026,2026,2026,1.0,3,3,Plankl,Forensic Science International: Digital Investigation
+patel2026_hybrid,10.1016/j.fsidi.2026.302074,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,3,3,Patel,Forensic Science International: Digital Investigation
+joun2026_forensic,10.1016/j.fsidi.2026.302175,R1_PreFilter_FalseNegative,journal-article,2026,2026,2026,1.0,1,1,Joun,Forensic Science International: Digital Investigation
+silalahi2026_towards,10.1016/j.iswa.2026.200655,R1_PreFilter_FalseNegative,journal-article,2026,2026,2026,1.0,3,3,Silalahi,Intelligent Systems with Applications
+silalahi2023_dfler,10.1016/j.simpa.2022.100457,R4_Supplementary_OpenAlex,journal-article,2023,2022,2023,1.0,3,3,Silalahi,Software Impacts
+hamidi2026_ondevice,10.1080/07366981.2026.2657583,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,6,6,Hamidi,EDPACS
+silalahi2026_automated,10.1108/ijpcc-02-2025-0082,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,3,3,Silalahi,International Journal of Pervasive Computing and Communications
+silalahi2023_transformer,10.1109/access.2023.3234605,R4_Supplementary_OpenAlex,journal-article,2023,2023,2023,1.0,3,3,Silalahi,IEEE Access
+aldaihan2025_clouseau,10.1109/acsac67867.2025.00051,R1_PreFilter_FalseNegative,proceedings-article,2025,2025,2025,1.0,3,3,Aldaihan,2025 IEEE Annual Computer Security Applications Conference (ACSAC)
+kumar2026_automated,10.1109/icsccc69031.2026.11600328,R1_PreFilter_FalseNegative,proceedings-article,2026,2026,2026,1.0,2,2,Kumar,2026 Fourth International Conference on Secure Cyber Computing and Communications (ICSCCC)
+molina2026_deterministic,10.1109/isdfs69419.2026.11458980,R1_PreFilter_FalseNegative,proceedings-article,2026,2026,2026,1.0,1,1,Molina,2026 14th International Symposium on Digital Forensics and Security (ISDFS)
+huang2025_forensix,10.1109/mnet.2025.3579925,R4_Supplementary_OpenAlex,journal-article,2025,2025,2025,1.0,6,6,Huang,IEEE Network
+kim2024_development,10.1109/platcon63925.2024.10830748,R1_PreFilter_FalseNegative,proceedings-article,2024,2024,2024,1.0,4,4,Kim,2024 International Conference on Platform Technology and Service (PlatCon)
+chernyshev2024_forensic,10.1109/tps-isa62245.2024.00053,R1_PreFilter_FalseNegative,proceedings-article,2024,2024,2024,1.0,3,3,Chernyshev,"2024 IEEE 6th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA)"
+cadet2026_retrieval,10.1145/3786335.3813136,R1_PreFilter_FalseNegative,proceedings-article,2026,2026,2026,1.0,9,9,Cadet,Proceedings of the ACM Conference on AI and Agentic Systems
+ren2026_anteater,10.1145/3802012,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,7,7,Ren,Proceedings of the ACM on Management of Data
+gruber2026_foundations,10.1145/3848419,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,2,2,Gruber,Digital Threats: Research and Practice
+sharma2025_aluskort,10.12732/ijam.v38i5s.328,R4_Supplementary_OpenAlex,journal-article,2025,2025,2025,1.0,1,1,Sharma,International Journal of Applied Mathematics
+park2025_intelligent,10.12972/jdfr.2025.2.1.5,R4_Supplementary_OpenAlex,journal-article,2025,2025,2025,1.0,4,4,Park,Journal of Data Forensics Research
+kang2026_domain,10.12972/jdfr.2026.3.1.5,R1_PreFilter_FalseNegative,journal-article,2026,2026,2026,1.0,4,4,Kang,Journal of Data Forensics Research
+praveen2026_conversational,10.17148/ijireeice.2026.14433,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,2,2,R.,IJIREEICE
+swaminathan2026_tall,10.18280/jesa.590215,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,4,4,Swaminathan,Journal Européen des Systèmes Automatisés
+mahar2025_transformative,10.21015/vtcs.v13i1.2127,R4_Supplementary_OpenAlex,journal-article,2025,2025,2025,1.0,6,6,Mahar,VAWKUM Transactions on Computer Sciences
+fedynyshyn2026_contextual,10.23939/csn2026.02.331,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,2,2,Fedynyshyn,Computer systems and network
+volotovskyi2025_development,10.28925/2663-4023.2025.31.1031,R4_Supplementary_OpenAlex,journal-article,2025,2025,2025,1.0,3,3,Volotovskyi,"Cybersecurity: Education, Science, Technique"
+fedynyshyn2026_retrieval,10.28925/2663-4023.2026.32.1196,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,2,2,Fedynyshyn,Cybersecurity Education Science Technique
+ajibola2026_beyond,10.32628/ijsraiml2624121,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,2,2,Ajibola,International Journal of Scientific Research in Artificial Intelligence and Machine Learning
+budi2026_automated,10.32664/46rn3x55,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,3,3,Budi,IC-ITECHS
+ferdian2025_integrating,10.32697/integritas.v11i2.1557,R4_Supplementary_OpenAlex,journal-article,2025,2025,2025,1.0,2,2,Ferdian,Integritas Jurnal Antikorupsi
+yasmeen2026_tracer,10.33411/ijist/2071,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,6,6,Yasmeen,International Journal of Innovations in Science and Technology
+haque2026_llm,10.3390/sym18122042,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,4,4,Haque,Symmetry
+talekar2024_forensift,10.36948/ijfmr.2024.v06i06.31692,R4_Supplementary_OpenAlex,journal-article,2024,2024,2024,1.0,5,5,Talekar,International Journal For Multidisciplinary Research
+mohamed2026_sentinelgpt,10.4018/ijssmet.427559,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,2,2,Mohamed,"International Journal of Service Science, Management, Engineering, and Technology"
+qonita2025_digital,10.52436/1.jutif.2025.6.3.4593,R4_Supplementary_OpenAlex,journal-article,2025,2025,2025,1.0,3,3,Qonita,Jurnal Teknik Informatika (Jutif)
+radah2025_react,10.52783/jisem.v10i53s.10967,R4_Supplementary_OpenAlex,journal-article,2025,2025,2025,1.0,1,1,Radah,Journal of Information Systems Engineering and Management
+choudhary2026_augmented,10.55640/ijaair-v03i09-04,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,1,1,Choudhary,International Journal of Advanced Artificial Intelligence Research
+pradeep2026_driven,10.56975/jetir.v13i2.576287,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,5,5,Pradeep,Journal of Emerging Technologies and Innovative Research
+tumakov2026_use,10.66424/2071-8217-2026-1-15,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,2,2,Tumakov,Problems of information security. Computer systems
+dankhara2026_cybersecurity,10.67231/xet39b41,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,1,1,Dankhara,International Journal of Artificial Intelligence and Agent Systems
+alhuzali2025_llm,10.7717/peerj-cs.3371,R4_Supplementary_OpenAlex,journal-article,2025,2025,2025,1.0,1,1,Alhuzali,PeerJ Computer Science
+jang2026_small,10.9728/dcs.2026.27.8.2287,R4_Supplementary_OpenAlex,journal-article,2026,2026,2026,1.0,2,2,Jang,Journal of Digital Contents Society

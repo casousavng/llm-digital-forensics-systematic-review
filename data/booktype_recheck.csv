@@ -1,0 +1,12 @@
+record_id,doi,year,screen_type,openalex_type,series,stage1,title
+R0002,10.1201/9781042001446-2,2026,book-chapter,book-chapter,,EC4 (book chapter / no DOI),Introduction to Large Language Models and Their Integration into Digital Forensics in Email Forensics
+R0014,10.1007/978-3-031-98036-7_3,2025,book-chapter,book-chapter,Signals and communication technology,EC4 (book chapter / no DOI),Digital Forensics in the Age of Large Language Models
+R0022,10.1201/9781042001446-16,2026,book-chapter,book-chapter,,EC3 (no DFIR term),Role of Explainable Large Language Models (LLMs) in Email Forensics—From a Decision-Making Perspective
+R0025,10.1201/9781042001446-4,2026,book-chapter,book-chapter,,EC3 (no DFIR term),Role of Explainable Large Language Models (LLMs) in Email Forensics: From a Decision-Making Perspective
+R0032,10.1201/9781042001446-9,2026,book-chapter,book-chapter,,EC3 (no DFIR term),"Transformative Potential and Challenges of Large Language Models in Email Forensics: Applications, Security, and Future Directions"
+R0119,10.4018/979-8-3693-2440-0.ch012,2024,book-chapter,book-chapter,Advances in educational technologies and instructional design book series,EC4 (book chapter / no DOI),Advancing Digital Forensics Education With Generative AI for Sustainable Development Goals
+R0253,10.4018/979-8-3373-1102-9.ch004,2025,book-chapter,book-chapter,"Advances in information security, privacy, and ethics book series",EC4 (book chapter / no DOI),LLMs for Quantum-Aware Threat Detection and Incident Response
+R0584,10.1007/978-3-032-22542-9_21,2026,book-chapter,conference-paper,"Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",EC4 (book chapter / no DOI),LLM-Assisted Digital Forensic Investigations of Prompt Injection Attacks: Evidence Analysis and Representation
+R0606,10.1201/9781042001446-11,2026,book-chapter,book-chapter,,EC3 (no DFIR term),Text-to-Text Transfer Transformer (T5) Email Forensics: A Case Study on MGM Resort Cyberattack
+R0610,10.1201/9781042001446-8,2026,book-chapter,book-chapter,,EC3 (no DFIR term),Explainable LLMs for E-Mail Forensics: A Catalyst for Trust in E-Mail Forensic Analysis
+R0738,10.1002/9781394491148.ch7,2026,Book chapter,book-chapter,Wiley eBooks,EC4 (window / language / document type),Role of Digital Forensics Techniques in Sustaining Generative AI Systems

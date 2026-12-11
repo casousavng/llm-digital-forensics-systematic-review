@@ -1,0 +1,83 @@
+{
+  "total_sections": 9,
+  "total_words": 5873,
+  "sections": [
+    {
+      "section": "Abstract",
+      "words": 102,
+      "sjtu": 15.43,
+      "lynote": 7.9,
+      "radar": 1.06,
+      "consensus": "HUMAN"
+    },
+    {
+      "section": "I. Introduction",
+      "words": 684,
+      "sjtu": 3.54,
+      "lynote": 18.2,
+      "radar": 7.0,
+      "consensus": "HUMAN"
+    },
+    {
+      "section": "II. Review Methodology",
+      "words": 873,
+      "sjtu": 4.96,
+      "lynote": 13.5,
+      "radar": 4.32,
+      "consensus": "HUMAN"
+    },
+    {
+      "section": "III. Bibliometric Analysis (RQ1)",
+      "words": 605,
+      "sjtu": 3.8,
+      "lynote": 20.9,
+      "radar": 1.14,
+      "consensus": "HUMAN"
+    },
+    {
+      "section": "IV. Operational Forensic Applications and Targets (RQ2)",
+      "words": 620,
+      "sjtu": 9.93,
+      "lynote": 9.6,
+      "radar": 9.28,
+      "consensus": "HUMAN"
+    },
+    {
+      "section": "V. Chain of Custody, Cryptography and Verifiability (RQ3)",
+      "words": 1260,
+      "sjtu": 4.45,
+      "lynote": 9.1,
+      "radar": 12.09,
+      "consensus": "HUMAN"
+    },
+    {
+      "section": "VI. Anti-Forensics and Adversarial Threats (RQ4)",
+      "words": 812,
+      "sjtu": 6.24,
+      "lynote": 20.6,
+      "radar": 1.03,
+      "consensus": "HUMAN"
+    },
+    {
+      "section": "VII. Discussion and Future Directions",
+      "words": 607,
+      "sjtu": 1.73,
+      "lynote": 10.5,
+      "radar": 3.36,
+      "consensus": "HUMAN"
+    },
+    {
+      "section": "VIII. Conclusion",
+      "words": 310,
+      "sjtu": 5.91,
+      "lynote": 6.0,
+      "radar": 2.91,
+      "consensus": "HUMAN"
+    }
+  ],
+  "average": {
+    "sjtu": 6.22,
+    "lynote": 12.9,
+    "radar": 4.69
+  }
+}
