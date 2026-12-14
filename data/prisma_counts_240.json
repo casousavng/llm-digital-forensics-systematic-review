@@ -1,0 +1,112 @@
+{
+  "database_stream": {
+    "identified": 1819,
+    "identified_by_source": {
+      "Crossref_2026_11_10": 691,
+      "Scopus_2026_12_14": 665,
+      "Web_of_Science_2026_12_07": 463
+    },
+    "removed_before_screening": 296,
+    "removed_breakdown": {
+      "duplicates_scopus_vs_crossref": 71,
+      "duplicates_wos_vs_crossref": 42,
+      "duplicates_wos_vs_scopus": 177,
+      "duplicates_internal": 0,
+      "invalid_short_crossref_titles": 6
+    },
+    "screened": 1523,
+    "screened_by_priority_source": {
+      "Crossref": 685,
+      "Scopus": 594,
+      "WoS": 244
+    },
+    "stage1_excluded_pre_validation": 917,
+    "stage1_reinstated_by_validation": 24,
+    "stage1_reinstated_by_original_reason": {
+      "EC3": 17,
+      "EC2": 3,
+      "EC4": 4
+    },
+    "stage1_excluded_final": 893,
+    "stage1_excluded_by_reason": {
+      "EC3": 232,
+      "EC2": 218,
+      "EC1": 23,
+      "EC4": 304,
+      "LEX": 116
+    },
+    "assessed_eligibility": 630,
+    "stage2_excluded_final": 421,
+    "stage2_excluded_by_reason": {
+      "EC4": 23,
+      "EC3": 258,
+      "EC1": 24,
+      "EC2": 116
+    },
+    "included": 209,
+    "included_breakdown": {
+      "R0_Database_Stream": 181,
+      "R1_PreFilter_FalseNegative": 18,
+      "R2_Stage2_Retyped_Conference": 4,
+      "R3_OnlineFirst_2026": 6
+    },
+    "preliminary_scopus_note": "A preliminary Scopus export on December 7, 2026 inadvertently captured only the first 100 results and was superseded by the full December 14, 2026 export (665 English peer-reviewed articles and conference papers); all 16 studies it contributed are retained via the full export or Crossref/Web of Science."
+  },
+  "other_methods_openalex": {
+    "search_date": "2026-12-11",
+    "cutoff_date": "2026-12-07",
+    "queries": 3,
+    "hits_per_query": [
+      686,
+      588,
+      170
+    ],
+    "raw_hits_total": 1444,
+    "overlap_between_queries": 228,
+    "unique_records": 1216,
+    "duplicates_of_database_stream": 162,
+    "removed_before_screening": 390,
+    "novel_records_screened": 1054,
+    "gate1_excluded": 463,
+    "gate1_passed": 591,
+    "gate2_excluded": 238,
+    "excluded_by_gates_total": 701,
+    "assessed_title_abstract": 353,
+    "excluded": 322,
+    "excluded_by_reason": {
+      "EC2": 117,
+      "EC3": 119,
+      "EC4": 77,
+      "EC1": 8,
+      "Companion": 1
+    },
+    "included": 31
+  },
+  "total_included": 240,
+  "prefilter_validation": {
+    "scope_note": "Conducted on pre-update Stage-1 automated exclusions (Crossref, Web of Science, and preliminary Scopus export); retained counts show records remaining in the unified database stream after superseding the preliminary Scopus export.",
+    "flagged_records_read_original": 70,
+    "flagged_records_retained": 68,
+    "flagged_retained_counts": {
+      "Likely eligible": 20,
+      "Not eligible": 38,
+      "Borderline": 10
+    },
+    "random_sample_n_original": 87,
+    "random_sample_seed": 20261211,
+    "random_sample_retained_n": 79,
+    "random_sample_retained_strata": {
+      "EC3": 25,
+      "EC4": 29,
+      "EC2": 23,
+      "EC1": 2
+    },
+    "random_sample_eligible_fn": 4,
+    "random_sample_borderline_retained": 1,
+    "random_sample_not_eligible_retained": 74,
+    "random_sample_fn_rate_original_decisive": 0.0471,
+    "random_sample_fn_rate_retained_decisive": 0.0513,
+    "random_sample_fn_rate_retained_with_borderline": 0.0633,
+    "random_sample_note": "All 4 FNs already recovered by flagged re-screen or 2027-volume date check."
+  }
+}

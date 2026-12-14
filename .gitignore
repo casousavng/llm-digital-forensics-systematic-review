@@ -8,4 +8,5 @@ pdfs/
 .venv/
 __pycache__/
 data/SCOPUS_export*
+data/scopus_export*
 data/WoS*

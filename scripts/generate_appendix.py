@@ -1,4 +1,4 @@
-"""Generate the N=160 appendix coding tables and print venue/country summaries for the manuscript."""
+"""Generate the N=240 appendix coding tables and print venue/country summaries for the manuscript."""
 import csv
 import os
 import re
@@ -102,7 +102,7 @@ def venue_series(v):
 def table(part, rows, start, total_parts, years):
     head = (
         "\\begin{table*}[!t]\n"
-        f"\\caption{{Complete Orthogonal Classification of the Validated Corpus ($N=160$, Part {part}: "
+        f"\\caption{{Complete Orthogonal Classification of the Validated Corpus ($N=240$, Part {part}: "
         f"Studies {start}--{start + len(rows) - 1}, {years})}}\n"
         f"\\label{{tab:master_corpus_p{part}}}\n"
         "\\centering\n\\fontsize{5.8pt}{6.6pt}\\selectfont\n\\setlength{\\tabcolsep}{2.4pt}\n"
@@ -114,18 +114,18 @@ def table(part, rows, start, total_parts, years):
     body = "".join(r + " \\\\\n" for r in rows)
     note = (
         "\\multicolumn{12}{p{17.2cm}}{\\tiny Note: DB = retrieval provenance (CR: Crossref; S: Scopus; W: Web of "
-        "Science; OA: OpenAlex supplementary search). Rt = inclusion route (0: original database screening; "
+        "Science; OA: OpenAlex supplementary search). Rt = inclusion route (0: standard database screening; "
         "1: Stage-1 lexical false negative reinstated by validation; 2: Springer conference paper typed as book "
         "chapter; 3: online-first 2026 paper carrying a 2027 volume year; 4: supplementary OpenAlex search). "
         "Pub: J = journal, P = archival proceedings. Axis: A = LLMs for DFIR, B = Forensics of LLM Systems. "
         "Deployment locality is coded for empirical Axis~A tools only (N/A otherwise). OA: OpenAlex citations "
-        "(December 11, 2026). $^*$Short or demonstration paper. $^\\dagger$Domain-adjacent empirical study.}\n"
+        "(December 14, 2026). $^*$Short or demonstration paper. $^\\dagger$Domain-adjacent empirical study.}\n"
     )
     return head + body + "\\bottomrule\n" + note + "\\end{tabular}\n\\end{table*}\n"
 
 
 def main():
-    rows = list(csv.DictReader(open(os.path.join(DATA, "orthogonal_coding_matrix_160.csv"), encoding="utf-8")))
+    rows = list(csv.DictReader(open(os.path.join(DATA, "orthogonal_coding_matrix_240.csv"), encoding="utf-8")))
     authors = bib_authors()
     rows.sort(key=lambda r: (int(r["Year"]), r["BibKey"]))
 
@@ -150,9 +150,9 @@ def main():
 
     labels = [f"tab:master_corpus_p{p}" for p in range(1, len(parts) + 1)]
     intro = (
-        "\\appendix\n\\section*{Complete Orthogonal Coding Matrix ($N=160$) and PRISMA 2020 Compliance}\n"
+        "\\appendix\n\\section*{Complete Orthogonal Coding Matrix ($N=240$) and PRISMA 2020 Compliance}\n"
         "\\label{app:corpus_matrix}\n"
-        f"Tables~\\ref{{{labels[0]}}}--\\ref{{{labels[-1]}}} catalog all $N=160$ included studies ordered by "
+        f"Tables~\\ref{{{labels[0]}}}--\\ref{{{labels[-1]}}} catalog all $N=240$ included studies ordered by "
         "publication year and citation key, reporting venue type, retrieval provenance, inclusion route, forensic "
         "direction, study type, thematic subdomain, deployment locality, agentic scope, and OpenAlex citation count.\n\n"
         "\\textbf{PRISMA 2020 Reporting Summary:} Title/Abstract (Items 1--2: Title, Abstract); Rationale and "

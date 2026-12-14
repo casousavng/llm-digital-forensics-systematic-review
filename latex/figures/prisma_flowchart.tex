@@ -2,62 +2,61 @@
 \centering
 \resizebox{0.94\textwidth}{!}{%
 \begin{tikzpicture}[
-    box/.style={draw=blue!40!black, rectangle, rounded corners=2pt, text width=4.6cm, align=left, font=\scriptsize, inner sep=3.5pt, fill=blue!6},
-    excl/.style={draw=red!45!black, rectangle, rounded corners=2pt, text width=3.7cm, align=left, font=\scriptsize, inner sep=3pt, fill=red!8},
-    head/.style={font=\scriptsize\bfseries, align=center, text width=8cm},
+    box/.style={draw=blue!40!black, rectangle, rounded corners=2pt, text width=4.85cm, align=left, font=\scriptsize, inner sep=3.5pt, fill=blue!6},
+    excl/.style={draw=red!45!black, rectangle, rounded corners=2pt, text width=3.85cm, align=left, font=\scriptsize, inner sep=3pt, fill=red!8},
+    head/.style={font=\scriptsize\bfseries, align=center, text width=8.5cm},
     arr/.style={-latex', thick}
 ]
 
-\node[head] at (2.05,0.7) {Identification of studies via databases and registers};
-\node[head] at (11.45,0.7) {Identification of studies via other methods};
+\node[head] at (2.2,0.7) {Identification of studies via databases and registers};
+\node[head] at (12.0,0.7) {Identification of studies via other methods};
 
 % ---------------- Database stream ----------------
-\node[box, anchor=north] (id) at (0,0) {\textbf{Records identified ($n=1{,}254$)}\\
+\node[box, anchor=north] (id) at (0,0) {\textbf{Records identified ($n=1{,}819$)}\\
 Crossref API, 28 queries (Nov 10, 2026): 691\\
-Scopus (Dec 7, 2026): 100\\
+Scopus (Dec 14, 2026): 665\\
 Web of Science (Dec 7, 2026): 463};
-\node[excl, anchor=west] (pre) at ($(id.east)+(0.35,0)$) {\textbf{Removed before screening ($n=75$)}\\
-Duplicates (EC5): 69\\
-Invalid short titles: 6};
+\node[excl, anchor=west] (pre) at ($(id.east)+(0.35,0)$) {\textbf{Removed before screening ($n=296$)}\\
+Cross-database duplicates: 290\\
+Invalid short Crossref titles: 6};
 
-\node[box, below=0.45cm of id] (scr) {\textbf{Records screened ($n=1{,}179$)}\\
-Automated lexical pre-filter, validation re-read of 70 flagged exclusions, and date-rule check};
-\node[excl, anchor=west] (scrx) at ($(scr.east)+(0.35,0)$) {\textbf{Records excluded ($n=847$)}\\
-EC1: 23 $\mid$ EC2: 263 $\mid$ EC3: 232 $\mid$ EC4: 329\\
-(871 originally; 24 reinstated)};
+\node[box, below=0.45cm of id] (scr) {\textbf{Records screened ($n=1{,}523$)}\\
+685 Crossref, 594 Scopus, 244 Web of Science (with Stage-1 validation audit)};
+\node[excl, anchor=west] (scrx) at ($(scr.east)+(0.35,0)$) {\textbf{Records excluded ($n=893$)}\\
+EC1: 23 $\mid$ EC2: 218 $\mid$ EC3: 232 $\mid$ EC4: 304\\
+Lexical gate (no DFIR/LLM overlap): 116};
 
-\node[box, below=0.45cm of scr] (elig) {\textbf{Records assessed for eligibility ($n=332$)}\\
-308 original candidates + 24 reinstated};
-\node[excl, anchor=west] (eligx) at ($(elig.east)+(0.35,0)$) {\textbf{Records excluded ($n=207$)}\\
-EC2: 8 $\mid$ EC3: 180 $\mid$ EC4: 19};
+\node[box, below=0.75cm of scr] (elig) {\textbf{Records assessed for eligibility ($n=630$)}};
+\node[excl, anchor=west] (eligx) at ($(elig.east)+(0.35,0)$) {\textbf{Records excluded ($n=421$)}\\
+EC1: 24 $\mid$ EC2: 116 $\mid$ EC3: 258 $\mid$ EC4: 23};
 
-\node[box, below=0.45cm of elig] (dbinc) {\textbf{Studies included from databases ($n=125$)}\\
-100 original + 18 Stage-1 false negatives + 4 retyped conference papers + 3 online-first 2026};
+\node[box, below=0.55cm of elig] (dbinc) {\textbf{Studies included from databases ($n=209$)}\\
+181 R0 + 18 R1 + 4 R2 + 6 R3 (online-first 2026)};
 
 % ---------------- Other methods ----------------
-\node[box, anchor=north] (oid) at (9.4,0) {\textbf{Records identified via OpenAlex ($n=1{,}444$)}\\
+\node[box, anchor=north] (oid) at (9.8,0) {\textbf{Records identified via OpenAlex ($n=1{,}444$)}\\
 Dec 11, 2026; cutoff Dec 7, 2026\\
 S1: 686 $\mid$ S2: 588 $\mid$ S3: 170};
-\node[excl, anchor=west] (opre) at ($(oid.east)+(0.35,0)$) {\textbf{Removed ($n=365$)}\\
+\node[excl, anchor=west] (opre) at ($(oid.east)+(0.35,0)$) {\textbf{Removed ($n=390$)}\\
 Overlap between queries: 228\\
-Already in database stream: 137};
+Already in database stream: 162};
 
-\node[box, below=0.45cm of oid] (oscr) {\textbf{Records screened automatically ($n=1{,}079$)}\\
+\node[box, below=0.45cm of oid] (oscr) {\textbf{Records screened automatically ($n=1{,}054$)}\\
 Gate 1: English, DOI, AI and forensic terms in title and full abstract\\
 Gate 2: both term families in title and first 900 characters of abstract};
-\node[excl, anchor=west] (oscrx) at ($(oscr.east)+(0.35,0)$) {\textbf{Excluded by gates ($n=711$)}\\
-Gate 1: 468 $\mid$ Gate 2: 243};
+\node[excl, anchor=west] (oscrx) at ($(oscr.east)+(0.35,0)$) {\textbf{Excluded by gates ($n=701$)}\\
+Gate 1: 463 $\mid$ Gate 2: 238};
 
-\node[box, below=0.45cm of oscr] (oelig) {\textbf{Records assessed on title and abstract ($n=368$)}};
-\node[excl, anchor=west] (oeligx) at ($(oelig.east)+(0.35,0)$) {\textbf{Records excluded ($n=333$)}\\
-EC1: 9 $\mid$ EC2: 118 $\mid$ EC3: 128 $\mid$ EC4: 77\\
+\node[box, below=0.45cm of oscr] (oelig) {\textbf{Records assessed on title and abstract ($n=353$)}};
+\node[excl, anchor=west] (oeligx) at ($(oelig.east)+(0.35,0)$) {\textbf{Records excluded ($n=322$)}\\
+EC1: 8 $\mid$ EC2: 117 $\mid$ EC3: 119 $\mid$ EC4: 77\\
 Companion report: 1};
 
-\node[box, below=0.45cm of oelig] (oinc) {\textbf{Studies included via other methods ($n=35$)}};
+\node[box, below=0.45cm of oelig] (oinc) {\textbf{Studies included via other methods ($n=31$)}};
 
 % ---------------- Total ----------------
-\node[draw=blue!60!black, rectangle, rounded corners=2pt, fill=blue!16, font=\scriptsize, align=center, inner sep=4pt] (total) at ($(dbinc.south)!0.5!(oinc.south |- dbinc.south) + (0,-1.0)$) {\textbf{Total studies included in review ($N=160$)}\\
-95 journal articles $\mid$ 65 conference/workshop papers $\mid$ Axis~A: 137 $\mid$ Axis~B: 23};
+\node[draw=blue!60!black, rectangle, rounded corners=2pt, fill=blue!16, font=\scriptsize, align=center, inner sep=4pt] (total) at ($(dbinc.south)!0.5!(oinc.south |- dbinc.south) + (0,-1.0)$) {\textbf{Total studies included in review ($N=240$)}\\
+106 journal articles $\mid$ 134 conference/workshop papers $\mid$ Axis~A: 205 $\mid$ Axis~B: 35};
 
 \draw[arr] (id) -- (pre);
 \draw[arr] (id) -- (scr);
@@ -75,6 +74,6 @@ Companion report: 1};
 \draw[arr] (oinc.south) |- (total.east);
 \end{tikzpicture}%
 }
-\caption{PRISMA 2020 flow diagram. Left: database stream (Crossref, Scopus, and Web of Science), including the validation re-screen of automated exclusions; four retyped Springer conference papers were reversed at eligibility and three reinstated records were excluded. Right: supplementary OpenAlex search (other methods) with queries S1 (transformer/BERT), S2 (agentic), and S3 (RAG/GPT).}
+\caption{PRISMA 2020 flow diagram. Left: database stream (Crossref, Scopus, and Web of Science), including validation re-screening of automated exclusions (R1--R3). Right: supplementary OpenAlex search (other methods, R4) with queries S1 (transformer/BERT), S2 (agentic), and S3 (RAG/GPT).}
 \label{fig:prisma_flowchart}
 \end{figure*}

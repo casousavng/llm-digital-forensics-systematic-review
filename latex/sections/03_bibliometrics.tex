@@ -1,10 +1,10 @@
 \section{Bibliometric Analysis (RQ1)}
 \label{sec:bibliometrics}
 
-This section describes publication volume, venues, geographic and institutional distribution, co-authorship, keyword co-occurrence, and the orthogonal coding results for the final corpus ($N=160$). Bibliometric indicators come from the OpenAlex snapshot of December 11, 2026 (159/160 DOIs matched).
+This section describes publication volume, venues, geographic and institutional distribution, co-authorship, keyword co-occurrence, and the orthogonal coding results for the final corpus ($N=240$). Bibliometric indicators come from the OpenAlex snapshot of December 14, 2026 (238/240 studies matched).
 
 \subsection{Temporal Growth and Venue Type}
-No eligible peer-reviewed study appeared in 2021 or 2022. Five studies were published in 2023 (3.1\%; 4 journal articles and 1 workshop paper), including conceptual analyses of ChatGPT in investigative workflows~\cite{scanlon2023_digital, scanlon2023_chatgpt} and early work on LLM invocation logs~\cite{chernyshev2023_towards}. Output rose to 13 studies in 2024 (8.1\%; 7 journal, 6 proceedings), with the first empirical benchmarks on memory analysis, report drafting, log anomaly detection, and multi-agent platform artifacts~\cite{oh2024_volgpt, michelet2024_chatgpt, pan2024_raglog, lin2024_thelma, walker2024_forensic}. The year 2025 contributed 54 studies (33.8\%; 28 journal, 26 proceedings) and 2026, through December 7, contributed 88 (55.0\%; 56 journal, 32 proceedings). Together, 2025 and 2026 account for 88.8\% ($n=142$) of the corpus. Journal articles make up 59.4\% ($n=95$) of the corpus and conference or workshop papers 40.6\% ($n=65$). Fig.~\ref{fig:temporal_distribution} shows the annual counts by venue type. Because conference proceedings are often indexed several months after the event, the 2026 count, and especially its proceedings share, is likely to be underestimated.
+No eligible peer-reviewed study appeared in 2021 or 2022. Six studies were published in 2023 (2.5\%; 4 journal articles and 2 workshop or conference papers), including conceptual analyses of ChatGPT in investigative workflows~\cite{scanlon2023_digital, scanlon2023_chatgpt} and early work on LLM invocation logs~\cite{chernyshev2023_towards}. Output rose to 17 studies in 2024 (7.1\%; 8 journal, 9 proceedings), with the first empirical benchmarks on memory analysis, report drafting, log anomaly detection, and multi-agent platform artifacts~\cite{oh2024_volgpt, michelet2024_chatgpt, pan2024_raglog, lin2024_thelma, walker2024_forensic}. The year 2025 contributed 76 studies (31.7\%; 30 journal, 46 proceedings) and 2026, through December 14, contributed 141 (58.8\%; 64 journal, 77 proceedings). Together, 2025 and 2026 account for 90.4\% ($n=217$) of the corpus. Conference and workshop papers make up 55.8\% ($n=134$) of the corpus and journal articles 44.2\% ($n=106$). Fig.~\ref{fig:temporal_distribution} shows the annual counts by venue type. Because conference proceedings are often indexed several months after the event, the 2026 count, and especially its proceedings share, is likely to be underestimated.
 
 \input{figures/temporal_distribution.tex}
 
@@ -12,7 +12,7 @@ No eligible peer-reviewed study appeared in 2021 or 2022. Five studies were publ
 Table~\ref{tab:venue_distribution} lists all venues with two or more included studies, counted at series level (for example, all IEEE COMPSAC editions are counted together).
 
 \begin{table}[!t]
-\caption{Publication Distribution Across Recurring Venues ($N=160$)}
+\caption{Publication Distribution Across Recurring Venues ($N=240$)}
 \label{tab:venue_distribution}
 \centering
 \scriptsize
@@ -20,29 +20,31 @@ Table~\ref{tab:venue_distribution} lists all venues with two or more included st
 \toprule
 \textbf{Publication Venue (Series Level)} & \textbf{Studies ($n$)} & \textbf{Share (\%)} \\
 \midrule
-Forensic Science International: Digital Investigation & 34 & 21.3\% \\
-IEEE Access & 4 & 2.5\% \\
-IEEE COMPSAC & 4 & 2.5\% \\
-IEEE Int. Symp. on Digital Forensics and Security (ISDFS) & 4 & 2.5\% \\
-EAI LNICST (incl.\ ICDF2C) & 4 & 2.5\% \\
-Journal of Forensic Sciences & 3 & 1.9\% \\
-ACM Digital Threats: Research and Practice (DTRAP) & 3 & 1.9\% \\
-Venues with two studies each (15 venues)* & 30 & 18.8\% \\
-Single-appearance venues (74 venues)$^\dagger$ & 74 & 46.3\% \\
+Forensic Science International: Digital Investigation & 36 & 15.0\% \\
+IEEE Int. Symp. on Digital Forensics and Security (ISDFS) & 8 & 3.3\% \\
+IEEE Access & 7 & 2.9\% \\
+Lecture Notes in Computer Science (LNCS) & 7 & 2.9\% \\
+IEEE COMPSAC & 6 & 2.5\% \\
+Lecture Notes in Networks and Systems (LNNS) & 4 & 1.7\% \\
+EAI LNICST (incl.\ ICDF2C) & 4 & 1.7\% \\
+Journal of Forensic Sciences & 3 & 1.3\% \\
+ACM Digital Threats: Research and Practice (DTRAP) & 3 & 1.3\% \\
+Venues with two studies each (20 venues)* & 40 & 16.7\% \\
+Single-appearance venues (122 venues)$^\dagger$ & 122 & 50.8\% \\
 \midrule
-\textbf{Total} & \textbf{160} & \textbf{100.0\%} \\
+\textbf{Total} & \textbf{240} & \textbf{100.0\%} \\
 \bottomrule
-\multicolumn{3}{p{7.8cm}}{\tiny *IEEE CNS~\cite{lin2024_thelma, gao2026_hierarchical}, J. Cybersecurity, Digital Forensics \& Jurisprudence~\cite{clark2025_large, trivedi2026_when}, ACM SAC~\cite{fellicious2025_membert, lu2025_logbabylon}, Int. J. Inf. Security~\cite{jones2025_analysing, landauer2026_cam}, J. Data Forensics Research~\cite{park2025_intelligent, kang2026_domain}, IEEE SVCC~\cite{sudheer2025_demo, sudheer2026_least}, Cybersecurity: Education, Science, Technique~\cite{volotovskyi2025_development, fedynyshyn2026_retrieval}, ACM DFDS~\cite{wickramasekara2025_autodfbench, dehing2026_structured}, Cluster Computing~\cite{alsaleh2026_assisted, philip2026_query}, LNCS~\cite{cherif2026_dfir, farhan2026_holmes}, IEEE NOMS~\cite{hammar2026_a, hammar2026_hallucination}, IEEE S\&P~\cite{jia2026_promptlocate, xu2026_recovering}, IEEE SATC~\cite{johnson2026_aiassisted, saunders2026_applications}, IFIP AICT~\cite{lam2026_enhancing, mao2026_chat}, and LNNS~\cite{radah2026_bridging, suryavanshi2026_intelligent}. $^\dagger$Includes NDSS~\cite{hammar2026_incident}, IEEE TIFS~\cite{zheng2025_avagent}, ACM SIGKDD~\cite{xu2025_enhancing}, ACM CIKM~\cite{xu2024_transforming}, IEEE/ACM ASE~\cite{tian2026_gala}, IEEE/ACM MSR~\cite{saha2025_malaware}, ACM WWW~\cite{ledjaki2026_prompt}, IEEE EuroS\&PW~\cite{desantis2025_cfa}, and Forensic Science International~\cite{meconi2026_integrating}.}
+\multicolumn{3}{p{7.8cm}}{\tiny *Includes IEEE CNS, UBMK, J. Cybersecurity, Digital Forensics \& Jurisprudence, GI LNI, ACM SAC, CISAT, Int. J. Inf. Security, Procedia Computer Science, J. Data Forensics Research, IEEE SVCC, Cybersecurity: Education, Science, Technique, ACM DFDS, Cluster Computing, ICOSICS, ECCWS, IEEE NOMS, IEEE S\&P, IEEE SATC, IFIP AICT, and PMLR. $^\dagger$Includes NDSS~\cite{hammar2026_incident}, IEEE TIFS~\cite{zheng2025_avagent}, ACM SIGKDD~\cite{xu2025_enhancing}, ACM CIKM~\cite{xu2024_transforming}, IEEE/ACM ASE~\cite{tian2026_gala}, IEEE/ACM MSR~\cite{saha2025_malaware}, ACM WWW~\cite{ledjaki2026_prompt}, IEEE EuroS\&PW~\cite{desantis2025_cfa}, and Forensic Science International~\cite{meconi2026_integrating}.}
 \end{tabular}
 \end{table}
 
-\textit{Forensic Science International: Digital Investigation} (FSIDI) is the main single outlet, with 34 studies (21.3\%). No other venue exceeds four studies. The distribution has a long tail: 74 studies (46.3\%) appeared in venues that occur only once in the corpus, spanning digital forensics, security, software engineering, data mining, and regional computing venues. The corpus therefore includes work from general security and systems venues as well as from the specialized forensic literature.
+\textit{Forensic Science International: Digital Investigation} (FSIDI) remains the main single outlet, with 36 studies (15.0\%), followed by IEEE ISDFS (8 studies, 3.3\%), IEEE Access and LNCS (7 each, 2.9\%), and IEEE COMPSAC (6, 2.5\%). The distribution exhibits a wide long tail: 122 studies (50.8\%) appeared in venues that occur only once in the corpus, spanning digital forensics, security, software engineering, machine learning, and regional computing conferences. The corpus therefore bridges general security and systems venues with the specialized forensic literature.
 
 \subsection{Geographic, Institutional, and Citation Distribution}
-OpenAlex provides institutional affiliations for 157 studies, covering 46 countries and 201 country appearances under full counting (Table~\ref{tab:geo_distribution}). The United States appears in 37 studies (23.6\% of affiliation-indexed studies), followed by South Korea (18, 11.5\%), Germany (14, 8.9\%), the United Kingdom and India (13 each, 8.3\%), Australia (11, 7.0\%), Indonesia (9, 5.7\%), and China (8, 5.1\%). The most frequent institutions are Sungkyunkwan University ($n=8$), University College Dublin ($n=7$), Institut Teknologi Sepuluh Nopember ($n=6$), and Deakin University, Louisiana State University, the University of Baltimore, and Imperial College London ($n=5$ each). Of the affiliation-indexed studies, 71 (45.2\%) involve more than one institution and 31 (19.7\%) involve more than one country.
+OpenAlex provides institutional affiliations for 234 studies, covering 58 countries and 289 country appearances under full counting (Table~\ref{tab:geo_distribution}). The United States appears in 52 studies (22.2\% of affiliation-indexed studies), followed by India (28, 12.0\%), South Korea (20, 8.5\%), China (17, 7.3\%), Germany (15, 6.4\%), the United Kingdom (14, 6.0\%), Australia (13, 5.6\%), Indonesia (12, 5.1\%), and Ireland (10, 4.3\%). The most frequent institutions are University College Dublin ($n=9$), Sungkyunkwan University and the University of Baltimore ($n=8$ each), Institut Teknologi Sepuluh Nopember ($n=7$), Imperial College London ($n=6$), and Deakin University, Louisiana State University, and Lviv Polytechnic National University ($n=5$ each). Of the affiliation-indexed studies, 99 (42.3\%) involve more than one institution and 42 (17.9\%) involve more than one country.
 
 \begin{table}[!t]
-\caption{Geographic Distribution and Citation Indicators ($n=157$ Affiliation-Indexed Studies; $N=160$)}
+\caption{Geographic Distribution and Citation Indicators ($n=234$ Affiliation-Indexed Studies; $N=240$)}
 \label{tab:geo_distribution}
 \centering
 \scriptsize
@@ -50,48 +52,50 @@ OpenAlex provides institutional affiliations for 157 studies, covering 46 countr
 \toprule
 \textbf{Country / Indicator} & \textbf{Count ($n$)} & \textbf{Share (\%)} \\
 \midrule
-United States & 37 & 23.6\% \\
-South Korea & 18 & 11.5\% \\
-Germany & 14 & 8.9\% \\
-United Kingdom, India & 13 each & 8.3\% each \\
-Australia & 11 & 7.0\% \\
-Indonesia & 9 & 5.7\% \\
-China & 8 & 5.1\% \\
-Ireland, Canada & 7 each & 4.5\% each \\
-Switzerland & 6 & 3.8\% \\
-Other (35 countries) & 58 app. & -- \\
+United States & 52 & 22.2\% \\
+India & 28 & 12.0\% \\
+South Korea & 20 & 8.5\% \\
+China & 17 & 7.3\% \\
+Germany & 15 & 6.4\% \\
+United Kingdom & 14 & 6.0\% \\
+Australia & 13 & 5.6\% \\
+Indonesia & 12 & 5.1\% \\
+Ireland & 10 & 4.3\% \\
+Canada & 7 & 3.0\% \\
+Switzerland, Turkey, UAE, Ukraine & 6 each & 2.6\% each \\
+Other (44 countries) & 77 app. & -- \\
 \midrule
-Multi-institutional studies (of 157) & 71 & 45.2\% \\
-Cross-border studies (of 157) & 31 & 19.7\% \\
+Multi-institutional studies (of 234) & 99 & 42.3\% \\
+Cross-border studies (of 234) & 42 & 17.9\% \\
 \midrule
-OpenAlex citations (sum / mean) & 1,875 & 11.72 \\
-OpenAlex citations (median / max) & 2 / 201 & -- \\
-Uncited studies & 49 & 30.6\% \\
+OpenAlex citations (sum / mean) & 2,071 & 8.63 \\
+OpenAlex citations (median / max) & 1 / 201 & -- \\
+Uncited studies & 89 & 37.1\% \\
 \bottomrule
-\multicolumn{3}{p{7.8cm}}{\tiny Note: Full counting; a study with authors from several countries is counted once per country, so shares sum above 100\%. Citations are OpenAlex \texttt{cited\_by\_count} values retrieved on December 11, 2026.}
+\multicolumn{3}{p{7.8cm}}{\tiny Note: Full counting; a study with authors from several countries is counted once per country, so shares sum above 100\%. Citations are OpenAlex \texttt{cited\_by\_count} values retrieved through December 14, 2026.}
 \end{tabular}
 \end{table}
 
-The corpus has 1,875 OpenAlex citations in total (mean 11.72, median 2, maximum 201), and 49 studies (30.6\%) are not yet cited, most of them published in 2026. Citations concentrate in early roadmaps and benchmarks: Scanlon et al.~\cite{scanlon2023_chatgpt} (201), Michelet and Breitinger~\cite{michelet2024_chatgpt} (102), Pan et al.~\cite{pan2024_raglog} (102), Wickramasekara et al.~\cite{wickramasekara2025_exploring} (99), Jelodar et al.~\cite{jelodar2026_large} (89), Loumachi et al.~\cite{loumachi2025_advancing} (82), Sharma et al.~\cite{sharma2025_forensicllm} (65), Jia et al.~\cite{jia2026_promptlocate} (65), Farber~\cite{farber2025_scpaiscp} (58), and Oh et al.~\cite{oh2024_volgpt} (53). Given the young age of most studies, these counts reflect early visibility rather than settled impact.
+The corpus has 2,071 OpenAlex citations in total (mean 8.63, median 1, maximum 201), and 89 studies (37.1\%) are not yet cited, most of them published in 2026. Citations concentrate in early roadmaps and benchmarks: Scanlon et al.~\cite{scanlon2023_chatgpt} (201), Michelet and Breitinger~\cite{michelet2024_chatgpt} (102), Pan et al.~\cite{pan2024_raglog} (102), Wickramasekara et al.~\cite{wickramasekara2025_exploring} (99), Jelodar et al.~\cite{jelodar2026_large} (89), Loumachi et al.~\cite{loumachi2025_advancing} (82), Sharma et al.~\cite{sharma2025_forensicllm} (65), Jia et al.~\cite{jia2026_promptlocate} (65), Farber~\cite{farber2025_scpaiscp} (58), and Oh et al.~\cite{oh2024_volgpt} (53). Given the young age of most studies, these counts reflect early visibility rather than settled impact.
 
 \subsection{Co-Authorship and Keyword Co-Occurrence}
-Union-find over OpenAlex author identifiers gives 567 author appearances by 477 unique authors (mean 3.54 authors per study; 14 single-authored studies, 8.8\%), grouped into 114 connected components. The largest component (28 authors) links the University College Dublin, University of Lausanne, and Netherlands Forensic Institute group around M.~Scanlon and F.~Breitinger (7 studies each)~\cite{scanlon2023_chatgpt, michelet2025_finetuning, wickramasekara2025_autodfbench, michelet2026_hey, meconi2026_integrating, dehing2026_structured} with the Institut Teknologi Sepuluh Nopember group around H.~Studiawan~\cite{studiawan2025_towards, silalahi2023_dfler, silalahi2026_automated}. The second component (14 authors) centers on I.~Baggili and T.~Gharaibeh at Louisiana State University~\cite{walker2024_forensic, satter2026_with, panta2026_seeing, gharaibeh2026_rusting}, and the third (13 authors) on E.~Xu, L.~Deng, and W.~Xu~\cite{xu2024_transforming, xu2025_enhancing, xu2025_leveraging, zhou2025_forensic}. Outside these components, most authors appear in a single study.
+Union-find over OpenAlex author identifiers gives 875 author appearances by 751 unique authors (mean 3.65 authors per study; 19 single-authored studies, 7.9\%), grouped into 178 connected components. The largest component (30 authors) links the University College Dublin, University of Lausanne, and Netherlands Forensic Institute group around M.~Scanlon (8 studies) and F.~Breitinger (7 studies)~\cite{scanlon2023_chatgpt, michelet2025_finetuning, wickramasekara2025_autodfbench, michelet2026_hey, meconi2026_integrating, dehing2026_structured} with the Institut Teknologi Sepuluh Nopember group around H.~Studiawan (7 studies)~\cite{studiawan2025_towards, silalahi2023_dfler, silalahi2026_automated}. The next largest components (21 and 18 authors) reflect multi-institutional security and forensic clusters, alongside the Louisiana State University group around I.~Baggili (5 studies)~\cite{walker2024_forensic, satter2026_with, panta2026_seeing, gharaibeh2026_rusting} and the Deakin University group around M.~Chernyshev (4 studies)~\cite{chernyshev2023_towards, chernyshev2024_forensic}. Outside these clusters, most authors appear in a single study.
 
-Fig.~\ref{fig:keyword_cooccurrence} shows co-occurrence of nine controlled concepts in titles and abstracts. \textit{Digital Forensics} ($n=117$) co-occurs most often with \textit{Triage / Reports / Datasets} (56 studies), \textit{Incident Response \& Logs} (42), and \textit{Legal / XAI / Custody} (40). \textit{Agentic / MCP} ($n=44$) is most strongly linked to \textit{Incident Response} (27). \textit{Local / Fine-Tuned} terms appear in 38 studies; because a lexical mention does not establish how a system is deployed, locality is analyzed separately through manual coding below.
+Fig.~\ref{fig:keyword_cooccurrence} shows co-occurrence of nine controlled concepts in titles and abstracts. \textit{Digital Forensics} ($n=155$) co-occurs most often with \textit{Triage / Reports / Datasets} (78 studies), \textit{Legal / XAI / Custody} (57), and \textit{Incident Response \& Logs} (55). \textit{Agentic / MCP} ($n=70$) is most strongly linked to \textit{Incident Response \& Logs} (49). \textit{Local / Fine-Tuned} terms appear in 53 studies; because a lexical mention does not establish how a system is deployed, locality is analyzed separately through manual coding below.
 
 \input{figures/keyword_cooccurrence.tex}
 
 \subsection{Thematic Subdomains and Orthogonal Coding}
-Fig.~\ref{fig:subdomain_matrix} summarizes the two coding layers. The six mutually exclusive subdomains are \textit{Evidence Triage, Reporting, and Datasets} (59 studies, 36.9\%), \textit{Incident Response, Logs, and Agentic SOC} (50, 31.3\%), \textit{Forensics of LLM and Agentic Systems} (23, 14.4\%), \textit{Malware Analysis and Reverse Engineering} (10, 6.3\%), \textit{Admissibility, Explainability, and Covert Artifacts} (10, 6.3\%), and \textit{Volatile Memory Forensics} (8, 5.0\%). The admissibility subdomain is a residual mixed category: it groups legal and explainability studies with one LSB steganography triage paper that did not fit the other five bins. Table~\ref{tab:taxonomy_summary} gives exemplar studies for each subdomain, and Section~\ref{sec:use_cases} discusses them.
+Fig.~\ref{fig:subdomain_matrix} summarizes the two coding layers. The six mutually exclusive subdomains are \textit{Incident Response, Logs, and Agentic SOC} (88 studies, 36.7\%), \textit{Evidence Triage, Reporting, and Datasets} (79, 32.9\%), \textit{Forensics of LLM and Agentic Systems} (35, 14.6\%), \textit{Malware Analysis and Reverse Engineering} (15, 6.3\%), \textit{Admissibility, Explainability, and Covert Artifacts} (13, 5.4\%), and \textit{Volatile Memory Forensics} (10, 4.2\%). The admissibility subdomain is a residual mixed category: it groups legal, RAG-limitation, and explainability studies with one LSB steganography triage paper that did not fit the other five bins. Table~\ref{tab:taxonomy_summary} gives exemplar studies for each subdomain, and Section~\ref{sec:use_cases} discusses them.
 
 \input{figures/subdomain_matrix.tex}
 
-Along the orthogonal axes, 137 studies (85.6\%) use LLMs as DFIR tools (Axis~A) and 23 (14.4\%) study LLM or agentic systems as sources of evidence (Axis~B). Empirical work dominates (148 studies, 92.5\%); the 12 surveys and roadmaps (7.5\%) are listed in Section~\ref{sec:methodology}. Deployment locality was coded for the 127 empirical Axis~A tool studies. Of these, 33 (26.0\%) build or deploy dedicated local or offline models (e.g.,~\cite{sharma2025_forensicllm, michelet2025_finetuning, pawlaszczyk2026_based, michelet2026_hey, fellicious2025_membert, lin2026_llm, loumachi2025_advancing, hammar2026_incident, molina2026_deterministic, hamidi2026_ondevice, sharma2025_aluskort, jang2026_small}); 13 (10.2\%) benchmark open-weight models alongside commercial ones (e.g.,~\cite{michelet2024_chatgpt, chakir2025_forensicsdata, studiawan2025_towards, cherif2026_dfir, dehing2026_structured, tellache2025_advancing, aldaihan2025_clouseau, cadet2026_retrieval}); 27 (21.3\%) rely on commercial or hosted cloud APIs, including an institutional trusted-cloud deployment~\cite{meconi2026_integrating}; and 54 (42.5\%) do not report where inference runs. Among the 73 studies that do report locality, 45.2\% use dedicated local models, 17.8\% cross-model benchmarks, and 37.0\% cloud APIs. The large ``not reported'' share is itself a reporting gap: it does not mean that these systems use cloud services or that they breach data-protection rules, but it prevents readers from assessing either. On the agentic axis, 35 studies (21.9\%) involve agentic architectures: 28 (17.5\%) build multi-agent DFIR or malware pipelines and 7 (4.4\%) recover artifacts from agentic platforms~\cite{chernyshev2024_forensic, walker2024_forensic, gruber2026_foundations, herrador2026_spaiware, hur2026_staft, ma2026_forensic, satter2026_with}.
+Along the orthogonal axes, 205 studies (85.4\%) use LLMs as DFIR tools (Axis~A) and 35 (14.6\%) study LLM or agentic systems as sources of evidence (Axis~B). Empirical work dominates (223 studies, 92.9\%); 17 studies (7.1\%) are surveys or roadmaps. Deployment locality was coded for the 190 empirical Axis~A tool studies. Of these, 47 (24.7\%) build or deploy dedicated local or offline models (e.g.,~\cite{sharma2025_forensicllm, michelet2025_finetuning, pawlaszczyk2026_based, michelet2026_hey, fellicious2025_membert, lin2026_llm, loumachi2025_advancing, hammar2026_incident, molina2026_deterministic, hamidi2026_ondevice, karakus2026_ragenhanced, yonso2026_hermessoc}); 17 (8.9\%) benchmark open-weight models alongside commercial ones (e.g.,~\cite{michelet2024_chatgpt, chakir2025_forensicsdata, studiawan2025_towards, cherif2026_dfir, dehing2026_structured, tellache2025_advancing, aldaihan2025_clouseau, cadet2026_retrieval}); 35 (18.4\%) rely on commercial or hosted cloud APIs, including an institutional trusted-cloud deployment~\cite{meconi2026_integrating}; and 91 (47.9\%) do not report where inference runs. Among the 99 studies that do report locality, 47.5\% use dedicated local models, 17.2\% cross-model benchmarks, and 35.4\% cloud APIs. The large ``not reported'' share is itself a reporting gap: it does not mean that these systems use cloud services or that they breach data-protection rules, but it prevents readers from assessing either. On the agentic axis, 70 studies (29.2\%) involve agentic architectures: 53 (22.1\%) build multi-agent DFIR or malware pipelines and 17 (7.1\%) recover artifacts from or audit agentic platforms~\cite{chernyshev2024_forensic, walker2024_forensic, gruber2026_foundations, herrador2026_spaiware, hur2026_staft, ma2026_forensic, satter2026_with, han2026_forensic, kumar2026_enforcing}.
 
-Table~\ref{tab:fisher_tests} reports five two-sided Fisher's exact tests with Holm correction. Axis~B studies were more frequent in 2026 (18.2\%) than in 2023--2025 (9.7\%), the journal share rose from 54.2\% to 63.6\%, and local or open-weight adoption rose from 30.0\% to 41.8\%, but none of these differences is statistically significant, either before or after correction. Locality disclosure is almost identical in journals and proceedings (57.5\% vs.\ 57.4\%), and the agentic share did not change (22.2\% vs.\ 21.6\%). In an earlier version of this analysis based only on the 100 studies of the original database screen, the Axis~B and journal-share differences reached nominal significance; they did not persist once the validation re-screen and the supplementary search enlarged the corpus. With 2026 still incompletely indexed, the data support a description of the field's composition but not claims of structural change.
+Table~\ref{tab:fisher_tests} reports five two-sided Fisher's exact tests with Holm correction. Agentic architectures grew from 20.2\% in 2023--2025 to 35.5\% in 2026 (odds ratio 2.17, unadjusted $p=0.014$, Holm-adjusted $p=0.070$), representing the strongest temporal shift in the enlarged corpus. Axis~B studies were likewise more frequent in 2026 (17.7\%) than in 2023--2025 (10.1\%), whereas journal share (42.4\% vs.\ 45.4\%), locality disclosure by venue type (49.5\% vs.\ 55.7\%), and local or open-weight adoption (31.7\% vs.\ 35.2\%) show smaller differences; none of the five comparisons remains below $\alpha=0.05$ after Holm correction. With 2026 still incompletely indexed, the data characterize the field's current composition and emerging agentic concentration without overstating statistical trend claims.
 
 \begin{table}[!t]
-\caption{Fisher's Exact Tests With Holm Correction ($N=160$)}
+\caption{Fisher's Exact Tests With Holm Correction ($N=240$)}
 \label{tab:fisher_tests}
 \centering
 \scriptsize
@@ -100,17 +104,17 @@ Table~\ref{tab:fisher_tests} reports five two-sided Fisher's exact tests with Ho
 \toprule
 \textbf{Comparison} & \textbf{Group 1} & \textbf{Group 2} & \textbf{OR} & \textbf{$p$ / $p_{\text{Holm}}$} \\
 \midrule
-Axis~B share (2023--25 vs.\ 2026) & 7/72 & 16/88 & 2.06 & 0.174 / 0.872 \\
-Journal share (2023--25 vs.\ 2026) & 39/72 & 56/88 & 1.48 & 0.259 / 0.872 \\
-Locality reported (proc.\ vs.\ journal)$^a$ & 31/54 & 42/73 & 1.01 & 1.000 / 1.000 \\
-Local or open-weight (2023--25 vs.\ 2026)$^a$ & 18/60 & 28/67 & 1.68 & 0.198 / 0.872 \\
-Agentic share (2023--25 vs.\ 2026) & 16/72 & 19/88 & 0.96 & 1.000 / 1.000 \\
+Axis~B share (2023--25 vs.\ 2026) & 10/99 & 25/141 & 1.92 & 0.137 / 0.546 \\
+Journal share (2023--25 vs.\ 2026) & 42/99 & 64/141 & 1.13 & 0.693 / 1.000 \\
+Locality reported (proc.\ vs.\ journal)$^a$ & 55/111 & 44/79 & 1.28 & 0.462 / 1.000 \\
+Local or open-weight (2023--25 vs.\ 2026)$^a$ & 26/82 & 38/108 & 1.17 & 0.645 / 1.000 \\
+Agentic share (2023--25 vs.\ 2026) & 20/99 & 50/141 & 2.17 & 0.014 / 0.070 \\
 \bottomrule
-\multicolumn{5}{p{7.8cm}}{\tiny $^a$Empirical Axis~A tool studies ($n=127$). OR: odds ratio of group 2 relative to group 1.}
+\multicolumn{5}{p{7.8cm}}{\tiny $^a$Empirical Axis~A tool studies ($n=190$). OR: odds ratio of group 2 relative to group 1.}
 \end{tabular}
 \end{table}
 
-Two sensitivity analyses test whether these proportions depend on boundary decisions. Removing the seven flagged studies (two domain-adjacent and five short papers) leaves 153 studies and 121 empirical tools; every proportion reported above changes by at most 1.0 percentage point (local 26.4\%, cross-model 9.9\%, cloud 21.5\%, not reported 42.1\%; Axis~B 14.4\%; agentic 20.9\%). Restricting the corpus to the database stream (125 studies, 95 empirical tools) gives local 23.2\%, cross-model 12.6\%, cloud 26.3\%, and not reported 37.9\%, with Axis~B at 16.8\% and the agentic share at 19.2\%. The supplementary studies therefore shift the locality profile toward local and undisclosed deployments, but they do not change the overall picture. Tables~\ref{tab:master_corpus_p1}--\ref{tab:master_corpus_p4} in the Appendix give the study-level coding.
+Two sensitivity analyses test whether these proportions depend on boundary decisions. Removing the nine flagged studies (four domain-adjacent and five short papers) leaves 231 studies and 183 empirical tools; every proportion reported above changes by at most 0.6 percentage points (local 25.1\%, cross-model 8.7\%, cloud 18.6\%, not reported 47.5\%; Axis~B 14.3\%; agentic 28.6\%). Restricting the corpus to the database stream (209 studies, 162 empirical tools) gives local 22.2\%, cross-model 9.9\%, cloud 21.0\%, and not reported 46.9\%, with Axis~B at 15.8\% and the agentic share at 29.2\%. The supplementary OpenAlex studies and boundary flags therefore do not alter the structural findings. Tables~\ref{tab:master_corpus_p1}--\ref{tab:master_corpus_p6} in the Appendix give the study-level coding.
 
 \subsection{Evaluation Data and Benchmarks}
 Dataset provenance was coded formally (QA3b) only for the 26 audited open-access studies: 3 used real-world case or production data~\cite{tellache2025_advancing, liu2025_autobnb2, ortizgarces2026_large}, 14 used public benchmarks or challenge datasets, and 9 used synthetic or staged data. Across the wider corpus, three broad groups can be distinguished from abstracts, without a formal coding. Many prototypes are evaluated on synthetic logs, fictitious mini-cases, or staged environments with little background noise~\cite{michelet2024_chatgpt, hammar2026_incident, alsaleh2026_temporal, loumachi2025_advancing}. Institutional or law-enforcement pilots~\cite{kim2025_digital, ko2026_humansupervised, meconi2026_integrating, dehing2026_structured} offer operational realism but their data cannot be shared, which prevents external replication. Public benchmarks have grown in 2025--2026: ForensicsData provides more than 5,000 malware question--context--answer triplets~\cite{chakir2025_forensicsdata}; Khatiwala et al.~\cite{khatiwala2025_evaluating} evaluate a 13~GB CTF disk image; AutoDFBench~\cite{wickramasekara2025_autodfbench} and DFIR-Metric~\cite{cherif2026_dfir} build on NIST CFTT test procedures~\cite{nist_cftt}; CFA-bench~\cite{desantis2025_cfa} and CAM-LDS~\cite{landauer2026_cam} release multi-stage host and network datasets; and Thor25~\cite{yu2026_locard} contributes cross-chain blockchain records. Evaluations on large, unfiltered forensic images such as NIST CFReDS~\cite{nist_cfreds} remain rare, so good results on curated excerpts may not transfer to casework.

@@ -1,10 +1,10 @@
 \begin{figure}[!t]
 \centering
 \begin{tikzpicture}[scale=0.88, font=\scriptsize]
-  % Axes (scale: 1 unit = 20 studies -> y = n/20)
+  % Axes (scale: 1 unit = 35 studies -> y = n/35)
   \draw[->, thick] (0,0) -- (7.6,0) node[right, font=\tiny] {Year};
-  \draw[->, thick] (0,0) -- (0,5.0) node[above, font=\tiny] {Studies ($n$)};
-  \foreach \y/\lbl in {1/20, 2/40, 3/60, 4/80} {
+  \draw[->, thick] (0,0) -- (0,4.8) node[above, font=\tiny] {Studies ($n$)};
+  \foreach \y/\lbl in {1/35, 2/70, 3/105, 4/140} {
     \draw[gray!25, dashed] (0,\y) -- (7.3,\y);
     \draw (-0.08,\y) -- (0.08,\y) node[left=2pt, font=\tiny] {\lbl};
   }
@@ -16,45 +16,45 @@
   \node[below=2pt, font=\tiny] at (2.0,0) {2022};
   \node[above=1pt, font=\tiny\bfseries] at (2.0,0) {0};
 
-  % 2023: J=4, P=1, total 5
-  \fill[blue!65!black] (2.9,0) rectangle (3.5,0.20);
-  \fill[orange!80!black] (2.9,0.20) rectangle (3.5,0.25);
+  % 2023: J=4, P=2, total 6
+  \fill[blue!65!black] (2.9,0) rectangle (3.5,0.114);
+  \fill[orange!80!black] (2.9,0.114) rectangle (3.5,0.171);
   \node[below=2pt, font=\tiny] at (3.2,0) {2023};
-  \node[above=1pt, font=\tiny\bfseries] at (3.2,0.25) {5};
+  \node[above=1pt, font=\tiny\bfseries] at (3.2,0.171) {6};
 
-  % 2024: J=7, P=6, total 13
-  \fill[blue!65!black] (4.1,0) rectangle (4.7,0.35);
-  \fill[orange!80!black] (4.1,0.35) rectangle (4.7,0.65);
+  % 2024: J=8, P=9, total 17
+  \fill[blue!65!black] (4.1,0) rectangle (4.7,0.229);
+  \fill[orange!80!black] (4.1,0.229) rectangle (4.7,0.486);
   \node[below=2pt, font=\tiny] at (4.4,0) {2024};
-  \node[above=1pt, font=\tiny\bfseries] at (4.4,0.65) {13};
+  \node[above=1pt, font=\tiny\bfseries] at (4.4,0.486) {17};
 
-  % 2025: J=28, P=26, total 54
-  \fill[blue!65!black] (5.3,0) rectangle (5.9,1.40);
-  \fill[orange!80!black] (5.3,1.40) rectangle (5.9,2.70);
-  \node[white, font=\tiny] at (5.6,0.70) {28};
-  \node[white, font=\tiny] at (5.6,2.05) {26};
+  % 2025: J=30, P=46, total 76
+  \fill[blue!65!black] (5.3,0) rectangle (5.9,0.857);
+  \fill[orange!80!black] (5.3,0.857) rectangle (5.9,2.171);
+  \node[white, font=\tiny] at (5.6,0.428) {30};
+  \node[white, font=\tiny] at (5.6,1.514) {46};
   \node[below=2pt, font=\tiny] at (5.6,0) {2025};
-  \node[above=1pt, font=\tiny\bfseries] at (5.6,2.70) {54};
+  \node[above=1pt, font=\tiny\bfseries] at (5.6,2.171) {76};
 
-  % 2026 YTD: J=56, P=32, total 88
-  \fill[blue!65!black] (6.5,0) rectangle (7.1,2.80);
-  \fill[orange!80!black] (6.5,2.80) rectangle (7.1,4.40);
-  \node[white, font=\tiny] at (6.8,1.40) {56};
-  \node[white, font=\tiny] at (6.8,3.60) {32};
+  % 2026 YTD: J=64, P=77, total 141
+  \fill[blue!65!black] (6.5,0) rectangle (7.1,1.829);
+  \fill[orange!80!black] (6.5,1.829) rectangle (7.1,4.029);
+  \node[white, font=\tiny] at (6.8,0.914) {64};
+  \node[white, font=\tiny] at (6.8,2.929) {77};
   \node[below=2pt, font=\tiny] at (6.8,0) {2026*};
-  \node[above=1pt, font=\tiny\bfseries] at (6.8,4.40) {88};
+  \node[above=1pt, font=\tiny\bfseries] at (6.8,4.029) {141};
 
   % 2025--2026 concentration
-  \draw[red!70!black, thick, dashed, rounded corners=2pt] (5.15,-0.55) rectangle (7.25,4.62);
-  \node[fill=white, draw=red!70!black, rounded corners=1pt, font=\tiny\bfseries, text=red!70!black, inner sep=2pt] at (2.35,4.20) {2025--2026*: 88.8\% ($n=142$)};
-  \draw[->, red!70!black, thin] (4.05,4.20) -- (5.12,4.20);
+  \draw[red!70!black, thick, dashed, rounded corners=2pt] (5.15,-0.55) rectangle (7.25,4.35);
+  \node[fill=white, draw=red!70!black, rounded corners=1pt, font=\tiny\bfseries, text=red!70!black, inner sep=2pt] at (2.35,4.00) {2025--2026*: 90.4\% ($n=217$)};
+  \draw[->, red!70!black, thin] (4.05,4.00) -- (5.12,4.00);
 
   % Legend
-  \fill[blue!65!black] (0.4,3.45) rectangle (0.7,3.68);
-  \node[right, font=\tiny] at (0.75,3.56) {Journal articles ($n=95$, 59.4\%)};
-  \fill[orange!80!black] (0.4,3.05) rectangle (0.7,3.28);
-  \node[right, font=\tiny] at (0.75,3.16) {Conference/workshop papers ($n=65$, 40.6\%)};
+  \fill[blue!65!black] (0.4,3.25) rectangle (0.7,3.48);
+  \node[right, font=\tiny] at (0.75,3.36) {Journal articles ($n=106$, 44.2\%)};
+  \fill[orange!80!black] (0.4,2.85) rectangle (0.7,3.08);
+  \node[right, font=\tiny] at (0.75,2.96) {Conference/workshop papers ($n=134$, 55.8\%)};
 \end{tikzpicture}
-\caption{Annual publication counts of the included studies ($N=160$) by venue type. *2026 is year-to-date through December 7, 2026 and is affected by indexing lag, which is typically longer for conference proceedings.}
+\caption{Annual publication counts of the included studies ($N=240$) by venue type. *2026 is year-to-date through December 14, 2026 and is affected by indexing lag, which is typically longer for conference proceedings.}
 \label{fig:temporal_distribution}
 \end{figure}
