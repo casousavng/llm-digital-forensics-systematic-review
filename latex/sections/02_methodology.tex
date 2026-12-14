@@ -87,9 +87,9 @@ Scoring QA1--QA4 from abstracts alone would overstate verifiable evidence, so th
 \caption{Full-Text Forensic Quality Appraisal (QA1--QA4 and QA3b) of the Audited Open-Access Empirical Cohort ($n=26$)}
 \label{tab:qa_audit}
 \centering
-\fontsize{6.0pt}{7.0pt}\selectfont
-\setlength{\tabcolsep}{1.5pt}
-\begin{tabular}{lccccp{1.75cm}|lccccp{1.75cm}}
+\fontsize{6.8pt}{8.4pt}\selectfont
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lccccl@{\hspace{8pt}}|@{\hspace{8pt}}lccccl@{}}
 \toprule
 \textbf{Study (Axis)} & \textbf{QA1} & \textbf{QA2} & \textbf{QA3} & \textbf{QA4} & \textbf{Dataset [QA3b]} & \textbf{Study (Axis)} & \textbf{QA1} & \textbf{QA2} & \textbf{QA3} & \textbf{QA4} & \textbf{Dataset [QA3b]} \\
 \midrule
@@ -107,10 +107,11 @@ Jones et al.~\cite{jones2025_analysing} (A) & No & No & Yes & No & Sim. IR scena
 Lu et al.~\cite{lu2025_logbabylon} (A) & Yes & Part.* & Yes & No & Public syslogs [P] & Jia et al.~\cite{jia2026_promptlocate} (B) & Yes & No & Yes & PI & 11 sets / 16 att. [P] \\
 Tellache et al.~\cite{tellache2025_advancing} (A) & Yes & No & Yes & Hal. & Real + sim. SIEM [R] & Ortiz-G{\'a}rces et al.~\cite{ortizgarces2026_large} (B) & Yes & No & Yes & Tamp. & 3.97M conv. [R] \\
 \midrule
-\multicolumn{12}{c}{\textbf{Aggregate ($n=26$):} \textbf{QA1:} 21/26 (80.8\%) $\mid$ \textbf{QA2 full:} 0/26 (partial*: 9/26, 34.6\%) $\mid$ \textbf{QA3:} 26/26 $\mid$ \textbf{QA3b:} real-world 3/26, public benchmark 14/26, synthetic 9/26 $\mid$ \textbf{QA4:} 15/26 (prompt injection: 2/26)} \\
+\multicolumn{12}{@{}c@{}}{\fontsize{6.3pt}{7.5pt}\selectfont\textbf{Aggregate ($n=26$):} \textbf{QA1:} 21/26 (80.8\%) $\mid$ \textbf{QA2 full:} 0/26 (partial*: 9/26, 34.6\%) $\mid$ \textbf{QA3:} 26/26 $\mid$ \textbf{QA3b:} real-world 3/26, public benchmark 14/26, synthetic 9/26 $\mid$ \textbf{QA4:} 15/26 (prompt injection: 2/26)} \\
 \bottomrule
-\multicolumn{12}{p{17.2cm}}{\tiny *Partial QA2: discloses selected decoding controls ($T$, top-$p$, or seeds) without a complete reproducibility manifest (checkpoint hash, tokenizer/template digest, runtime flags, and determinism controls). $^\dagger$Clark \& Chen~\cite{clark2025_large} explicitly exclude adversarial API-call manipulation from scope. QA3b: [S] synthetic or controlled; [P] public benchmark; [R] real-world operational data. QA4 codes: Hal. = hallucination evaluation ($n=10$); PI = prompt-injection test ($n=2$); Tamp./Adv. = tampering or adversarial evasion audit ($n=3$).}
 \end{tabular}
+\vspace{2pt}
+\parbox{\textwidth}{\tiny *Partial QA2: discloses selected decoding controls ($T$, top-$p$, or seeds) without a complete reproducibility manifest (checkpoint hash, tokenizer/template digest, runtime flags, and determinism controls). $^\dagger$Clark \& Chen~\cite{clark2025_large} explicitly exclude adversarial API-call manipulation from scope. QA3b: [S] synthetic or controlled; [P] public benchmark; [R] real-world operational data. QA4 codes: Hal. = hallucination evaluation ($n=10$); PI = prompt-injection test ($n=2$); Tamp./Adv. = tampering or adversarial evasion audit ($n=3$).}
 \end{table*}
 
 All 26 audited studies compare outputs against some ground truth (QA3), but QA3b shows that this rarely means operational data: 9 rely on synthetic or controlled scenarios, 14 on public benchmarks, and only 3 on real-world operational data~\cite{tellache2025_advancing, liu2025_autobnb2, ortizgarces2026_large}. Artifact provenance is documented in 21 of 26 (QA1). Fifteen evaluate hallucination, tampering, or adversarial robustness (QA4), but only two test prompt injection~\cite{alharthi2026_automating, jia2026_promptlocate}. Nine report partial inference settings such as temperature or seeds, and none of the 26 publishes a complete reproducibility manifest (QA2). Outside the audited cohort, two later additions address reproducibility directly: a framework for bit-identical local inference~\cite{molina2026_deterministic} and an on-device RAG assistant with run logging and replay~\cite{hamidi2026_ondevice}. They show that such manifests are feasible, but their own reporting was not appraised.
