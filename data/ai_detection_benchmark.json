@@ -1,21 +1,21 @@
 {
-  "source": "/Users/andresousa/Documents/Faculdade/Mestrado/1\u00ba Ano - 1\u00ba Semestre/2a. An\u00e1lise Forense Digital/Trabalhos/Trabalho Final (Artigo)/latex/main.tex",
+  "source": "/Users/andresousa/Documents/Faculdade/Mestrado/1\u00ba Ano - 1\u00ba Semestre/2a. Ana\u0301lise Forense Digital/Trabalhos/Trabalho Final (Artigo) - SUBMETIDO/latex/main.tex",
   "total_sections": 13,
-  "total_words": 11850,
+  "total_words": 12064,
   "sections": [
     {
       "section": "Abstract",
-      "words": 211,
-      "sjtu": 11.29,
-      "lynote": 15.1,
-      "radar": 0.53,
+      "words": 226,
+      "sjtu": 13.43,
+      "lynote": 18.2,
+      "radar": 0.75,
       "consensus": "HUMAN",
       "markers": []
     },
     {
       "section": "Introduction",
       "words": 733,
-      "sjtu": 8.03,
+      "sjtu": 8.26,
       "lynote": 18.9,
       "radar": 4.89,
       "consensus": "HUMAN",
@@ -23,37 +23,38 @@
         {
           "phrase": "to summarize",
           "count": 1
-        },
-        {
-          "phrase": "notably",
-          "count": 1
         }
       ]
     },
     {
       "section": "Review Methodology",
-      "words": 2147,
-      "sjtu": 7.46,
-      "lynote": 15.8,
-      "radar": 1.32,
+      "words": 2262,
+      "sjtu": 8.05,
+      "lynote": 17.4,
+      "radar": 0.94,
       "consensus": "HUMAN",
-      "markers": []
+      "markers": [
+        {
+          "phrase": "additionally",
+          "count": 1
+        }
+      ]
     },
     {
       "section": "Bibliometric Analysis (RQ1)",
-      "words": 1367,
-      "sjtu": 15.71,
-      "lynote": 12.5,
-      "radar": 0.77,
+      "words": 1362,
+      "sjtu": 15.52,
+      "lynote": 10.7,
+      "radar": 0.95,
       "consensus": "HUMAN",
       "markers": []
     },
     {
       "section": "Operational Forensic Applications and Targets (RQ2)",
-      "words": 2395,
-      "sjtu": 9.52,
-      "lynote": 9.4,
-      "radar": 1.2,
+      "words": 2487,
+      "sjtu": 9.48,
+      "lynote": 9.5,
+      "radar": 1.07,
       "consensus": "HUMAN",
       "markers": []
     },
@@ -61,7 +62,7 @@
       "section": "Chain of Custody, Cryptography and Verifiability (RQ3)",
       "words": 1862,
       "sjtu": 8.45,
-      "lynote": 11.3,
+      "lynote": 11.4,
       "radar": 0.65,
       "consensus": "HUMAN",
       "markers": []
@@ -82,37 +83,37 @@
     },
     {
       "section": "Discussion and Future Directions",
-      "words": 1202,
-      "sjtu": 11.8,
-      "lynote": 24.7,
-      "radar": 0.94,
+      "words": 1194,
+      "sjtu": 9.78,
+      "lynote": 20.8,
+      "radar": 0.99,
       "consensus": "HUMAN",
       "markers": []
     },
     {
       "section": "Conclusion",
-      "words": 414,
-      "sjtu": 11.16,
-      "lynote": 22.5,
-      "radar": 0.61,
+      "words": 410,
+      "sjtu": 12.82,
+      "lynote": 20.7,
+      "radar": 0.58,
       "consensus": "HUMAN",
       "markers": []
     },
     {
-      "section": "Complete Orthogonal Coding Matrix (N=160) and PRISMA 2020 Compliance",
+      "section": "Complete Orthogonal Coding Matrix (N=240) and PRISMA 2020 Compliance",
       "words": 130,
       "sjtu": 10.3,
       "lynote": 9.0,
-      "radar": 5.87,
+      "radar": 5.64,
       "consensus": "HUMAN",
       "markers": []
     },
     {
       "section": "Data Availability Statement",
-      "words": 124,
-      "sjtu": 17.71,
-      "lynote": 19.6,
-      "radar": 4.59,
+      "words": 133,
+      "sjtu": 17.5,
+      "lynote": 20.7,
+      "radar": 3.52,
       "consensus": "HUMAN",
       "markers": []
     },
@@ -136,19 +137,19 @@
     }
   ],
   "average": {
-    "sjtu": 19.37,
-    "lynote": 17.41,
-    "radar": 15.02
+    "sjtu": 19.54,
+    "lynote": 17.29,
+    "radar": 14.91
   },
   "weighted_average": {
-    "sjtu": 10.36,
-    "lynote": 15.35,
-    "radar": 2.04
+    "sjtu": 10.32,
+    "lynote": 15.06,
+    "radar": 1.95
   },
   "marker_total": 3,
   "cache": {
     "hits": 0,
-    "misses": 139
+    "misses": 143
   },
   "overall": "REVIEW"
 }
